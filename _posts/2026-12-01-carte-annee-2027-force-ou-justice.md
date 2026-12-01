@@ -6,8 +6,8 @@ meta_desc: "La carte de l'année 2027 donne 11. En Tarot de Marseille, c'est La 
 category: Outils & Pratiques
 date: 2026-12-01T10:00:00.000+01:00
 read_time: 8 min
-hero_image: /assets/images/blog/carte-annee-2027-01-1400.webp
-hero_alt: Carnet ouvert sur le calcul de la carte de l'année 2027, à côté de la carte La Justice numérotée XI
+hero_image: /assets/images/blog/tarologie-nice-1400.webp
+hero_alt: Arcanes majeurs du Tarot de Marseille étalés sur une table pour une lecture
 draft: false
 related:
   - histoire-tarot-marseille
@@ -38,17 +38,7 @@ En 1910, le Rider-Waite **a interverti ces deux cartes**. La Force y passe en VI
 
 Résultat : deux traditions coexistent, et rien sur la boîte ne vous prévient.
 
-<figure class="article-illustration">
-  <img src="/assets/images/blog/carte-annee-2027-02-1400.webp"
-       srcset="/assets/images/blog/carte-annee-2027-02-760.webp 760w, /assets/images/blog/carte-annee-2027-02-1400.webp 1400w"
-       sizes="(max-width: 800px) 100vw, 760px"
-       alt="Le calcul de la carte de l'année 2027 noté dans un carnet, à côté de la carte La Force portant le numéro VIII"
-       width="1400" height="933" loading="lazy" decoding="async">
-</figure>
-
-Cette photo montre exactement le piège. Le calcul donne 11, et à côté de 11 figure la mention « La Force » — ce qui est la bonne réponse **en Tarot de Marseille**. Mais la carte posée sur la page porte le numéro **VIII**. Elle vient donc d'un jeu de la lignée Waite, où 11 ne désigne pas La Force du tout.
-
-Il n'y a aucune erreur de dessin ni de fabrication là-dedans. Simplement deux conventions qui se croisent sur une même page.
+Le piège est double. D'abord, rien ne vous prévient : aucune boîte ne mentionne la convention suivie. Ensuite, **les deux traditions emploient exactement les mêmes noms français** — La Justice et La Force. Seul le numéro change. Vous pouvez donc lire pendant des mois des textes qui parlent de « la onzième lame » sans réaliser qu'ils ne désignent pas la carte que vous avez sous les yeux.
 
 ## Le test, en dix secondes
 
