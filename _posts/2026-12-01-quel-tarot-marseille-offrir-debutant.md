@@ -20,22 +20,17 @@ Commençons par la réponse courte, parce qu'elle va vous détendre : **pour app
 
 Mais offrir n'est pas apprendre. Quand c'est un cadeau, vous choisissez à la place de quelqu'un, sans savoir ce qui lui plaira, et vous ne pourrez pas revenir en arrière sans gêne. Quatre choses méritent alors votre attention — et la première n'apparaît dans aucun guide d'achat.
 
-## 1. Vérifier que le jeu est vraiment marseillais
+## 1. Regarder quelle numérotation suit le jeu
 
 C'est le point que personne ne mentionne, et c'est le seul qui soit vraiment embêtant à découvrir après coup.
 
-Beaucoup de jeux vendus sous l'appellation « Tarot de Marseille » reprennent le style graphique marseillais — traits épais, couleurs franches, bois gravé — tout en suivant la **numérotation du Rider-Waite**, qui est un autre jeu, anglais, créé en 1910. Rien sur la boîte ne le signale.
+Deux numérotations coexistent. Dans le Tarot de Marseille historique, **La Justice porte le VIII et La Force le XI**. Le Rider-Waite, créé en Angleterre en 1910, **a interverti les deux** — et comme beaucoup de jeux modernes s'en inspirent, l'inversion s'est largement répandue, y compris sur des jeux aux illustrations très classiques. Rien sur la boîte ne le signale.
 
-La vérification tient en un geste. **Sortez la carte de La Force**, celle où une personne tient la gueule d'un lion, et regardez son chiffre romain.
+La vérification tient en un geste. **Sortez la carte de La Force**, celle où une personne tient la gueule d'un lion, et regardez son chiffre romain. **XI**, c'est la numérotation marseillaise ; **VIII**, celle issue du Rider-Waite.
 
-- **XI** : le jeu suit la tradition marseillaise.
-- **VIII** : le jeu suit la lignée du Rider-Waite.
+Aucune des deux n'est meilleure que l'autre, et je lis moi-même avec un jeu numéroté à l'anglo-saxonne. Ce sont d'ailleurs les seules cartes qui permutent — les vingt autres arcanes sont identiques. Mais elles suffisent à donner [deux réponses opposées à la question de la carte de l'année](/blog/carte-annee-2027-force-ou-justice/).
 
-Dans le Tarot de Marseille historique, La Justice porte le VIII et La Force le XI. Le Rider-Waite a interverti les deux, et l'inversion s'est répandue. Ce sont les seules cartes qui bougent d'une tradition à l'autre — mais elles suffisent à changer une lecture, et à donner [deux réponses opposées à la question de la carte de l'année](/blog/carte-annee-2027-force-ou-justice/).
-
-Est-ce grave ? Pas en soi : un jeu Waite est un excellent jeu. Mais si la personne à qui vous offrez veut apprendre **le Marseille**, lira des livres sur le Marseille et suivra des cours sur le Marseille, elle butera sur la contradiction dès les premières semaines, sans comprendre d'où elle vient.
-
-Les jeux qui se situent clairement dans la filiation marseillaise portent en général une mention d'origine : Conver, Grimaud, Camoin. Si la boîte ne dit rien et que vous ne pouvez pas l'ouvrir, c'est déjà une petite information.
+Pourquoi regarder, alors ? Parce que la personne à qui vous offrez va lire des livres et suivre des contenus écrits dans l'une ou l'autre tradition. Savoir laquelle elle a entre les mains lui évitera de buter plusieurs semaines sur une contradiction dont elle ignore l'origine. Si vous le savez en offrant le jeu, dites-le-lui : c'est le genre de détail qui fait gagner un trimestre.
 
 <figure class="article-illustration">
   <img src="/assets/images/blog/choisir-jeu-tarot-02-1400.webp"
