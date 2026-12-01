@@ -24,7 +24,7 @@ Cette absence n'est pas un oubli d'imprimeur, et c'est par là qu'il faut commen
 
 ## La lame qu'on ne nomme pas
 
-Ne pas nommer une chose, c'est refuser de la figer. Les anciens cartiers ont titré La Papesse, L'Amoureux, La Roue de Fortune, La Maison Dieu — y compris les lames inquiétantes. Mais pas celle-ci.
+Ne pas nommer une chose, c'est refuser de la figer. Les anciens cartiers ont titré La Papesse, L'Amoureux, La Roue de Fortune, [La Maison Dieu](/blog/la-tour-tarot-signification/) — y compris les lames inquiétantes. Mais pas celle-ci.
 
 L'interprétation la plus répandue est aussi la plus simple : on ne nomme pas ce qu'on ne connaît pas. Ce qui se trouve après une fin échappe à la description. Le dessin montre donc l'opération, pas sa conclusion.
 
@@ -82,7 +82,7 @@ Pour comprendre comment ces positions s'organisent, la [présentation des princi
 
 ## Les cartes qui l'accompagnent
 
-La 13 entourée de L'Étoile, du Soleil ou du Monde raconte une fin qui ouvre. Entourée de La Lune, du Pendu ou du Huit d'Épée, elle raconte une fin qu'on subit plutôt qu'on ne choisit — ce n'est pas le même accompagnement, ni les mêmes mots pendant la séance.
+La 13 entourée de [L'Étoile](/blog/etoile-tarot-signification/), du Soleil ou du Monde raconte une fin qui ouvre. Entourée de La Lune, du Pendu ou du Huit d'Épée, elle raconte une fin qu'on subit plutôt qu'on ne choisit — ce n'est pas le même accompagnement, ni les mêmes mots pendant la séance.
 
 C'est là que se joue la différence entre lire une carte et lire un tirage. Mémoriser vingt-deux significations prend quelques semaines. Apprendre à les faire dialoguer prend beaucoup plus longtemps, et c'est tout l'intérêt de la chose.
 
