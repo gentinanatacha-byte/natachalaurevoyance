@@ -138,6 +138,8 @@ Il suffit d'un prénom.
 
 Et si vous voulez d'abord comprendre comment tout fonctionne, en images et pas à pas : **[le guide complet est ici](/aurea/guide/)**.
 
+Deux lectures pour en tirer le meilleur : [quel tirage choisir selon votre question](/blog/les-principaux-tirages-de-tarot-lequel-choisir-selon-votre-question/), et [ce qui distingue un tirage automatique d'une lecture écrite de ma main](/blog/tirage-tarot-gratuit-ou-lecture-personnalisee/).
+
 Merci à celles et ceux qui ont testé, remonté des bugs et suggéré des idées pendant tous ces mois. Auréa est née de ma pratique, mais elle a grandi avec vous.
 
 *Natacha Laure — voyante et cartomancienne à Nice*

@@ -54,4 +54,6 @@ Voilà pourquoi, après six siècles, ces cartes continuent d'attirer toutes les
 
 ---
 
-**Si cette fascination vous gagne à votre tour**, deux chemins s'offrent à vous : venir [consulter les cartes](/#services), ou [apprendre à les lire](/#cours-tarot) lors d'une leçon particulière d'une heure, en visio ou à domicile entre Nice et Saint-Laurent-du-Var.
+**Si cette fascination vous gagne à votre tour**, plusieurs chemins s'offrent à vous : venir [consulter les cartes](/#services), prendre [une leçon particulière d'une heure](/blog/cours-initiation-tarologie-nice/) en visio ou à domicile entre Nice et Saint-Laurent-du-Var, ou réserver [une journée de formation en petit groupe](/formation-tarot/).
+
+Et si c'est l'origine de cette fascination qui vous intrigue, elle commence dans [l'Italie du XVe siècle](/blog/histoire-tarot-marseille/).

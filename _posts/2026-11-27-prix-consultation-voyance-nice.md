@@ -98,4 +98,6 @@ Si c'est votre première fois, prenez le format le plus court. Le Tirage Flash o
 
 Si vous avez plusieurs sujets en tête, prenez au contraire du temps : une heure trente passe très vite quand on aborde à la fois le travail, une relation et une décision à venir. Et pour tirer le meilleur de la séance, quelle que soit sa durée, [la façon dont vous formulez votre question](/blog/comment-poser-une-bonne-question-au-tarot/) compte davantage que le nombre de minutes achetées.
 
+Et si c'est pour offrir plutôt que pour vous, la [carte cadeau](/carte-noel/) permet d'offrir une consultation sans choisir à la place de la personne : c'est elle qui fixe la date et le format.
+
 Pour réserver un créneau ou simplement me poser une question avant de vous décider, tout se passe sur la [page de contact](/#contact).

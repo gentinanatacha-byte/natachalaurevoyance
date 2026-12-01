@@ -208,4 +208,6 @@ Quel que soit le tirage choisi, l'important n'est jamais le nombre de cartes. C'
 
 **Envie d'essayer par vous-même ?** Les tirages décrits ici — la croix, le tirage en trois cartes, l'éventail — sont tous disponibles dans [Auréa, mon application de tirage de tarot](/aurea/). Trois d'entre eux sont accessibles gratuitement et sans limite.
 
-Et si vous voulez apprendre à poser ces tirages vous-même, à les lire et à les croiser, c'est exactement l'objet du [cours d'initiation à la tarologie](/#cours-tarot).
+Avant de poser le tirage, [prenez le temps de formuler la question](/blog/comment-poser-une-bonne-question-au-tarot/) : un tirage impeccablement posé sur une mauvaise question ne donne rien de lisible.
+
+Et si vous voulez apprendre à poser ces tirages vous-même, à les lire et à les croiser, c'est l'objet de [la leçon particulière d'une heure](/blog/cours-initiation-tarologie-nice/) et de [la journée de formation en petit groupe](/formation-tarot/).

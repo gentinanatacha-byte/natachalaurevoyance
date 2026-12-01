@@ -75,6 +75,8 @@ Au fur et à mesure du tirage, je vous transmets ce que je vois, je vous demande
 
 ---
 
-**Le Tirage Amour et le Tirage Relationnel** dont il est question ici existent aussi dans [Auréa, mon application de tarot](/aurea/) — de quoi interroger les cartes quand la question ne peut pas attendre.
+**Le Tirage Amour et le Tirage Relationnel** dont il est question ici existent aussi dans [Auréa, mon application de tarot](/aurea/) — de quoi interroger les cartes quand la question ne peut pas attendre. J'ai détaillé ailleurs [ce que le tirage relationnel dit, et ne dit pas, des sentiments de l'autre](/blog/tirage-relationnel-sentiments-de-lautre/).
+
+Avant de poser votre question, sachez que [la façon de la formuler](/blog/comment-poser-une-bonne-question-au-tarot/) change presque tout : c'est particulièrement vrai en sentimental, où l'on a tendance à interroger l'autre plutôt que soi.
 
 Pour une lecture sentimentale complète, en tête-à-tête, [voici mes formules de consultation](/#services).

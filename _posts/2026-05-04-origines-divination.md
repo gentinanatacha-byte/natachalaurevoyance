@@ -54,13 +54,13 @@ Le Yi King a profondément influencé la pensée chinoise, et il continue d'insp
 
 En Europe médiévale, la position de l'Église envers la divination était **ambiguë**. Officiellement condamnée comme superstition ou pacte démoniaque, elle était en pratique tolérée tant qu'elle ne sortait pas du cadre populaire — devinettes par les cartes ordinaires, lecture des lignes de la main, observation des présages.
 
-Parallèlement, des cours princières entretenaient des astrologues officiels — pensons à Nostradamus auprès de Catherine de Médicis. Et c'est dans ce contexte que le Tarot, probablement d'abord jeu de cour italien au XVe siècle, va peu à peu acquérir sa dimension divinatoire.
+Parallèlement, des cours princières entretenaient des astrologues officiels — pensons à Nostradamus auprès de Catherine de Médicis. Et c'est dans ce contexte que le Tarot, probablement d'abord jeu de cour italien au XVe siècle, va peu à peu acquérir sa dimension divinatoire — une bascule que je raconte en détail dans [l'histoire du Tarot de Marseille](/blog/histoire-tarot-marseille/).
 
 ## Le tournant du XVIIIe siècle
 
 Le grand bouleversement vient avec le siècle des Lumières. Paradoxalement, c'est au moment où la rationalité scientifique triomphe que la divination occidentale se **systématise**. Etteilla, à la fin du XVIIIe siècle, structure la lecture du Tarot. Marie-Anne Lenormand devient la voyante la plus célèbre de son époque, consultée par Joséphine de Beauharnais.
 
-Le XIXe siècle voit l'émergence de l'occultisme moderne : Eliphas Lévi, Papus, Wirth, Belline. C'est aussi le siècle du **spiritisme**, qui ouvre la médiumnité à un public bourgeois immense. La divination cesse d'être marginale ; elle devient un fait social majeur.
+Le XIXe siècle voit l'émergence de l'occultisme moderne : Eliphas Lévi, Papus, Wirth, Belline. C'est aussi le siècle du **spiritisme**, qui ouvre la médiumnité à un public bourgeois immense — et c'est de là que vient la confusion, encore très répandue aujourd'hui, entre [voyance, taromancie et médiumnité](/blog/taromancie-voyance-mediumnite/). La divination cesse d'être marginale ; elle devient un fait social majeur.
 
 ## XXe et XXIe siècles : ouverture et démocratisation
 
@@ -76,4 +76,4 @@ C'est aussi ce qui rend chaque consultation précieuse. Vous ne consultez pas se
 
 ---
 
-**Pour inscrire votre propre question dans cette histoire :** découvrez [mes formules de consultation](/#services), à domicile sur Nice ou par téléphone partout en France.
+**Pour inscrire votre propre question dans cette histoire :** découvrez [mes formules de consultation](/#services), à domicile sur Nice ou par téléphone partout en France. Et si c'est la première fois, [le déroulement d'une consultation](/blog/deroulement-consultation/) vous dira exactement à quoi vous attendre.

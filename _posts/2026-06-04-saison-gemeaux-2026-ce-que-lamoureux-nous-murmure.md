@@ -127,3 +127,5 @@ Bonne saison Gémeaux à toutes et à tous. Que L'Amoureux vous inspire des déc
 ---
 
 **Pour une lecture personnelle de votre saison**, [réservez une consultation](/#contact) : L'Amoureux ne dit pas la même chose à chacun, et c'est bien là tout l'intérêt.
+
+Pour aller plus loin sur cette lame et sur les autres : [la position d'une carte dans le tirage change sa lecture](/blog/les-principaux-tirages-de-tarot-lequel-choisir-selon-votre-question/), et c'est précisément ce qu'on travaille en [leçon particulière](/blog/cours-initiation-tarologie-nice/) comme en [journée de formation](/formation-tarot/).

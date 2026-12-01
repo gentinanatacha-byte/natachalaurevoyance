@@ -82,4 +82,6 @@ Le Tarot ne prédit pas l'avenir au sens où on l'entend dans les films. Il fait
 
 **Pour explorer entre deux consultations**, j'ai créé [Auréa](/aurea/) : une application de tirage de tarot où chaque lecture est écrite à partir des cartes que vous tirez et de la question que vous posez. [Trois tirages y sont offerts](/aurea/).
 
+Pour aller plus loin sur ce malentendu : [la façon dont vous posez votre question](/blog/comment-poser-une-bonne-question-au-tarot/) détermine si le tirage parle de ce qui va arriver ou de ce que vous pouvez décider. Et [la treizième lame](/blog/arcane-13-tarot-marseille-signification/) est l'exemple le plus parlant d'une carte qu'on prend à tort pour une prédiction.
+
 Et pour une lecture menée à quatre yeux, avec le temps d'aller au fond des choses, [prenons rendez-vous](/#contact).

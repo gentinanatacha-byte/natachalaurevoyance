@@ -48,7 +48,7 @@ Marseille est, à cette époque, l'un des plus grands centres européens de fabr
 
 Pendant trois siècles, le Tarot est resté un jeu. C'est à la **fin du XVIIIe siècle** qu'un revirement spectaculaire intervient. Antoine Court de Gébelin, un érudit suisse, publie en 1781 un essai retentissant : il affirme que le Tarot serait un livre initiatique égyptien, hérité des prêtres de Thot, transmis à travers les siècles sous forme de jeu de cartes pour échapper aux destructions.
 
-Cette thèse est historiquement **fausse** — on sait aujourd'hui que les premiers Tarots datent bien de l'Italie du XVe siècle — mais elle a un retentissement énorme. Etteilla, contemporain de Court de Gébelin, structure dans la foulée les premières méthodes de tirage divinatoire. **Le Tarot devient un outil d'oracle**, et ne quittera plus ce statut.
+Cette thèse est historiquement **fausse** — on sait aujourd'hui que les premiers Tarots datent bien de l'Italie du XVe siècle — mais elle a un retentissement énorme. Elle s'inscrit dans un mouvement bien plus large, que je retrace dans [l'article sur les origines de la divination](/blog/origines-divination/). Etteilla, contemporain de Court de Gébelin, structure dans la foulée les premières méthodes de tirage divinatoire. **Le Tarot devient un outil d'oracle**, et ne quittera plus ce statut. Ce glissement tardif explique une bonne part des malentendus actuels, et notamment celui que j'aborde dans [le Tarot prédit-il vraiment l'avenir ?](/blog/tarot-predit-avenir/)
 
 > Le Tarot n'est devenu divinatoire qu'au XVIIIe siècle. Mais cette nouvelle vie a éclipsé toute son histoire précédente.
 
@@ -76,4 +76,6 @@ Et puis il y a la continuité. Quand je manie ces images, je sais que je manipul
 
 ---
 
-**Envie de voir ces arcanes à l'œuvre ?** C'est ce jeu, et lui seul, que j'utilise en [consultation à Nice et par téléphone](/#services). Et si c'est l'histoire des cartes qui vous passionne, vous pouvez aussi [apprendre à les lire vous-même](/#cours-tarot).
+**Envie de voir ces arcanes à l'œuvre ?** C'est ce jeu, et lui seul, que j'utilise en [consultation à Nice et par téléphone](/#services).
+
+Et si c'est l'histoire des cartes qui vous passionne, vous pouvez apprendre à les lire vous-même : en [leçon particulière d'une heure](/blog/cours-initiation-tarologie-nice/) pour avancer à votre rythme, ou lors d'une [journée de formation en petit groupe](/formation-tarot/) pour poser toute l'architecture du jeu d'un coup. Et si vous vous demandez combien de temps cela prend réellement, [j'y réponds sans enjoliver](/blog/combien-de-temps-apprendre-tarot-marseille/).

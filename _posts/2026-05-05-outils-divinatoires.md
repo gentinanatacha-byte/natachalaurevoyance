@@ -23,7 +23,7 @@ Le Tarot de Marseille est mon outil principal, celui dont je connais chaque lame
 
 ## Le Tarot de Marseille : la colonne vertébrale
 
-Le Tarot de Marseille est, dans ma pratique, ce que la grammaire est à une langue : la **structure profonde** sur laquelle tout repose. Ses soixante-dix-huit lames forment un système symbolique d'une richesse inépuisable. J'ai grandi avec ce jeu, je l'ai vu manipulé par ma grand-mère, je l'ai appris très jeune, et je continue d'en découvrir des subtilités même aujourd'hui.
+Le Tarot de Marseille est, dans ma pratique, ce que la grammaire est à une langue : la **structure profonde** sur laquelle tout repose. Ses soixante-dix-huit lames forment un système symbolique d'une richesse inépuisable, façonné sur près de six siècles — [son histoire vaut le détour](/blog/histoire-tarot-marseille/). J'ai grandi avec ce jeu, je l'ai vu manipulé par ma grand-mère, je l'ai appris très jeune, et je continue d'en découvrir des subtilités même aujourd'hui.
 
 Sa force ? Une iconographie ancestrale dont les images touchent quelque chose de très archaïque en chacun de nous. Ses arcanes majeurs racontent un voyage initiatique universel ; ses arcanes mineurs déclinent les nuances de la vie quotidienne. **C'est un langage complet**, capable de tout dire si l'on sait l'écouter.
 
@@ -43,7 +43,7 @@ L'Oracle de Belline est un jeu de cinquante-trois cartes créé au XIXe siècle 
 
 Là où le Tarot de Marseille est rigoureux et structurant, l'Oracle de Belline est **nuancé et lyrique**. Il excelle pour les questions sentimentales, pour les ambiances, pour les énergies subtiles. Quand un tirage de Tarot pose le cadre, l'Oracle de Belline vient parfois ajouter une couleur, une émotion, une précision impossible à formuler autrement.
 
-Je l'utilise principalement dans les formules longues (Voyance Approfondie, Guidance Complète), où le temps permet de croiser plusieurs supports pour une lecture vraiment fine.
+Je l'utilise principalement dans les formules longues (Voyance Approfondie, Guidance Complète), où le temps permet de croiser plusieurs supports pour une lecture vraiment fine. Le détail des durées et des tarifs se trouve dans [l'article consacré aux prix d'une consultation](/blog/prix-consultation-voyance-nice/).
 
 ## Pourquoi croiser les outils ?
 
@@ -66,7 +66,7 @@ Par souci d'honnêteté, je précise aussi ce que je **n'utilise pas** en consul
 - **L'astrologie pure** : je n'établis pas de thème natal — c'est un métier en soi, qui demande une autre formation.
 - **Les écrits automatiques** et autres pratiques de médiumnité avancée : ce n'est pas mon registre principal.
 
-Cette clarté me semble importante. Une bonne praticienne connaît ses limites autant que ses forces. Si vous cherchez une astrologue ou un médium spécialisé en communication avec les défunts, je serai la première à vous orienter vers des collègues plus adapté·e·s.
+Cette clarté me semble importante, et elle fait partie des repères que je donne dans [comment choisir qui consulter](/blog/qui-consulter-voyance-nice/) : une praticienne ou un praticien sérieux connaît ses limites autant que ses forces. Si vous cherchez une astrologue ou un médium spécialisé en communication avec les défunts, je serai la première à vous orienter vers des collègues plus adapté·e·s.
 
 ## L'outil le plus important : la présence
 

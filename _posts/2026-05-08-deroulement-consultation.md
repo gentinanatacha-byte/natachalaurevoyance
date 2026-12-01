@@ -74,4 +74,6 @@ Dans les jours qui suivent, il est fréquent que les éléments du tirage contin
 
 ---
 
+**Pour arriver préparé·e :** [ce qu'il vaut la peine de noter avant la séance](/blog/preparer-consultation-voyance-nice-saint-laurent-du-var/), et surtout [comment formuler la question](/blog/comment-poser-une-bonne-question-au-tarot/) — c'est ce qui change le plus la qualité d'une consultation. Si vous hésitez encore sur le format et le budget, [le détail des tarifs est ici](/blog/prix-consultation-voyance-nice/).
+
 **Prêt·e à franchir le pas ?** Choisissez votre formule [à domicile sur Nice](/#nice) ou [par téléphone](/#telephone) — et si une question vous retient encore, la réponse est peut-être déjà dans [la FAQ](/#faq).

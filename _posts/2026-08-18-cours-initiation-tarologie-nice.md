@@ -26,15 +26,23 @@ Pendant longtemps, j'ai répondu par une pirouette. Puis les demandes se sont ac
 
 À partir d'aujourd'hui, je propose des **cours d'initiation à la tarologie**, en leçon particulière d'une heure, avec le **Tarot de Marseille**.
 
-## Une leçon privée, pas un cours collectif
-
-C'est un choix, et il structure tout le reste.
+## Ce que la leçon particulière permet
 
 On n'apprend pas à lire les cartes comme on apprend une grammaire. Deux personnes ne butent jamais au même endroit : l'une retient les images sans parvenir à les relier, l'autre comprend la logique mais n'ose pas interpréter, une troisième connaît déjà vingt significations par cœur et ne sait pas quoi en faire.
 
-En cours particulier, je pars d'où vous en êtes. Si vous n'avez jamais touché un jeu, on commence par le commencement. Si vous tirez déjà pour vous-même depuis deux ans sans être sûre de vous, on attaque directement ce qui coince.
+En leçon particulière, je pars d'où vous en êtes. Si vous n'avez jamais touché un jeu, on commence par le commencement. Si vous tirez déjà pour vous-même depuis deux ans sans en être sûr·e, on attaque directement ce qui coince. Vous fixez le rythme, vous posez vos questions au moment où elles arrivent, et personne ne vous regarde chercher.
+
+C'est le bon format quand vous butez sur un point précis, quand vous reprenez après une longue pause, ou simplement quand vous préférez apprendre sans témoin.
 
 **Aucun prérequis.** Vous n'avez même pas besoin de posséder un jeu pour la première leçon.
+
+## Et si vous préférez apprendre à plusieurs
+
+L'autre porte d'entrée existe, et on n'y apprend pas moins bien : c'est la [journée de formation en petit groupe](/formation-tarot/), de quatre à huit personnes.
+
+Elle offre une chose que la leçon particulière ne peut pas offrir — vous tirez pour d'autres personnes que vous. C'est souvent là qu'on découvre qu'on sait lire : tant qu'on ne tire que pour soi, on confond facilement interprétation et projection. Vous entendez aussi des questions que vous n'auriez pas eu l'idée de poser, et toute l'architecture du jeu se met en place en une journée plutôt qu'au fil de plusieurs séances.
+
+Aucun des deux formats n'est le sous-produit de l'autre : ils répondent à des besoins différents. Beaucoup de personnes font la journée pour poser les fondations, puis prennent une leçon particulière quelques semaines plus tard, quand la pratique chez elles a fait remonter des questions précises. L'inverse se pratique tout aussi bien.
 
 ## Ce qu'on travaille ensemble
 
@@ -90,9 +98,13 @@ Ce n'est pas non plus une consultation déguisée. Pendant la leçon, on n'est p
 
 ## Réserver votre leçon
 
-Les leçons se réservent comme une consultation, par téléphone ou par le formulaire de contact. Dites-moi simplement où vous en êtes avec les cartes — débutante complète ou déjà un peu pratiquante — pour que je prépare la séance en conséquence.
+Les leçons se réservent comme une consultation, par téléphone ou par le formulaire de contact. Dites-moi simplement où vous en êtes avec les cartes — débutant·e complet·ète ou déjà un peu pratiquant·e — pour que je prépare la séance en conséquence.
 
 **[Réserver mon cours d'initiation](/#contact)**
+
+Deux lectures utiles avant de commencer : [combien de temps il faut réellement pour apprendre à lire le Tarot](/blog/combien-de-temps-apprendre-tarot-marseille/), et [comment formuler une question qui rend un tirage lisible](/blog/comment-poser-une-bonne-question-au-tarot/) — c'est la compétence qui manque le plus souvent aux autodidactes.
+
+Et si vous souhaitez **offrir** une leçon plutôt qu'en prendre une, la [carte cadeau](/carte-noel/) s'envoie en quelques minutes.
 
 Une dernière chose. Ces trente dernières années, j'ai vu le Tarot de Marseille passer de mode et y revenir plusieurs fois. Ce qui ne change pas, c'est ce moment très précis où quelqu'un pose sa troisième carte et voit soudain les trois se répondre.
 

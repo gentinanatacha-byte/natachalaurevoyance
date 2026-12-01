@@ -266,6 +266,8 @@ L'essentiel ne changera pas : une séance est un moment d'éclairage, pas une ab
 
 ---
 
-**Pour aller plus loin :** [comment se déroule une consultation, de bout en bout](/blog/deroulement-consultation/)
+**Pour aller plus loin :** [comment se déroule une consultation, de bout en bout](/blog/deroulement-consultation/), et [ce que coûte réellement chaque format](/blog/prix-consultation-voyance-nice/).
+
+**Pour offrir plutôt que pour vous ?** La [carte cadeau](/carte-noel/) laisse la personne choisir sa date et son format.
 
 *Natacha Laure — voyante et cartomancienne à Nice*

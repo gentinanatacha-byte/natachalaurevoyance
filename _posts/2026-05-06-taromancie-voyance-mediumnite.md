@@ -35,9 +35,9 @@ Ces facultés ne sont pas équivalentes, et la plupart des voyant·e·s ont une 
 
 ## La taromancie : voir à travers les cartes
 
-La taromancie est l'**art de lire le Tarot**. Le mot vient de "Tarot" et de "mancie" (du grec *manteia*, divination). C'est une discipline précise, avec une histoire, des règles, et une riche symbolique.
+La taromancie est l'**art de lire le Tarot**. Le mot vient de "Tarot" et de "mancie" (du grec *manteia*, divination). C'est une discipline précise, avec [une histoire](/blog/histoire-tarot-marseille/), des règles, et une riche symbolique.
 
-Un·e taromancien·ne sérieux·se a étudié pendant des années le sens des arcanes, les méthodes de tirage, l'art d'interpréter les combinaisons. La taromancie est donc à la fois une **technique apprise** et une pratique intuitive. Elle ne nécessite pas d'être médium au sens strict : on peut très bien lire le Tarot avec finesse en s'appuyant uniquement sur la connaissance approfondie du jeu et une bonne sensibilité humaine.
+Un·e taromancien·ne sérieux·se a étudié pendant des années le sens des arcanes, [les méthodes de tirage](/blog/les-principaux-tirages-de-tarot-lequel-choisir-selon-votre-question/), l'art d'interpréter les combinaisons. La taromancie est donc à la fois une **technique apprise** et une pratique intuitive. Elle ne nécessite pas d'être médium au sens strict : on peut très bien lire le Tarot avec finesse en s'appuyant uniquement sur la connaissance approfondie du jeu et une bonne sensibilité humaine.
 
 Cela dit, la plupart des bon·ne·s taromancien·ne·s développent au fil du temps une sensibilité intuitive qui dépasse la simple lecture symbolique. C'est mon cas : je travaille techniquement le Tarot de Marseille depuis l'enfance, et au fil des années, ma sensibilité s'est affinée pour permettre une **lecture qui combine savoir et intuition**.
 
@@ -83,7 +83,7 @@ Cette combinaison s'est construite au fil des années. Elle me permet une lectur
 
 Si vous hésitez sur qui consulter, voici quelques repères simples :
 
-- Pour une **question structurée** sur votre vie (amour, travail, famille, choix), une consultation de taromancie ou de voyance avec support est généralement la plus adaptée.
+- Pour une **question structurée** sur votre vie (amour, travail, famille, choix), une consultation de taromancie ou de voyance avec support est généralement la plus adaptée. [La façon de formuler cette question](/blog/comment-poser-une-bonne-question-au-tarot/) compte souvent davantage que le choix du support.
 - Pour une **connexion avec une personne décédée**, ou des informations très spécifiques venant d'un "au-delà", cherchez plutôt un·e médium spécialisé·e.
 - Pour comprendre votre **profil profond** et votre chemin de vie, l'astrologie ou la numérologie offrent des entrées complémentaires.
 
@@ -91,4 +91,4 @@ Dans tous les cas, le plus important est de choisir une personne dont le **ton, 
 
 ---
 
-**Vous savez maintenant ce que vous cherchez ?** Je pratique la taromancie et la voyance intuitive avec le Tarot de Marseille — [voir mes formules](/#services). Et pour apprendre à tirer les cartes vous-même, il y a désormais [le cours d'initiation à la tarologie](/#cours-tarot).
+**Vous savez maintenant ce que vous cherchez ?** Je pratique la taromancie et la voyance intuitive avec le Tarot de Marseille — [voir mes formules](/#services). Et pour apprendre à tirer les cartes vous-même, il y a [la leçon particulière d'une heure](/blog/cours-initiation-tarologie-nice/) et [la journée de formation en petit groupe](/formation-tarot/).

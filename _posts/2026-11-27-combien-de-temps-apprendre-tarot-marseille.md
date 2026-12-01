@@ -102,4 +102,4 @@ Si vous préférez ne pas démarrer seul·e, je propose des **séances d'initiat
 
 Il existe également une **journée de formation en groupe**, à partir de quatre personnes, pour celles et ceux qui préfèrent apprendre à plusieurs.
 
-Le détail des formats se trouve sur la [page formation](/formation-tarot/). Et si vous souhaitez d'abord voir à quoi ressemble une lecture complète avant de vous lancer dans l'apprentissage, la [lecture écrite d'un tirage](/lecture-de-tirage/) est un bon point de départ.
+Le détail des formats se trouve sur la [page formation](/formation-tarot/). Et pour offrir une leçon ou une journée à quelqu'un qui en parle depuis des mois, il y a la [carte cadeau](/carte-noel/). Et si vous souhaitez d'abord voir à quoi ressemble une lecture complète avant de vous lancer dans l'apprentissage, la [lecture écrite d'un tirage](/lecture-de-tirage/) est un bon point de départ.
