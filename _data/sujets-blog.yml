@@ -1,0 +1,132 @@
+# ───────────────────────────────────────────────────────────────
+# PILE DE SUJETS — blog natachalaurevoyance.fr
+#
+# L'automatisation hebdomadaire prend le PREMIER sujet dont le statut
+# vaut "a_ecrire", rédige l'article, puis passe ce statut à "ecrit"
+# dans la même pull request.
+#
+# Tu peux réordonner, ajouter, supprimer, ou passer un sujet en
+# "pause" quand tu ne veux pas qu'il sorte. Le premier de la liste
+# est le prochain à sortir : pour changer l'ordre de publication,
+# il suffit de remonter une entrée.
+#
+# Statuts : a_ecrire · ecrit · pause
+# ───────────────────────────────────────────────────────────────
+
+- slug: faut-il-donner-sa-date-de-naissance-tirage
+  titre: "Faut-il donner sa date de naissance pour un tirage ?"
+  requetes:
+    - "pourquoi on me demande ma date de naissance voyance"
+    - "faut-il donner sa date de naissance à une voyante"
+    - "quelles informations donner pour un tirage"
+  angle: >
+    Question de confiance, pas de curiosité : on se la pose au moment précis
+    où l'on hésite à payer. Permet de se distinguer des praticiens qui
+    collectent des données sans expliquer à quoi elles servent. Lier la
+    politique de confidentialité, ce qui est rare et inspire confiance.
+  manque: "Natacha doit dire ce qu'elle demande réellement avant un tirage, et à quoi ça lui sert."
+  statut: a_ecrire
+
+- slug: tirer-les-cartes-pour-soi-meme
+  titre: "Pourquoi est-il si difficile de tirer les cartes pour soi-même ?"
+  requetes:
+    - "tirer les cartes pour soi même"
+    - "peut-on se tirer les cartes à soi même"
+    - "pourquoi mes tirages ne marchent pas pour moi"
+  angle: >
+    On ne lit pas, on projette. Distinguer les deux, donner les signes qui
+    montrent qu'on est en train de projeter, et les garde-fous concrets
+    (dater et garder ses tirages, relire trois mois après, tirer pour un
+    personnage fictif). Renvoie naturellement vers la formation.
+  statut: a_ecrire
+
+- slug: cartes-inversees-faut-il-les-lire
+  titre: "Les cartes inversées : faut-il les lire ?"
+  requetes:
+    - "cartes inversées tarot de marseille"
+    - "faut-il lire les cartes à l'envers"
+    - "tarot sens inversé signification"
+  angle: >
+    Sujet clivant, et c'est l'intérêt : donner une position tranchée et
+    argumentée plutôt qu'un tour d'horizon mou. Dire ce que Natacha fait,
+    elle, et pourquoi. Préciser que ça se décide une fois pour toutes et
+    qu'on ne change pas d'avis en cours de tirage.
+  manque: "Natacha lit-elle les inversions ? Réponse indispensable avant d'écrire."
+  statut: a_ecrire
+
+- slug: refaire-un-tirage-meme-question
+  titre: "Peut-on refaire un tirage sur la même question ?"
+  requetes:
+    - "refaire un tirage même question"
+    - "combien de fois tirer les cartes sur le même sujet"
+    - "retirer les cartes quand la réponse ne plaît pas"
+  angle: >
+    La vraie réponse n'est pas « non » mais « qu'est-ce qui a changé depuis ».
+    Distinguer trois cas : la situation a bougé, la question était mal posée,
+    ou la réponse ne plaisait pas. Le troisième cas est le sujet réel.
+  statut: a_ecrire
+
+- slug: la-lune-tarot-signification
+  titre: "La Lune au tarot : la carte de ce qu'on ne voit pas encore"
+  requetes:
+    - "la lune tarot de marseille signification"
+    - "arcane 18 tarot"
+    - "la lune tarot amour"
+  angle: >
+    Même format que les articles sur la carte 13, La Tour et L'Étoile, qui
+    fonctionnent : l'image détail par détail, puis la lecture par position.
+    Angle propre à La Lune : ce n'est pas le mensonge, c'est le manque
+    d'information. Enchaîne bien après L'Étoile (XVII → XVIII).
+  statut: a_ecrire
+
+- slug: arcanes-mineurs-a-quoi-servent-ils
+  titre: "Les arcanes mineurs servent-ils vraiment à quelque chose ?"
+  requetes:
+    - "arcanes mineurs tarot de marseille"
+    - "faut-il utiliser les arcanes mineurs"
+    - "56 arcanes mineurs signification"
+  angle: >
+    Les débutants les rangent et ne les ressortent jamais. Dire franchement
+    quand ils apportent quelque chose et quand ils encombrent. Prolonge
+    directement l'article sur le temps nécessaire pour apprendre, qui
+    conseille de commencer par les 22 majeurs.
+  statut: a_ecrire
+
+- slug: voyance-par-telephone-ca-marche
+  titre: "Une consultation par téléphone vaut-elle une consultation en face à face ?"
+  requetes:
+    - "voyance par téléphone ça marche"
+    - "consultation voyance téléphone ou présentiel"
+    - "différence voyance téléphone et à domicile"
+  angle: >
+    Objection commerciale directe : Natacha vend les deux, et le téléphone
+    couvre toute la France. Répondre honnêtement, y compris sur ce que le
+    présentiel apporte en plus. Ne pas survendre le téléphone.
+  statut: a_ecrire
+
+- slug: le-pendu-tarot-signification
+  titre: "Le Pendu : attendre n'est pas subir"
+  requetes:
+    - "le pendu tarot signification"
+    - "arcane 12 tarot de marseille"
+    - "le pendu tarot amour"
+  angle: >
+    La carte la plus mal comprise après la 13. Angle : le personnage est
+    suspendu par un pied, pas par le cou, et il ne se débat pas. Une pause
+    choisie contre une pause subie — la différence tient à la position
+    dans le tirage.
+  statut: a_ecrire
+
+- slug: carte-annee-personnelle-calcul
+  titre: "Calculer sa carte de l'année personnelle à partir de sa date de naissance"
+  requetes:
+    - "carte de l'année personnelle tarot"
+    - "calculer sa carte de l'année avec sa date de naissance"
+    - "arcane personnel de l'année"
+  angle: >
+    Suite directe de l'article sur la carte de l'année 2027, qui mentionne
+    le calcul personnel sans le développer. À sortir en janvier, quand les
+    recherches montent. Natacha a déjà ses antisèches des 22 arcanes de
+    naissance : la matière existe.
+  statut: pause
+  note: "À repasser en a_ecrire début janvier."
