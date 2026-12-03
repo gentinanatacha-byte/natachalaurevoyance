@@ -13,18 +13,20 @@
 # Statuts : a_ecrire · ecrit · pause
 # ───────────────────────────────────────────────────────────────
 
-- slug: faut-il-donner-sa-date-de-naissance-tirage
-  titre: "Faut-il donner sa date de naissance pour un tirage ?"
+- slug: apprendre-tarot-nice-par-ou-commencer
+  titre: "Apprendre le Tarot de Marseille à Nice : par où commencer ?"
   requetes:
-    - "pourquoi on me demande ma date de naissance voyance"
-    - "faut-il donner sa date de naissance à une voyante"
-    - "quelles informations donner pour un tirage"
+    - "apprendre le tarot de marseille débutant"
+    - "cours de tarot Nice"
+    - "par où commencer tarot de marseille"
+    - "prendre des cours de tarot"
   angle: >
-    Question de confiance, pas de curiosité : on se la pose au moment précis
-    où l'on hésite à payer. Permet de se distinguer des praticiens qui
-    collectent des données sans expliquer à quoi elles servent. Lier la
-    politique de confidentialité, ce qui est rare et inspire confiance.
-  manque: "Natacha doit dire ce qu'elle demande réellement avant un tirage, et à quoi ça lui sert."
+    Choisi sur données (Search Console, 03.12.2026) : la page
+    /blog/cours-initiation-tarologie-nice/ est en position 6,7, l'une des
+    mieux classées du site. Le thème « apprendre » marche, on l'épaissit.
+    Angle : les trois erreurs de départ (acheter trois jeux, apprendre les
+    78 cartes par cœur, commencer par les arcanes mineurs), puis l'ordre
+    dans lequel s'y prendre. Lien obligatoire vers /formation-tarot/.
   statut: a_ecrire
 
 - slug: tirer-les-cartes-pour-soi-meme
@@ -40,18 +42,19 @@
     personnage fictif). Renvoie naturellement vers la formation.
   statut: a_ecrire
 
-- slug: cartes-inversees-faut-il-les-lire
-  titre: "Les cartes inversées : faut-il les lire ?"
+- slug: voyance-domicile-telephone-cabinet
+  titre: "À domicile, par téléphone ou en cabinet : quelle formule choisir ?"
   requetes:
-    - "cartes inversées tarot de marseille"
-    - "faut-il lire les cartes à l'envers"
-    - "tarot sens inversé signification"
+    - "voyance par téléphone ça marche"
+    - "voyance à domicile Nice"
+    - "consultation voyance téléphone ou présentiel"
+    - "voyante qui se déplace Saint-Laurent-du-Var"
   angle: >
-    Sujet clivant, et c'est l'intérêt : donner une position tranchée et
-    argumentée plutôt qu'un tour d'horizon mou. Dire ce que Natacha fait,
-    elle, et pourquoi. Préciser que ça se décide une fois pour toutes et
-    qu'on ne change pas d'avis en cours de tirage.
-  manque: "Natacha lit-elle les inversions ? Réponse indispensable avant d'écrire."
+    Remplace l'ancienne entrée « voyance-par-telephone-ca-marche », élargie
+    au local : la page /reserver/ est en position 9,3 et le site est bien
+    classé sur Nice et Saint-Laurent-du-Var. Objection commerciale directe,
+    répondre honnêtement, y compris sur ce que le présentiel apporte en plus.
+    Ne pas survendre le téléphone. Aucun tarif affiché. Lien vers /reserver/.
   statut: a_ecrire
 
 - slug: refaire-un-tirage-meme-question
@@ -64,6 +67,22 @@
     La vraie réponse n'est pas « non » mais « qu'est-ce qui a changé depuis ».
     Distinguer trois cas : la situation a bougé, la question était mal posée,
     ou la réponse ne plaisait pas. Le troisième cas est le sujet réel.
+  statut: a_ecrire
+
+- slug: voyance-cote-azur-au-dela-de-nice
+  titre: "Voyance sur la Côte d'Azur : jusqu'où je me déplace"
+  requetes:
+    - "voyante Cagnes-sur-Mer"
+    - "voyante Antibes"
+    - "voyance Villeneuve-Loubet"
+    - "cartomancienne Alpes-Maritimes"
+  angle: >
+    Extension géographique : le site est déjà classé sur Nice et
+    Saint-Laurent-du-Var, les communes voisines ne sont couvertes par aucune
+    page. Article court et concret — les communes desservies, ce qui change
+    selon la distance, et comment se passe un déplacement. Pas de tarif ni
+    de condition affichée, Natacha en discute au cas par cas.
+  manque: "Natacha doit confirmer les communes où elle accepte de se déplacer."
   statut: a_ecrire
 
 - slug: la-lune-tarot-signification
@@ -79,6 +98,19 @@
     d'information. Enchaîne bien après L'Étoile (XVII → XVIII).
   statut: a_ecrire
 
+- slug: le-pendu-tarot-signification
+  titre: "Le Pendu : attendre n'est pas subir"
+  requetes:
+    - "le pendu tarot signification"
+    - "arcane 12 tarot de marseille"
+    - "le pendu tarot amour"
+  angle: >
+    La carte la plus mal comprise après la 13. Angle : le personnage est
+    suspendu par un pied, pas par le cou, et il ne se débat pas. Une pause
+    choisie contre une pause subie — la différence tient à la position
+    dans le tirage.
+  statut: a_ecrire
+
 - slug: arcanes-mineurs-a-quoi-servent-ils
   titre: "Les arcanes mineurs servent-ils vraiment à quelque chose ?"
   requetes:
@@ -92,29 +124,32 @@
     conseille de commencer par les 22 majeurs.
   statut: a_ecrire
 
-- slug: voyance-par-telephone-ca-marche
-  titre: "Une consultation par téléphone vaut-elle une consultation en face à face ?"
+- slug: faut-il-donner-sa-date-de-naissance-tirage
+  titre: "Faut-il donner sa date de naissance pour un tirage ?"
   requetes:
-    - "voyance par téléphone ça marche"
-    - "consultation voyance téléphone ou présentiel"
-    - "différence voyance téléphone et à domicile"
+    - "pourquoi on me demande ma date de naissance voyance"
+    - "faut-il donner sa date de naissance à une voyante"
+    - "quelles informations donner pour un tirage"
   angle: >
-    Objection commerciale directe : Natacha vend les deux, et le téléphone
-    couvre toute la France. Répondre honnêtement, y compris sur ce que le
-    présentiel apporte en plus. Ne pas survendre le téléphone.
+    Question de confiance, pas de curiosité : on se la pose au moment précis
+    où l'on hésite à payer. Permet de se distinguer des praticiens qui
+    collectent des données sans expliquer à quoi elles servent. Lier la
+    politique de confidentialité, ce qui est rare et inspire confiance.
+  manque: "Natacha doit dire ce qu'elle demande réellement avant un tirage, et à quoi ça lui sert."
   statut: a_ecrire
 
-- slug: le-pendu-tarot-signification
-  titre: "Le Pendu : attendre n'est pas subir"
+- slug: cartes-inversees-faut-il-les-lire
+  titre: "Les cartes inversées : faut-il les lire ?"
   requetes:
-    - "le pendu tarot signification"
-    - "arcane 12 tarot de marseille"
-    - "le pendu tarot amour"
+    - "cartes inversées tarot de marseille"
+    - "faut-il lire les cartes à l'envers"
+    - "tarot sens inversé signification"
   angle: >
-    La carte la plus mal comprise après la 13. Angle : le personnage est
-    suspendu par un pied, pas par le cou, et il ne se débat pas. Une pause
-    choisie contre une pause subie — la différence tient à la position
-    dans le tirage.
+    Sujet clivant, et c'est l'intérêt : donner une position tranchée et
+    argumentée plutôt qu'un tour d'horizon mou. Dire ce que Natacha fait,
+    elle, et pourquoi. Préciser que ça se décide une fois pour toutes et
+    qu'on ne change pas d'avis en cours de tirage.
+  manque: "Natacha lit-elle les inversions ? Réponse indispensable avant d'écrire."
   statut: a_ecrire
 
 - slug: carte-annee-personnelle-calcul
