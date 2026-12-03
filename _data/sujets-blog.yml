@@ -82,8 +82,8 @@
     page. Article court et concret — les communes desservies, ce qui change
     selon la distance, et comment se passe un déplacement. Pas de tarif ni
     de condition affichée, Natacha en discute au cas par cas.
-  manque: "Natacha doit confirmer les communes où elle accepte de se déplacer."
-  statut: a_ecrire
+  reponse_natacha: "03.12.2026 — toute la région niçoise entre Antibes et Monaco."
+  statut: ecrit
 
 - slug: la-lune-tarot-signification
   titre: "La Lune au tarot : la carte de ce qu'on ne voit pas encore"
@@ -122,6 +122,9 @@
     quand ils apportent quelque chose et quand ils encombrent. Prolonge
     directement l'article sur le temps nécessaire pour apprendre, qui
     conseille de commencer par les 22 majeurs.
+  reponse_natacha: >
+    03.12.2026 — Natacha s'en sert pour « clarifier ou affiner un tirage ».
+    C'est son alternative aux cartes inversées, qu'elle n'utilise pas.
   statut: a_ecrire
 
 - slug: faut-il-donner-sa-date-de-naissance-tirage
@@ -135,7 +138,11 @@
     où l'on hésite à payer. Permet de se distinguer des praticiens qui
     collectent des données sans expliquer à quoi elles servent. Lier la
     politique de confidentialité, ce qui est rare et inspire confiance.
-  manque: "Natacha doit dire ce qu'elle demande réellement avant un tirage, et à quoi ça lui sert."
+  reponse_natacha: >
+    03.12.2026 — dans le meilleur des cas : le prénom du·de la consultant·e,
+    le prénom des personnes tierces sur lesquelles portent les questions, la
+    date complète de naissance, et s'il·elle le souhaite le lieu et l'heure de
+    naissance pour un thème complet. Rien n'est obligatoire.
   statut: a_ecrire
 
 - slug: cartes-inversees-faut-il-les-lire
@@ -149,7 +156,11 @@
     argumentée plutôt qu'un tour d'horizon mou. Dire ce que Natacha fait,
     elle, et pourquoi. Préciser que ça se décide une fois pour toutes et
     qu'on ne change pas d'avis en cours de tirage.
-  manque: "Natacha lit-elle les inversions ? Réponse indispensable avant d'écrire."
+  reponse_natacha: >
+    03.12.2026 — NON, Natacha place toutes les cartes à l'endroit. Sa raison :
+    « le tarot est assez complet pour faire passer ses messages sans cartes
+    inversées ». Elle préfère utiliser les arcanes MINEURS pour clarifier ou
+    affiner un tirage. C'est une position tranchée, l'article doit la porter.
   statut: a_ecrire
 
 - slug: carte-annee-personnelle-calcul
