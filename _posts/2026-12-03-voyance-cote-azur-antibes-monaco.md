@@ -62,7 +62,7 @@ Le [déroulement d'une consultation](/blog/deroulement-consultation/) est le mê
 
 Dans l'idéal, trois choses, et aucune n'est obligatoire.
 
-**Votre prénom**, et **celui des personnes dont nous allons parler** s'il y en a. Un tirage sur une relation marche mieux quand je peux nommer les gens plutôt que de dire « la personne ».
+**Votre prénom**, et **celui des personnes dont nous allons parler** s'il y en a — avec leur photo si vous en avez une sous la main. Un tirage sur une relation se tient mieux quand je peux nommer les gens et mettre un visage dessus, plutôt que de dire « la personne ».
 
 **Votre date de naissance complète** — jour, mois, année.
 
