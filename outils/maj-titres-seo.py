@@ -89,7 +89,7 @@ def longueur(ligne):
 def main():
     # 1) tout vérifier avant d'écrire quoi que ce soit
     contenus = {}
-    for fichier, ancien, _ in REMPLACEMENTS:
+    for fichier, ancien, nouveau in REMPLACEMENTS:
         chemin = RACINE / fichier
         if not chemin.exists():
             sys.exit(f"ARRET — fichier introuvable : {fichier}")
@@ -97,6 +97,19 @@ def main():
         n = texte.count(ancien)
         if n != 1:
             sys.exit(f"ARRET — {fichier} : la chaîne attendue apparaît {n} fois.\n  {ancien[:90]}…")
+
+        # Garde-fou appris à la dure : ne jamais AJOUTER une clé de front
+        # matter qui existe déjà plus bas dans le fichier. Un doublon ne
+        # provoque aucune erreur — YAML garde silencieusement la DERNIÈRE
+        # valeur, donc l'ancien titre continuerait de s'afficher.
+        cles_ajoutees = {m.group(1) for ligne in nouveau.split("\n")
+                         if (m := re.match(r"^([a-z_]+):", ligne.strip()))}
+        cles_remplacees = {m.group(1) for ligne in ancien.split("\n")
+                           if (m := re.match(r"^([a-z_]+):", ligne.strip()))}
+        for cle in cles_ajoutees - cles_remplacees:
+            if re.search(rf"^{cle}:", texte, re.M):
+                sys.exit(f"ARRET — {fichier} : la clé « {cle} » existe déjà "
+                         f"dans le fichier ; la remplacer, pas l'ajouter.")
 
     # 2) appliquer
     for fichier, ancien, nouveau in REMPLACEMENTS:
