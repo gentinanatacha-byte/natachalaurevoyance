@@ -4,7 +4,7 @@ slug: voyance-sentimentale-tarot
 title: "Voyance sentimentale & Tarot"
 title_html: "Voyance <em>sentimentale</em> &amp; Tarot"
 lead: "Le Tarot de Marseille est un outil précieux pour éclairer les questions du cœur."
-meta_desc: "Le Tarot de Marseille pour éclairer les questions du cœur : rencontres, doutes, ruptures, réconciliations. Conseils par Natacha Laure, voyante à Nice."
+meta_desc: "Rencontre, doute, rupture, réconciliation : ce que les cartes éclairent d'une relation. Le Tarot montre des potentiels, pas des certitudes."
 seo_title: "Voyance sentimentale : ce que le Tarot éclaire vraiment"
 category: "Voyance pratique"
 read_time: "7 min"

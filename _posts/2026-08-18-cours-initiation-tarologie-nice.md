@@ -4,7 +4,7 @@ title_html: "Nouveau : <em>cours d'initiation à la tarologie</em> à Nice et en
 lead: Vous êtes nombreux à me demander, en fin de consultation, comment
   j'arrive à faire parler les cartes. À partir d'aujourd'hui, je vous
   l'enseigne — en leçon particulière, d'une heure, sur mesure.
-meta_desc: "Cours d'initiation à la tarologie à Nice, Saint-Laurent-du-Var ou en visio. Leçon particulière d'une heure : arcanes majeurs, tirages, lecture croisée."
+meta_desc: "Apprendre le Tarot de Marseille en tête-à-tête, pas en groupe : arcanes, symbolisme, tirages, lecture croisée. À Nice, Saint-Laurent-du-Var ou en visio."
 category: Actualités
 date: 2026-08-18T10:00:00.000+02:00
 read_time: 6 min
@@ -16,7 +16,7 @@ related:
   - comment-poser-une-bonne-question-au-tarot
   - histoire-tarot-marseille
 # Titre court pour Google : le H1 de la page reste « title ».
-seo_title: "Cours d'initiation à la tarologie à Nice et en visio"
+seo_title: "Cours de tarot à Nice ou en visio — leçon particulière d'1 h"
 ---
 C'est une phrase que j'entends presque à chaque fin de séance, souvent au moment où l'on range les cartes :
 
