@@ -78,7 +78,7 @@ Deux choses s'apprennent mal en autodidacte, et il vaut mieux le savoir avant de
 
 **Changer de jeu tous les deux mois.** Chaque jeu a ses codes graphiques. En changer sans cesse empêche les images de s'imprimer. Gardez le même pendant au moins un an.
 
-**Ne tirer que pour soi, et seulement quand ça ne va pas.** Vous ne verrez alors que ce que vous craignez. Tirez aussi des jours ordinaires, sur des questions sans enjeu — c'est là qu'on apprend à distinguer une lecture d'une projection.
+**Ne tirer que pour soi, et seulement quand ça ne va pas.** Vous ne verrez alors que ce que vous craignez. Tirez aussi des jours ordinaires, sur des questions sans enjeu — c'est là qu'on apprend à [distinguer une lecture d'une projection](/blog/tirer-les-cartes-pour-soi-meme/).
 
 ## Par où commencer cette semaine, sans rien dépenser
 

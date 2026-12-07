@@ -27,7 +27,17 @@
     Angle : les trois erreurs de départ (acheter trois jeux, apprendre les
     78 cartes par cœur, commencer par les arcanes mineurs), puis l'ordre
     dans lequel s'y prendre. Lien obligatoire vers /formation-tarot/.
-  statut: a_ecrire
+  statut: pause
+  note: >
+    07.12.2026 — mis en pause par l'automatisation : doublon. L'angle prévu
+    (les trois erreurs de départ, puis par où commencer) est déjà traité mot
+    pour mot par deux sections de /blog/combien-de-temps-apprendre-tarot-marseille/
+    (« Les trois erreurs qui font perdre un an » et « Par où commencer cette
+    semaine, sans rien dépenser »). Et la requête « cours de tarot Nice » est
+    déjà tenue par /blog/cours-initiation-tarologie-nice/, en position 6,7 —
+    la page la mieux classée du site. Publier cet article la mettrait en
+    concurrence avec elle-même. À relancer seulement sous un angle qui ne
+    recoupe ni l'un ni l'autre.
 
 - slug: tirer-les-cartes-pour-soi-meme
   titre: "Pourquoi est-il si difficile de tirer les cartes pour soi-même ?"
@@ -40,7 +50,7 @@
     montrent qu'on est en train de projeter, et les garde-fous concrets
     (dater et garder ses tirages, relire trois mois après, tirer pour un
     personnage fictif). Renvoie naturellement vers la formation.
-  statut: a_ecrire
+  statut: ecrit
 
 - slug: voyance-domicile-telephone-cabinet
   titre: "À domicile, par téléphone ou en cabinet : quelle formule choisir ?"
