@@ -1016,7 +1016,17 @@ sitemap: true
           Au-delà, la leçon se donne en visio, avec le même contenu.
         </p>
 
-        <a href="#contact-form" class="btn btn-gold" data-formule="Cours d'initiation à la tarologie (1h) — 40 € en visio / 50 € à domicile"><span>Organiser ma leçon</span></a>
+        <!-- 08.12.2026 — Ce bouton menait au formulaire de contact : quelqu'un
+             de décidé devait écrire un message et attendre une réponse. Il mène
+             maintenant à la réservation en ligne, créneaux réels et paiement.
+             Le data-formule a sauté avec : le script de la ligne ~1590 ne cible
+             que les liens vers #contact-form, il ne détournera donc pas
+             celui-ci. Le formulaire reste accessible juste en dessous, pour
+             celles et ceux qui préfèrent poser une question d'abord. -->
+        <a href="/cours-de-tarot/" class="btn btn-gold"><span>Réserver ma leçon</span></a>
+        <p class="cours-tarot-zone" style="margin-top:1rem">
+          Une question avant de réserver ? <a href="#contact-form">Écrivez-moi</a>.
+        </p>
       </div>
     </article>
 

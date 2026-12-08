@@ -98,9 +98,9 @@ Ce n'est pas non plus une consultation déguisée. Pendant la leçon, on n'est p
 
 ## Réserver votre leçon
 
-Les leçons se réservent comme une consultation, par téléphone ou par le formulaire de contact. Dites-moi simplement où vous en êtes avec les cartes — débutant·e complet·ète ou déjà un peu pratiquant·e — pour que je prépare la séance en conséquence.
+Les leçons se réservent directement en ligne : vous choisissez la visio ou le domicile, puis votre créneau parmi mes disponibilités réelles. Dites-moi simplement, dans le message, où vous en êtes avec les cartes — débutant·e complet·ète ou déjà un peu pratiquant·e — pour que je prépare la séance en conséquence.
 
-**[Réserver mon cours d'initiation](/#contact)**
+**[Réserver mon cours de tarot](/cours-de-tarot/)**
 
 Deux lectures utiles avant de commencer : [combien de temps il faut réellement pour apprendre à lire le Tarot](/blog/combien-de-temps-apprendre-tarot-marseille/), et [comment formuler une question qui rend un tirage lisible](/blog/comment-poser-une-bonne-question-au-tarot/) — c'est la compétence qui manque le plus souvent aux autodidactes.
 

@@ -803,7 +803,8 @@
           codeSaisi = saisi;
           champ.value = saisi.toUpperCase();
           champ.disabled = true;
-          bouton.hidden = true;
+          bouton.textContent = "Retirer";
+          bouton.disabled = false;
           dire("Code appliqué. Les tarifs ci-dessous sont les vôtres.", true);
 
           // La grille change : la formule déjà retenue n'existe plus sous
@@ -820,7 +821,25 @@
         });
     }
 
-    bouton.addEventListener("click", appliquer);
+    // Retirer le code et revenir au tarif public. Sans ce geste, la personne
+    // venue de la radio qui voudrait finalement un cours de tarot serait
+    // coincée : un code de consultation masque les cours, et seule une
+    // actualisation de la page la sortirait de là. Elle partirait avant.
+    function retirer() {
+      codeSaisi = null;
+      champ.disabled = false;
+      champ.value = "";
+      retour.hidden = true;
+      bouton.textContent = "Appliquer";
+      bouton.disabled = false;
+      formule = null;
+      charger();
+      champ.focus();
+    }
+
+    bouton.addEventListener("click", function () {
+      if (codeSaisi) retirer(); else appliquer();
+    });
     champ.addEventListener("keydown", function (e) {
       if (e.key === "Enter") { e.preventDefault(); appliquer(); }
     });
