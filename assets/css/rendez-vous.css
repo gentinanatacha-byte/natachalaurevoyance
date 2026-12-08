@@ -630,3 +630,61 @@
   .rv-barre-marque { font-size: 15px; }
   .rv-barre-retour { font-size: 15px; }
 }
+
+/* ─── Code promotionnel ────────────────────────────────────────────────
+   08.12.2026 — Un code annoncé à la radio (RADIO06) ouvre une grille
+   tarifaire à part. Le bloc reste discret : la très grande majorité des
+   visiteuses n'a pas de code, et un champ vide bien visible fait croire
+   qu'on rate une remise. Mêmes règles que le reste de la page : 17 px
+   minimum, zone tactile de 52 px. */
+
+.rv-code-bloc { margin: 30px 0 0; }
+
+.rv-code-ligne {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+}
+.rv-code-intro {
+  margin: 0 4px 0 0;
+  font-size: 17px; color: var(--rv-gris);
+}
+.rv-code-champ {
+  flex: 1 1 170px; min-width: 0;
+  min-height: 52px; padding: 0 16px;
+  background: rgba(255,255,255,.05);
+  border: 1.5px solid rgba(184,132,58,.34);
+  border-radius: 10px;
+  font-family: var(--rv-sans); font-size: 17px; letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--rv-blanc);
+}
+.rv-code-champ::placeholder { color: var(--rv-gris); letter-spacing: .04em; opacity: .7; }
+.rv-code-champ:focus {
+  outline: none;
+  border-color: var(--rv-or-cl);
+  box-shadow: 0 0 0 3px rgba(184,132,58,.2);
+}
+.rv-code-champ:disabled {
+  background: rgba(127,191,143,.08);
+  border-color: rgba(127,191,143,.4);
+  color: var(--rv-or-pale);
+  -webkit-text-fill-color: var(--rv-or-pale); /* Safari grise sinon */
+  opacity: 1;
+}
+.rv-code-valider {
+  min-height: 52px; padding: 0 22px;
+  background: transparent;
+  border: 1.5px solid var(--rv-or);
+  border-radius: 10px;
+  font-family: var(--rv-sans); font-size: 16px; font-weight: 600;
+  letter-spacing: .04em; color: var(--rv-or-cl);
+  cursor: pointer; transition: background .25s, color .25s;
+}
+.rv-code-valider:hover:not(:disabled) { background: var(--rv-or); color: var(--rv-noir); }
+.rv-code-valider:disabled { opacity: .5; cursor: default; }
+
+.rv-code-retour {
+  margin: 10px 0 0;
+  font-size: 16.5px; line-height: 1.45;
+}
+.rv-code-ok { color: var(--rv-vert); }
+.rv-code-ko { color: var(--rv-rouge); }

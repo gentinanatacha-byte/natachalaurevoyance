@@ -103,6 +103,21 @@ permalink: /reserver/
        remplit ensuite ses coordonnées pour tenir un rendez-vous qu'on
        s'est déjà représenté, pas pour « voir ».
        ═══════════════════════════════════════════════════════════════════ -->
+  <!-- Le code promotionnel, avant le choix de la formule : saisi après,
+       il faudrait rechoisir, puisque les tarifs changent. Pas de numéro
+       d'étape — ce n'en est pas une, la plupart des gens n'ont pas de
+       code et ne doivent pas croire qu'ils ratent quelque chose. -->
+  <section class="rv-code-bloc" id="rv-code-bloc">
+    <div class="rv-code-ligne">
+      <p class="rv-code-intro"><label for="rv-code">Vous avez un code ?</label></p>
+      <input type="text" id="rv-code" class="rv-code-champ"
+             inputmode="text" autocomplete="off" autocapitalize="characters"
+             spellcheck="false" maxlength="24" placeholder="Votre code">
+      <button type="button" id="rv-code-valider" class="rv-code-valider">Appliquer</button>
+    </div>
+    <p class="rv-code-retour" id="rv-code-retour" role="status" aria-live="polite" hidden></p>
+  </section>
+
   <!-- Le choix de la formule. Masqué tant que le lien n'en propose qu'une :
        les deux pages privées n'offrent que l'heure au téléphone, et leur
        parcours ne doit pas s'allonger d'un geste. -->

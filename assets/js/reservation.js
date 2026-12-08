@@ -95,7 +95,13 @@
   // Le code du lien, déclaré dans l'en-tête de chaque page. C'est lui qui
   // décide des formules proposées ET du tarif : la page n'envoie jamais de
   // prix, elle dit seulement d'où vient la cliente.
+  // Un code saisi par la visiteuse remplace le lien de la page : le serveur
+  // renvoie alors la grille tarifaire de ce code. Il n'est posé ici qu'après
+  // avoir été vérifié auprès du serveur — voir brancherCode() plus bas.
+  var codeSaisi = null;
+
   function lienDeLaPage() {
+    if (codeSaisi) return codeSaisi;
     var m = document.querySelector('meta[name="rv-lien"]');
     return (m && m.getAttribute("content")) || "public";
   }
@@ -759,6 +765,79 @@
         if (window.console) console.error("rendez-vous :", err);
   }
 
+  // ─── Code promotionnel ───────────────────────────────────────────────
+  // Le code ne fait que désigner une grille tarifaire au serveur. La page
+  // n'envoie toujours aucun prix : un code inventé dans la console ne
+  // donne donc rien d'autre qu'un refus.
+  function brancherCode() {
+    var champ  = document.getElementById("rv-code");
+    var bouton = document.getElementById("rv-code-valider");
+    var retour = document.getElementById("rv-code-retour");
+    if (!champ || !bouton || !retour) return;
+
+    function dire(texte, bon) {
+      retour.textContent = texte;
+      retour.className = "rv-code-retour " + (bon ? "rv-code-ok" : "rv-code-ko");
+      retour.hidden = false;
+    }
+
+    function appliquer() {
+      // Ces codes se disent à l'oral, à la radio. On accepte donc RADIO06,
+      // radio06 et Radio06 sans distinction, et on retire les espaces
+      // qu'un clavier de téléphone glisse volontiers au passage.
+      var saisi = champ.value.trim().toLowerCase().replace(/\s+/g, "");
+      if (!saisi) { champ.focus(); return; }
+
+      bouton.disabled = true;
+      var libelle = bouton.textContent;
+      bouton.textContent = "…";
+
+      fetch(CONFIG.API + "?lien=" + encodeURIComponent(saisi), { cache: "no-store" })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (!data || data.erreur || !data.formules || !data.formules.length) {
+            throw new Error("code inconnu");
+          }
+          if (!data.ouverte) throw new Error("code fermé");
+
+          codeSaisi = saisi;
+          champ.value = saisi.toUpperCase();
+          champ.disabled = true;
+          bouton.hidden = true;
+          dire("Code appliqué. Les tarifs ci-dessous sont les vôtres.", true);
+
+          // La grille change : la formule déjà retenue n'existe plus sous
+          // ce code, il faut la laisser rechoisir sur les nouveaux prix.
+          formule = null;
+          charger();
+        })
+        .catch(function (err) {
+          dire("Ce code n'est pas reconnu. Vérifiez l'orthographe, " +
+               "ou réservez simplement au tarif affiché.", false);
+          bouton.disabled = false;
+          bouton.textContent = libelle;
+          if (window.console) console.info("code promotionnel :", err.message);
+        });
+    }
+
+    bouton.addEventListener("click", appliquer);
+    champ.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") { e.preventDefault(); appliquer(); }
+    });
+
+    // Un code peut aussi arriver par l'adresse : /reserver/?code=radio06.
+    // Pratique pour un lien court mis en bio ou dans un e-mail, quand on
+    // ne veut pas demander une saisie de plus. Dans ce cas c'est appliquer()
+    // qui déclenche le chargement, et le chargement normal est annulé :
+    // sinon la page afficherait d'abord les tarifs publics, puis les
+    // remplacerait sous les yeux de la visiteuse.
+    var depuisURL = new URLSearchParams(window.location.search).get("code");
+    if (depuisURL) { champ.value = depuisURL; appliquer(); return true; }
+    return false;
+  }
+
+  var codeDepuisURL = brancherCode();
+
   // Quand une étape s'ajoute devant, les suivantes se décalent. Laisser
   // deux « 1 » à l'écran suffit à faire douter.
   function renumeroterEtapes() {
@@ -776,5 +855,5 @@
   el.pays.addEventListener("change", rafraichirApercu);
   el.form.addEventListener("submit", envoyer);
   ecranRetour();
-  charger();
+  if (!codeDepuisURL) charger();
 })();
