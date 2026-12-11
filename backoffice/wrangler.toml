@@ -10,7 +10,7 @@ not_found_handling = "single-page-application"
 
 [vars]
 # Domaine d'équipe Cloudflare Access, par exemple "natacha.cloudflareaccess.com"
-ACCESS_EQUIPE = "A-RENSEIGNER.cloudflareaccess.com"
+ACCESS_EQUIPE = "natacha-laure.cloudflareaccess.com"
 # Identifiant « Application Audience (AUD) Tag » de l'application Access
 ACCESS_AUD = "A-RENSEIGNER"
 # Adresses e-mail autorisées, séparées par des virgules
