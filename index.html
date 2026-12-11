@@ -388,7 +388,9 @@ sitemap: true
          À retirer après le 25 décembre : ce bloc + ses styles dans
          assets/css/noel-bandeau.css. ══════════════════════════════ -->
     {%- assign aujourdhui = site.time | date: "%Y-%m-%d" -%}
-    {%- if R.promo.active and R.promo.titre != "" -%}{%- unless R.promo.fin != "" and R.promo.fin < aujourdhui %}
+    {%- assign promo_finie = false -%}
+    {%- if R.promo.fin -%}{%- assign promo_fin = R.promo.fin | date: "%Y-%m-%d" -%}{%- if promo_fin < aujourdhui -%}{%- assign promo_finie = true -%}{%- endif -%}{%- endif -%}
+    {%- if R.promo.active and R.promo.titre and promo_finie == false %}
     <a href="{{ R.promo.lien | default: '#contact' }}" class="noel-promo" data-fin="{{ R.promo.fin }}">
       <span class="noel-promo-texte">
         <span class="noel-promo-titre">{{ R.promo.titre }}</span>
@@ -407,7 +409,7 @@ sitemap: true
       <span class="noel-promo-cta">Cliquez ici&nbsp;→</span>
     </a>
     <script>(function(){var b=document.querySelector('.noel-promo[data-fin]');var f=b&&b.getAttribute('data-fin');if(f&&new Date().toISOString().slice(0,10)>f)b.remove();})();</script>
-    {%- endunless -%}{%- endif %}
+    {%- endif %}
 
     <img src="/assets/images/logo-natacha-laure-400.webp" alt="Natacha Laure Voyance - Voyante Cartomancienne Nice" class="hero-logo reveal" data-delay="50" width="400" height="400" fetchpriority="high">
     <h1 class="eyebrow reveal" data-delay="200">Voyante &amp; Cartomancienne à Nice · Tarot de Marseille</h1>
