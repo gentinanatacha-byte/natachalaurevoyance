@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tableau de bord — Natacha Laure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Raleway:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="appli">
+  <aside class="barre">
+    <div class="marque">
+      <span class="marque-titre">Natacha Laure</span>
+      <span class="marque-sous">Tableau de bord</span>
+    </div>
+
+    <div class="sites" role="tablist" aria-label="Choisir le site"></div>
+
+    <nav class="menu" aria-label="Menu">
+      <a href="#/accueil" data-vue="accueil"><span aria-hidden="true">◈</span> Accueil</a>
+      <a href="#/articles" data-vue="articles"><span aria-hidden="true">✎</span> Articles</a>
+      <a href="#/sujets" data-vue="sujets"><span aria-hidden="true">☰</span> Sujets à venir</a>
+      <a href="#/images" data-vue="images"><span aria-hidden="true">▣</span> Images</a>
+    </nav>
+
+    <div class="pied-barre">
+      <a class="voir-site" target="_blank" rel="noopener">Voir le site ↗</a>
+      <span class="qui"></span>
+    </div>
+  </aside>
+
+  <main id="contenu" tabindex="-1">
+    <p class="chargement">Chargement…</p>
+  </main>
+</div>
+
+<div class="notif" role="status" aria-live="polite"></div>
+
+<script src="/vendor/marked.min.js" defer></script>
+<script src="/vendor/purify.min.js" defer></script>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

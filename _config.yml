@@ -89,6 +89,8 @@ exclude:
   - node_modules
   - vendor
   - .gitignore
+  # Tableau de bord (Cloudflare Worker), à ne pas publier avec le site.
+  - backoffice
   # ⚠ Notes techniques internes : NE JAMAIS les publier.
   # Les jokers ci-dessous valent pour tout fichier déposé plus tard : si un
   # A-LIRE ou un LISEZ-MOI atterrit par mégarde dans le dépôt, il ne

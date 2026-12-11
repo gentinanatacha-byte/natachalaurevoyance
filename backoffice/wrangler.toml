@@ -1,0 +1,20 @@
+# Tableau de bord de Natacha — Worker Cloudflare
+name = "tableau-de-bord-natacha"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[vars]
+# Domaine d'équipe Cloudflare Access, par exemple "natacha.cloudflareaccess.com"
+ACCESS_EQUIPE = "A-RENSEIGNER.cloudflareaccess.com"
+# Identifiant « Application Audience (AUD) Tag » de l'application Access
+ACCESS_AUD = "A-RENSEIGNER"
+# Adresses e-mail autorisées, séparées par des virgules
+EMAILS_AUTORISES = "natachalaure.voyance@gmail.com"
+
+# Le jeton GitHub n'est JAMAIS écrit ici. Il se dépose avec :
+#   npx wrangler secret put GITHUB_JETON

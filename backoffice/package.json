@@ -1,0 +1,19 @@
+{
+  "name": "tableau-de-bord-natacha",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.1",
+    "marked": "^15.0.12",
+    "yaml": "^2.6.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "wrangler": "^4.0.0"
+  }
+}
