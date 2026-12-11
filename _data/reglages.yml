@@ -38,8 +38,14 @@ promo:
   fin: "2026-12-25"
 
 horaires:
-  jours: ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"]
-  ouverture: "09:00"
-  fermeture: "19:00"
+  # Une ligne par plage d'horaires (par exemple la semaine, puis le samedi).
+  plages:
+    - jours: ["lundi", "mardi", "mercredi", "jeudi", "vendredi"]
+      ouverture: "09:00"
+      fermeture: "19:00"
+    - jours: ["samedi"]
+      ouverture: "10:00"
+      fermeture: "15:00"
+  # Phrases calculées par le tableau de bord, prêtes à afficher.
   texte_jours: "du lundi au samedi"
-  texte_heures: "de 9h à 19h"
+  texte: "du lundi au vendredi de 9h à 19h, et le samedi de 10h à 15h"

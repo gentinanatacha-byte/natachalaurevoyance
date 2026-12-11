@@ -47,12 +47,12 @@ sitemap: true
     "https://www.pagesjaunes.fr/pros/65053564",
     "https://www.francevoyants.fr/voyant/saint-laurent-du-var/natacha-laure-voyance"
   ],
-  "openingHoursSpecification": [{
+  "openingHoursSpecification": [{% for plage in R.horaires.plages %}{
     "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [{% include jours-schema.html %}],
-    "opens": "{{ R.horaires.ouverture }}",
-    "closes": "{{ R.horaires.fermeture }}"
-  }],
+    "dayOfWeek": [{% include jours-schema.html jours=plage.jours %}],
+    "opens": "{{ plage.ouverture }}",
+    "closes": "{{ plage.fermeture }}"
+  }{% unless forloop.last %}, {% endunless %}{% endfor %}],
   "currenciesAccepted": "EUR",
   "paymentAccepted": "Espèces, Carte bancaire en ligne",
   "address": {
@@ -1492,7 +1492,7 @@ sitemap: true
     </div>
 
     <p class="contact-hours reveal" data-delay="500">
-      Consultations disponibles {{ R.horaires.texte_jours }}, {{ R.horaires.texte_heures }}.<br>
+      Consultations disponibles {{ R.horaires.texte }}.<br>
       Réponse sous 24h.
     </p>
   </div>
