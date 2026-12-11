@@ -8,5 +8,7 @@
     "directory": "./_site",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
-  }
+  },
+  // Journal des visites dans l'onglet Observability, pour repérer une panne.
+  "observability": { "enabled": true }
 }
