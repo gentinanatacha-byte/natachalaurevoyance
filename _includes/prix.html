@@ -1,0 +1,12 @@
+{%- comment -%}
+  Remplace les repères [[cle]] d'un texte (souvent une description
+  Google écrite dans l'en-tête de la page) par le tarif des réglages.
+  Ex. « Dès [[evenement_des]] € » → « Dès 450 € ».
+{%- endcomment -%}
+{%- assign texte = include.texte -%}
+{%- for t in site.data.reglages.tarifs -%}
+{%- capture repere -%}[[{{ t[0] }}]]{%- endcapture -%}
+{%- assign valeur = t[1] | append: "" -%}
+{%- assign texte = texte | replace: repere, valeur -%}
+{%- endfor -%}
+{{- texte -}}

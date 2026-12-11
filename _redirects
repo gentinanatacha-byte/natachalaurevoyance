@@ -1,0 +1,15 @@
+---
+layout: null
+sitemap: false
+permalink: /_redirects
+---
+# Redirections lues par Cloudflare (équivalent du netlify.toml).
+# Le passage en https et de www vers sans-www est réglé dans Cloudflare
+# (Règles de redirection), pas ici : ce fichier ne voit que les chemins.
+
+# Les fichiers bruts des articles (/_posts/…) ont été indexés par Google
+# par le passé : chacun renvoie définitivement vers son vrai article.
+{% for post in site.posts -%}
+/{{ post.path | remove: ".md" | remove: ".markdown" }}/ {{ post.url }} 301
+/{{ post.path | remove: ".md" | remove: ".markdown" }} {{ post.url }} 301
+{% endfor -%}

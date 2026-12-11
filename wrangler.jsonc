@@ -1,0 +1,12 @@
+// Publication du site sur Cloudflare (Workers, fichiers statiques).
+// Cloudflare construit le site avec « bundle exec jekyll build », puis
+// met en ligne le dossier _site. Rien d'autre à régler ici.
+{
+  "name": "natachalaurevoyance",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./_site",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

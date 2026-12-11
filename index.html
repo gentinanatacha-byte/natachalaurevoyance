@@ -2,6 +2,8 @@
 layout: null
 sitemap: true
 ---
+{%- assign R = site.data.reglages -%}
+{%- assign T = R.tarifs -%}
 <!DOCTYPE html>
 <html lang="fr-FR">
 <head>
@@ -47,9 +49,9 @@ sitemap: true
   ],
   "openingHoursSpecification": [{
     "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-    "opens": "09:00",
-    "closes": "19:00"
+    "dayOfWeek": [{% include jours-schema.html %}],
+    "opens": "{{ R.horaires.ouverture }}",
+    "closes": "{{ R.horaires.fermeture }}"
   }],
   "currenciesAccepted": "EUR",
   "paymentAccepted": "Espèces, Carte bancaire en ligne",
@@ -81,7 +83,7 @@ sitemap: true
         "@type": "Offer",
         "name": "Cours d'initiation à la tarologie — visio",
         "description": "Leçon particulière d'une heure pour apprendre à lire le Tarot de Marseille : arcanes majeurs, symbolisme, numérologie, tirages et lecture croisée.",
-        "price": "40",
+        "price": "{{ T.cours_visio }}",
         "priceCurrency": "EUR",
         "availability": "https://schema.org/InStock",
         "url": "https://natachalaurevoyance.fr/#cours-tarot"
@@ -90,7 +92,7 @@ sitemap: true
         "@type": "Offer",
         "name": "Cours d'initiation à la tarologie — à domicile",
         "description": "Leçon particulière d'une heure à domicile, entre Nice et Saint-Laurent-du-Var.",
-        "price": "50",
+        "price": "{{ T.cours_domicile }}",
         "priceCurrency": "EUR",
         "availability": "https://schema.org/InStock",
         "areaServed": ["Nice", "Saint-Laurent-du-Var", "Cagnes-sur-Mer"],
@@ -192,7 +194,7 @@ sitemap: true
       "@type": "CourseInstance",
       "courseMode": "online",
       "courseWorkload": "PT1H",
-      "offers": { "@type": "Offer", "price": "40", "priceCurrency": "EUR" }
+      "offers": { "@type": "Offer", "price": "{{ T.cours_visio }}", "priceCurrency": "EUR" }
     },
     {
       "@type": "CourseInstance",
@@ -202,7 +204,7 @@ sitemap: true
         "@type": "Place",
         "address": { "@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "Alpes-Maritimes", "addressCountry": "FR" }
       },
-      "offers": { "@type": "Offer", "price": "50", "priceCurrency": "EUR" }
+      "offers": { "@type": "Offer", "price": "{{ T.cours_domicile }}", "priceCurrency": "EUR" }
     },
     {
       "@type": "CourseInstance",
@@ -210,7 +212,7 @@ sitemap: true
       "courseMode": "online",
       "courseWorkload": "P1D",
       "maximumAttendeeCapacity": 8,
-      "offers": { "@type": "Offer", "price": "120", "priceCurrency": "EUR" }
+      "offers": { "@type": "Offer", "price": "{{ T.formation_visio }}", "priceCurrency": "EUR" }
     },
     {
       "@type": "CourseInstance",
@@ -222,7 +224,7 @@ sitemap: true
         "@type": "Place",
         "address": { "@type": "PostalAddress", "addressLocality": "Nice", "addressRegion": "Alpes-Maritimes", "addressCountry": "FR" }
       },
-      "offers": { "@type": "Offer", "price": "140", "priceCurrency": "EUR" }
+      "offers": { "@type": "Offer", "price": "{{ T.formation_presentiel }}", "priceCurrency": "EUR" }
     }
   ]
 }
@@ -385,17 +387,27 @@ sitemap: true
 
          À retirer après le 25 décembre : ce bloc + ses styles dans
          assets/css/noel-bandeau.css. ══════════════════════════════ -->
-    <a href="/carte-noel/" class="noel-promo">
+    {%- assign aujourdhui = site.time | date: "%Y-%m-%d" -%}
+    {%- if R.promo.active and R.promo.titre != "" -%}{%- unless R.promo.fin != "" and R.promo.fin < aujourdhui %}
+    <a href="{{ R.promo.lien | default: '#contact' }}" class="noel-promo" data-fin="{{ R.promo.fin }}">
       <span class="noel-promo-texte">
-        <span class="noel-promo-titre">Carte cadeau de Noël</span>
-        <span class="noel-promo-sous">Une heure de voyance par téléphone, à offrir</span>
+        <span class="noel-promo-titre">{{ R.promo.titre }}</span>
+        {%- if R.promo.sous_titre != "" %}
+        <span class="noel-promo-sous">{{ R.promo.sous_titre }}</span>
+        {%- endif %}
       </span>
+      {%- if R.promo.prix %}
       <span class="noel-promo-prix">
-        <s>70&nbsp;€</s>
-        <strong>50&nbsp;€</strong>
+        {%- if R.promo.prix_barre and R.promo.prix_barre > R.promo.prix %}
+        <s>{{ R.promo.prix_barre }}&nbsp;€</s>
+        {%- endif %}
+        <strong>{{ R.promo.prix }}&nbsp;€</strong>
       </span>
+      {%- endif %}
       <span class="noel-promo-cta">Cliquez ici&nbsp;→</span>
     </a>
+    <script>(function(){var b=document.querySelector('.noel-promo[data-fin]');var f=b&&b.getAttribute('data-fin');if(f&&new Date().toISOString().slice(0,10)>f)b.remove();})();</script>
+    {%- endunless -%}{%- endif %}
 
     <img src="/assets/images/logo-natacha-laure-400.webp" alt="Natacha Laure Voyance - Voyante Cartomancienne Nice" class="hero-logo reveal" data-delay="50" width="400" height="400" fetchpriority="high">
     <h1 class="eyebrow reveal" data-delay="200">Voyante &amp; Cartomancienne à Nice · Tarot de Marseille</h1>
@@ -430,7 +442,7 @@ sitemap: true
           <strong>Faites lire votre tirage par moi, en ligne</strong>
           Vous tirez vos cartes, je vous écris sous 48 h
         </span>
-        <span class="hero-lecture-prix"><s>29&nbsp;€</s> 10&nbsp;€</span>
+        <span class="hero-lecture-prix">{% if R.lecture_ecrite.prix_barre and R.lecture_ecrite.prix_barre > R.lecture_ecrite.prix %}<s>{{ R.lecture_ecrite.prix_barre }}&nbsp;€</s> {% endif %}{{ R.lecture_ecrite.prix }}&nbsp;€</span>
       </a>
     </p>
   </div>
@@ -595,9 +607,9 @@ sitemap: true
       <div class="croix-offre">
         <p class="eyebrow">Lecture écrite de votre tirage</p>
         <p class="croix-prix">
-          {%- if site.lecture_prix_barre != "" and site.lecture_prix_barre %}<s>{{ site.lecture_prix_barre }} €</s>{% endif -%}
-          {{ site.lecture_prix }} €
-          {%- if site.lecture_prix_barre != "" and site.lecture_prix_barre %}<em>offre de lancement</em>{% endif -%}
+          {%- if R.lecture_ecrite.prix_barre != "" and R.lecture_ecrite.prix_barre %}<s>{{ R.lecture_ecrite.prix_barre }} €</s>{% endif -%}
+          {{ R.lecture_ecrite.prix }} €
+          {%- if R.lecture_ecrite.prix_barre != "" and R.lecture_ecrite.prix_barre %}<em>offre de lancement</em>{% endif -%}
         </p>
         <p class="croix-offre-detail">
           Je lis votre croix position par position et je vous écris la lecture
@@ -610,7 +622,7 @@ sitemap: true
               data-ko="L’envoi a échoué. Réessayez, ou écrivez-moi directement à contact@natachalaurevoyance.fr.">
           <input type="hidden" name="_subject" value="Tirage en croix — natachalaurevoyance.fr">
           <input type="hidden" name="origine" value="natachalaurevoyance.fr · tirage en croix (accueil)">
-          <input type="hidden" name="Tarif" value="{{ site.lecture_prix }} €">
+          <input type="hidden" name="Tarif" value="{{ R.lecture_ecrite.prix }} €">
           <input type="hidden" name="Référence" value="" data-reference>
           {% for pos in positions %}
           <input type="hidden" name="{{ forloop.index }}. {{ pos }}" value="" data-carte-tiree="{{ forloop.index }}">
@@ -644,7 +656,7 @@ sitemap: true
           </label>
 
           <button type="submit" class="btn btn-gold btn-block btn-form">
-            <span>Recevoir ma lecture — {{ site.lecture_prix }} €</span>
+            <span>Recevoir ma lecture — {{ R.lecture_ecrite.prix }} €</span>
           </button>
           <p class="croix-statut" role="status" aria-live="polite"></p>
           <p class="croix-confid">
@@ -662,7 +674,7 @@ sitemap: true
           </span>
           <a class="btn btn-gold" href="{{ site.stripe_lecture }}" rel="noopener"
              data-lien-paiement="{{ site.stripe_lecture }}">
-            <span>Régler — {{ site.lecture_prix }} €</span>
+            <span>Régler — {{ R.lecture_ecrite.prix }} €</span>
           </a>
         </div>
         {%- endif %}
@@ -673,9 +685,9 @@ sitemap: true
       <div class="croix-offre croix-offre-aurea">
         <p class="eyebrow">Lecture écrite de votre tirage</p>
         <p class="croix-prix">
-          {%- if site.lecture_prix_barre != "" and site.lecture_prix_barre %}<s>{{ site.lecture_prix_barre }} €</s>{% endif -%}
-          {{ site.lecture_prix }} €
-          {%- if site.lecture_prix_barre != "" and site.lecture_prix_barre %}<em>offre de lancement</em>{% endif -%}
+          {%- if R.lecture_ecrite.prix_barre != "" and R.lecture_ecrite.prix_barre %}<s>{{ R.lecture_ecrite.prix_barre }} €</s>{% endif -%}
+          {{ R.lecture_ecrite.prix }} €
+          {%- if R.lecture_ecrite.prix_barre != "" and R.lecture_ecrite.prix_barre %}<em>offre de lancement</em>{% endif -%}
         </p>
         <p class="croix-offre-detail">
           Vous venez de voir mes cartes. Pour une lecture écrite, on reprend le
@@ -684,7 +696,7 @@ sitemap: true
           écris, pas une machine.
         </p>
         <p class="croix-cta">
-          <a class="btn btn-gold" href="/lecture-de-tirage/"><span>Faire lire mon tirage — {{ site.lecture_prix }} €</span></a>
+          <a class="btn btn-gold" href="/lecture-de-tirage/"><span>Faire lire mon tirage — {{ R.lecture_ecrite.prix }} €</span></a>
         </p>
         <p class="croix-confid">Réponse par e-mail sous 48 heures, ou remboursé·e.</p>
       </div>
@@ -697,7 +709,7 @@ sitemap: true
 
     <noscript>
       <p class="croix-noscript">
-        <a class="btn btn-gold" href="/lecture-de-tirage/"><span>Faire lire votre tirage — {{ site.lecture_prix }} €</span></a>
+        <a class="btn btn-gold" href="/lecture-de-tirage/"><span>Faire lire votre tirage — {{ R.lecture_ecrite.prix }} €</span></a>
       </p>
     </noscript>
   </div>
@@ -723,7 +735,7 @@ sitemap: true
         question, et je vous écris ce qu'elles racontent. Réponse par e-mail sous
         48 heures, à lire et à relire quand vous voulez.
       </p>
-      <p class="lecture-ecrite-prix"><s>29 €</s> <strong>10 €</strong> <span>offre de lancement</span></p>
+      <p class="lecture-ecrite-prix">{% if R.lecture_ecrite.prix_barre and R.lecture_ecrite.prix_barre > R.lecture_ecrite.prix %}<s>{{ R.lecture_ecrite.prix_barre }} €</s> {% endif %}<strong>{{ R.lecture_ecrite.prix }} €</strong>{% if R.lecture_ecrite.prix_barre and R.lecture_ecrite.prix_barre > R.lecture_ecrite.prix %} <span>offre de lancement</span>{% endif %}</p>
       <a class="btn-gold" href="/lecture-de-tirage/">Découvrir le service</a>
     </div>
   </div>
@@ -781,7 +793,7 @@ sitemap: true
         </div>
         <div class="prestation-meta">
           <span class="prestation-mode-tag">À domicile · Nice</span>
-          <span class="prestation-price">80&nbsp;€</span>
+          <span class="prestation-price">{{ T.generale_domicile }}&nbsp;€</span>
         </div>
         <p>30 min d'analyse de votre chemin de vie et de votre situation actuelle + 30 min de questions libres. Idéale pour une première consultation ou un bilan ponctuel.</p>
         <div class="prestation-actions">
@@ -801,7 +813,7 @@ sitemap: true
         </div>
         <div class="prestation-meta">
           <span class="prestation-mode-tag">À domicile · Nice</span>
-          <span class="prestation-price">105&nbsp;€</span>
+          <span class="prestation-price">{{ T.approfondie_domicile }}&nbsp;€</span>
         </div>
         <p>45 min d'analyse complète + 45 min de questions libres. Pour explorer plusieurs aspects de votre vie en profondeur.</p>
         <div class="prestation-actions">
@@ -820,7 +832,7 @@ sitemap: true
         </div>
         <div class="prestation-meta">
           <span class="prestation-mode-tag">À domicile · Nice</span>
-          <span class="prestation-price">145&nbsp;€</span>
+          <span class="prestation-price">{{ T.complete_domicile }}&nbsp;€</span>
         </div>
         <p>1h d'analyse approfondie + 1h de questions libres. La formule la plus exhaustive pour un bilan de vie complet.</p>
         <div class="prestation-actions">
@@ -839,7 +851,7 @@ sitemap: true
         </div>
         <div class="prestation-meta">
           <span class="prestation-mode-tag">À domicile · Nice</span>
-          <span class="prestation-price">105&nbsp;€</span>
+          <span class="prestation-price">{{ T.libre_domicile }}&nbsp;€</span>
         </div>
         <p>Contenu entièrement libre et adapté à vos besoins du moment. La formule la plus souple, pour les consultants réguliers.</p>
         <div class="prestation-actions">
@@ -880,7 +892,7 @@ sitemap: true
         </div>
         <div class="prestation-meta">
           <span class="prestation-mode-tag">Par téléphone</span>
-          <span class="prestation-price">40&nbsp;€</span>
+          <span class="prestation-price">{{ T.flash_telephone }}&nbsp;€</span>
         </div>
         <p>Une question brûlante ? Deux sujets précis ? En 30 minutes chrono, un tirage ciblé et une réponse claire — sans détour.</p>
         <div class="prestation-actions">
@@ -897,7 +909,7 @@ sitemap: true
         </div>
         <div class="prestation-meta">
           <span class="prestation-mode-tag">Par téléphone</span>
-          <span class="prestation-price">70&nbsp;€</span>
+          <span class="prestation-price">{{ T.generale_telephone }}&nbsp;€</span>
         </div>
         <p>30 min d'analyse de votre chemin de vie et de votre situation actuelle + 30 min de questions libres. Accessible depuis toute la France.</p>
         <div class="prestation-actions">
@@ -917,7 +929,7 @@ sitemap: true
         </div>
         <div class="prestation-meta">
           <span class="prestation-mode-tag">Par téléphone</span>
-          <span class="prestation-price">95&nbsp;€</span>
+          <span class="prestation-price">{{ T.approfondie_telephone }}&nbsp;€</span>
         </div>
         <p>45 min d'analyse complète + 45 min de questions libres. Pour explorer plusieurs aspects de votre vie en profondeur.</p>
         <div class="prestation-actions">
@@ -936,7 +948,7 @@ sitemap: true
         </div>
         <div class="prestation-meta">
           <span class="prestation-mode-tag">Par téléphone</span>
-          <span class="prestation-price">135&nbsp;€</span>
+          <span class="prestation-price">{{ T.complete_telephone }}&nbsp;€</span>
         </div>
         <p>1h d'analyse approfondie + 1h de questions libres. La formule la plus exhaustive pour un bilan de vie complet.</p>
         <div class="prestation-actions">
@@ -955,7 +967,7 @@ sitemap: true
         </div>
         <div class="prestation-meta">
           <span class="prestation-mode-tag">Par téléphone</span>
-          <span class="prestation-price">95&nbsp;€</span>
+          <span class="prestation-price">{{ T.libre_telephone }}&nbsp;€</span>
         </div>
         <p>Contenu entièrement libre et adapté à vos besoins du moment. La formule la plus souple, pour les consultants réguliers.</p>
         <div class="prestation-actions">
@@ -1001,12 +1013,12 @@ sitemap: true
         <div class="cours-tarot-offres">
           <div class="cours-tarot-offre">
             <span class="cours-tarot-mode">💻 En visio</span>
-            <span class="cours-tarot-prix">40&nbsp;€</span>
+            <span class="cours-tarot-prix">{{ T.cours_visio }}&nbsp;€</span>
             <span class="cours-tarot-detail">1 heure · partout</span>
           </div>
           <div class="cours-tarot-offre">
             <span class="cours-tarot-mode">🏠 À domicile</span>
-            <span class="cours-tarot-prix">50&nbsp;€</span>
+            <span class="cours-tarot-prix">{{ T.cours_domicile }}&nbsp;€</span>
             <span class="cours-tarot-detail">1 heure · de Nice à Saint-Laurent-du-Var</span>
           </div>
         </div>
@@ -1060,24 +1072,24 @@ sitemap: true
         <div class="cours-tarot-offres">
           <div class="cours-tarot-offre">
             <span class="cours-tarot-mode">💻 En visio</span>
-            <span class="cours-tarot-prix">120&nbsp;€</span>
+            <span class="cours-tarot-prix">{{ T.formation_visio }}&nbsp;€</span>
             <span class="cours-tarot-detail">par personne · partout</span>
           </div>
           <div class="cours-tarot-offre">
             <span class="cours-tarot-mode">🏠 En présentiel</span>
-            <span class="cours-tarot-prix">140&nbsp;€</span>
+            <span class="cours-tarot-prix">{{ T.formation_presentiel }}&nbsp;€</span>
             <span class="cours-tarot-detail">par personne · chez vous ou en cabinet</span>
           </div>
         </div>
 
         <p class="cours-tarot-zone">
-          La journée se réserve <strong>à partir de 480 €</strong>, soit quatre
+          La journée se réserve <strong>à partir de {{ T.formation_visio | times: 4 }} €</strong>, soit quatre
           personnes en visio. En présentiel, je me déplace <strong>entre Nice et
           Saint-Laurent-du-Var</strong>, ou nous choisissons ensemble un cabinet
           à Nice. Il suffit d'une table, de chaises et d'un peu de calme.
         </p>
 
-        <a href="#contact-form" class="btn btn-gold" data-formule="Journée de formation en groupe (4 personnes minimum) — 120 € par personne en visio / 140 € en présentiel"><span>Organiser une journée</span></a>
+        <a href="#contact-form" class="btn btn-gold" data-formule="Journée de formation en groupe (4 personnes minimum) — {{ T.formation_visio }} € par personne en visio / {{ T.formation_presentiel }} € en présentiel"><span>Organiser une journée</span></a>
       </div>
     </article>
 
@@ -1111,7 +1123,7 @@ sitemap: true
             <li>Confidentialité totale chez vous</li>
             <li>Cadre détendu et personnel</li>
             <li>Tirage Tarot complet et pendule</li>
-            <li>Sur rendez-vous, du lundi au samedi</li>
+            <li>Sur rendez-vous, {{ R.horaires.texte_jours }}</li>
           </ul>
           <a href="#contact" class="btn btn-gold"><span>Réserver à domicile</span></a>
         </div>
@@ -1433,15 +1445,15 @@ sitemap: true
             <select name="formule" id="form-formule">
               <option value="">Choisir une formule…</option>
               <optgroup label="Consultation de voyance">
-                <option value="Tirage Flash (30 min) — 40 €">Tirage Flash · 30 min — 40 €</option>
-                <option value="Voyance Générale (1h) — 80 € à domicile / 70 € par téléphone">Voyance Générale · 1h — 80 € / 70 €</option>
-                <option value="Voyance Approfondie (1h30) — 105 € à domicile / 95 € par téléphone">Voyance Approfondie · 1h30 — 105 € / 95 €</option>
-                <option value="Guidance Complète (2h) — 145 € à domicile / 135 € par téléphone">Guidance Complète · 2h — 145 € / 135 €</option>
-                <option value="Voyance Libre (1h30) — 105 € à domicile / 95 € par téléphone">Voyance Libre · 1h30 — 105 € / 95 €</option>
+                <option value="Tirage Flash (30 min) — {{ T.flash_telephone }} €">Tirage Flash · 30 min — {{ T.flash_telephone }} €</option>
+                <option value="Voyance Générale (1h) — {{ T.generale_domicile }} € à domicile / {{ T.generale_telephone }} € par téléphone">Voyance Générale · 1h — {{ T.generale_domicile }} € / {{ T.generale_telephone }} €</option>
+                <option value="Voyance Approfondie (1h30) — {{ T.approfondie_domicile }} € à domicile / {{ T.approfondie_telephone }} € par téléphone">Voyance Approfondie · 1h30 — {{ T.approfondie_domicile }} € / {{ T.approfondie_telephone }} €</option>
+                <option value="Guidance Complète (2h) — {{ T.complete_domicile }} € à domicile / {{ T.complete_telephone }} € par téléphone">Guidance Complète · 2h — {{ T.complete_domicile }} € / {{ T.complete_telephone }} €</option>
+                <option value="Voyance Libre (1h30) — {{ T.libre_domicile }} € à domicile / {{ T.libre_telephone }} € par téléphone">Voyance Libre · 1h30 — {{ T.libre_domicile }} € / {{ T.libre_telephone }} €</option>
               </optgroup>
               <optgroup label="Apprendre le Tarot">
-                <option value="Cours d'initiation à la tarologie (1h) — 40 € en visio / 50 € à domicile">Cours d'initiation à la tarologie · 1h — 40 € / 50 €</option>
-                <option value="Journée de formation en groupe (4 personnes minimum) — 120 € par personne en visio / 140 € en présentiel">Journée de formation en groupe · 4 pers. min — 120 € / 140 €</option>
+                <option value="Cours d'initiation à la tarologie (1h) — {{ T.cours_visio }} € en visio / {{ T.cours_domicile }} € à domicile">Cours d'initiation à la tarologie · 1h — {{ T.cours_visio }} € / {{ T.cours_domicile }} €</option>
+                <option value="Journée de formation en groupe (4 personnes minimum) — {{ T.formation_visio }} € par personne en visio / {{ T.formation_presentiel }} € en présentiel">Journée de formation en groupe · 4 pers. min — {{ T.formation_visio }} € / {{ T.formation_presentiel }} €</option>
               </optgroup>
               <optgroup label="Sur devis">
                 <option value="Voyance &amp; Événements (mariage, EVJF, séminaire…)">Voyance &amp; Événements · sur devis</option>
@@ -1478,7 +1490,7 @@ sitemap: true
     </div>
 
     <p class="contact-hours reveal" data-delay="500">
-      Consultations disponibles du lundi au samedi, de 9h à 19h.<br>
+      Consultations disponibles {{ R.horaires.texte_jours }}, {{ R.horaires.texte_heures }}.<br>
       Réponse sous 24h.
     </p>
   </div>
@@ -1607,5 +1619,6 @@ sitemap: true
   });
 })();
 </script>
+<script>window.NL_TARIFS = {{ T | jsonify }};</script>
 </body>
 </html>

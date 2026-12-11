@@ -14,6 +14,9 @@ baseurl: ""
 # article aux yeux de Google.
 include:
   - admin
+  # Fichiers lus par Cloudflare (redirections et en-têtes HTTP).
+  - _redirects
+  - _headers
 
 # ─────────────────────────────────────────────────────────────────
 #  TIRAGE EN CROIX & PRÉCOMMANDE DU JEU  —  à remplir par Natacha
@@ -34,12 +37,8 @@ formspree_id: "mvzerbkz"
 # Change juste le mot entre guillemets, rien d'autre à toucher.
 croix_parcours: "formulaire"
 
-# Lecture écrite du tirage en croix. Les deux prix sont affichés
-# ensemble (29 € barré, 10 € en gros) : mets lecture_prix_barre à ""
-# pour faire disparaître le prix barré quand l'offre de lancement
-# sera terminée.
-lecture_prix: 10
-lecture_prix_barre: 29
+# Le prix de la lecture écrite (et l'éventuel prix barré) est désormais
+# dans _data/reglages.yml, modifiable depuis le tableau de bord.
 
 # Lien de paiement Stripe pour cette lecture écrite.
 # TANT QUE C'EST VIDE : l'étape de paiement n'apparaît pas du tout, et
@@ -89,6 +88,11 @@ exclude:
   - node_modules
   - vendor
   - .gitignore
+  # Tableau de bord (Cloudflare Worker), à ne pas publier avec le site.
+  - backoffice
+  # Réglages Cloudflare et Netlify, inutiles une fois le site publié.
+  - wrangler.jsonc
+  - netlify.toml
   # ⚠ Notes techniques internes : NE JAMAIS les publier.
   # Les jokers ci-dessous valent pour tout fichier déposé plus tard : si un
   # A-LIRE ou un LISEZ-MOI atterrit par mégarde dans le dépôt, il ne

@@ -2,13 +2,14 @@
 layout: null
 permalink: /lecture-de-tirage/
 ---
+{%- assign L = site.data.reglages.lecture_ecrite -%}
 <!DOCTYPE html>
 <html lang="fr-FR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Faire lire son tirage de tarot — réponse sous 48 h</title>
-<meta name="description" content="Posez votre question, tirez vos cartes en ligne, et recevez une lecture écrite par Natacha Laure sous 48 heures. Tirage Relationnel ou Croix Affinée compris. 10 € au lieu de 29 €, offre de lancement.">
+<meta name="description" content="Posez votre question, tirez vos cartes en ligne, et recevez une lecture écrite par Natacha Laure sous 48 heures. Tirage Relationnel ou Croix Affinée compris. {{ L.prix }} €{% if L.prix_barre and L.prix_barre > L.prix %} au lieu de {{ L.prix_barre }} €, offre de lancement{% endif %}.">
 <link rel="canonical" href="https://natachalaurevoyance.fr/lecture-de-tirage/">
 <meta name="robots" content="index, follow">
 
@@ -16,7 +17,7 @@ permalink: /lecture-de-tirage/
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Natacha Laure Voyance">
 <meta property="og:title" content="Faire lire son tirage de tarot — réponse écrite sous 48 h">
-<meta property="og:description" content="Vous tirez vos cartes, je les lis et je vous écris. Réponse personnelle sous 48 heures, 10 € pour le lancement.">
+<meta property="og:description" content="Vous tirez vos cartes, je les lis et je vous écris. Réponse personnelle sous 48 heures, {{ L.prix }} €{% if L.prix_barre and L.prix_barre > L.prix %} pour le lancement{% endif %}.">
 <meta property="og:url" content="https://natachalaurevoyance.fr/lecture-de-tirage/">
 <meta property="og:image" content="https://natachalaurevoyance.fr/assets/images/hero-lecture-site.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -68,7 +69,7 @@ permalink: /lecture-de-tirage/
         {
           "@type": "Question",
           "name": "Combien coûte une lecture de tirage ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "10 € pendant l'offre de lancement, au lieu de 29 €. Le nombre de lectures acceptées chaque jour est limité, afin que chacune reçoive le temps qu'elle mérite." }
+          "acceptedAnswer": { "@type": "Answer", "text": "{{ L.prix }} €{% if L.prix_barre and L.prix_barre > L.prix %} pendant l'offre de lancement, au lieu de {{ L.prix_barre }} €{% endif %}. Le nombre de lectures acceptées chaque jour est limité, afin que chacune reçoive le temps qu'elle mérite." }
         },
         {
           "@type": "Question",
@@ -83,7 +84,7 @@ permalink: /lecture-de-tirage/
         {
           "@type": "Question",
           "name": "Quels tirages sont proposés avec la lecture écrite ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Deux tirages, normalement payants dans l'application et compris dans les 10 € : le Tirage Relationnel, six cartes sur ce qu'une personne pense de vous, pour lequel il suffit de donner son prénom ; et la Croix Affinée, neuf cartes pour une question ouverte, dont la dernière porte la réponse. Ils ne restent pas débloqués après la lecture." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Deux tirages, normalement payants dans l'application et compris dans les {{ L.prix }} € : le Tirage Relationnel, six cartes sur ce qu'une personne pense de vous, pour lequel il suffit de donner son prénom ; et la Croix Affinée, neuf cartes pour une question ouverte, dont la dernière porte la réponse. Ils ne restent pas débloqués après la lecture." }
         },
         {
           "@type": "Question",
@@ -117,7 +118,7 @@ permalink: /lecture-de-tirage/
       avec votre question en tête, et je vous écris ce qu'elles racontent.
     </p>
     <p class="lt-prix">
-      <s>29 €</s> <strong>10 €</strong> <span>offre de lancement</span>
+      {% if L.prix_barre and L.prix_barre > L.prix %}<s>{{ L.prix_barre }} €</s> {% endif %}<strong>{{ L.prix }} €</strong>{% if L.prix_barre and L.prix_barre > L.prix %} <span>offre de lancement</span>{% endif %}
     </p>
     <p class="lt-hero-note">Réponse écrite sous 48 h — ou vous êtes remboursé·e.</p>
   </div>
@@ -152,7 +153,7 @@ permalink: /lecture-de-tirage/
 
     <p class="lt-inclus">
       Ces deux tirages sont normalement payants dans l'application.
-      <strong>Ils sont compris dans les 10 €</strong>, pour la question que vous posez.
+      <strong>Ils sont compris dans les {{ L.prix }} €</strong>, pour la question que vous posez.
     </p>
   </div>
 </section>
@@ -287,7 +288,7 @@ permalink: /lecture-de-tirage/
     <details>
       <summary>Ces deux tirages ne sont-ils pas payants d'habitude&nbsp;?</summary>
       <p>Si. Le Tirage Relationnel et la Croix Affinée coûtent 4,99 € chacun dans l'application.
-         Ici, <strong>ils sont compris dans les 10 €</strong> : vous y accédez le temps de votre
+         Ici, <strong>ils sont compris dans les {{ L.prix }} €</strong> : vous y accédez le temps de votre
          question, sans avoir à les acheter. Ils ne restent pas débloqués ensuite — pour cela,
          il faut les acquérir normalement dans la boutique d'Auréa.</p>
     </details>
@@ -339,7 +340,7 @@ permalink: /lecture-de-tirage/
       </a>
     </div>
     <p class="lt-final-note">
-      <s>29 €</s> 10 € pendant le lancement · Réponse sous 48 h · Remboursée si le délai n'est pas tenu
+      {% if L.prix_barre and L.prix_barre > L.prix %}<s>{{ L.prix_barre }} €</s> {{ L.prix }} € pendant le lancement{% else %}{{ L.prix }} €{% endif %} · Réponse sous 48 h · Remboursée si le délai n'est pas tenu
     </p>
     <p class="lt-mentions">
       Service proposé dans le cadre des

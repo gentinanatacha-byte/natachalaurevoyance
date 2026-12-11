@@ -188,6 +188,13 @@
   }
 
   // ─── MODALES DÉTAILS PRESTATIONS ───────────────────
+  // Les prix viennent des réglages du site (_data/reglages.yml), posés
+  // par la page dans window.NL_TARIFS. Le chiffre écrit ici ne sert que
+  // si la page ne les fournit pas.
+  function tarif(cle, secours) {
+    const t = window.NL_TARIFS && window.NL_TARIFS[cle];
+    return (t || secours) + ' €';
+  }
   const prestationDetails = {
     'generale-domicile': {
       eyebrow: 'Formule 1 · 1 heure',
@@ -198,7 +205,7 @@
         '30 min de questions libres, 3 questions ou plus selon le temps disponible',
         'Domaines abordés : sentimental, professionnel, proches'
       ],
-      price: '80 €',
+      price: tarif('generale_domicile', 80),
       modeLabel: 'À domicile · Nice'
     },
     'approfondie-domicile': {
@@ -210,7 +217,7 @@
         '45 min de questions libres en profondeur : sentimental, professionnel, évolution personnelle',
         'Idéale pour les situations complexes nécessitant plus de précision'
       ],
-      price: '105 €',
+      price: tarif('approfondie_domicile', 105),
       modeLabel: 'À domicile · Nice'
     },
     'complete-domicile': {
@@ -222,7 +229,7 @@
         '1h de questions libres : toutes vos interrogations, situations concernant vos proches',
         'Format complet pour une compréhension fine de votre situation globale'
       ],
-      price: '145 €',
+      price: tarif('complete_domicile', 145),
       modeLabel: 'À domicile · Nice'
     },
     'libre-domicile': {
@@ -235,7 +242,7 @@
         'Exploration sentimentale, professionnelle ou toute autre demande',
         'Idéale pour les consultants réguliers'
       ],
-      price: '105 €',
+      price: tarif('libre_domicile', 105),
       modeLabel: 'À domicile · Nice'
     },
     'generale-telephone': {
@@ -247,7 +254,7 @@
         '30 min de questions libres, 3 questions ou plus selon le temps disponible',
         'Accessible depuis toute la France'
       ],
-      price: '70 €',
+      price: tarif('generale_telephone', 70),
       modeLabel: 'Par téléphone · France entière'
     },
     'approfondie-telephone': {
@@ -259,7 +266,7 @@
         '45 min de questions libres en profondeur',
         'Même qualité d\'écoute et de précision qu\'une séance en présentiel'
       ],
-      price: '95 €',
+      price: tarif('approfondie_telephone', 95),
       modeLabel: 'Par téléphone · France entière'
     },
     'complete-telephone': {
@@ -271,7 +278,7 @@
         '1h de questions libres : toutes vos interrogations',
         'La formule la plus exhaustive accessible partout en France'
       ],
-      price: '135 €',
+      price: tarif('complete_telephone', 135),
       modeLabel: 'Par téléphone · France entière'
     },
     'libre-telephone': {
@@ -283,7 +290,7 @@
         'Réponses à vos questions, analyse d\'une situation précise ou guidance générale',
         'Souplesse maximale pour les consultants réguliers'
       ],
-      price: '95 €',
+      price: tarif('libre_telephone', 95),
       modeLabel: 'Par téléphone · France entière'
     },
    'flash-telephone': {
@@ -296,7 +303,7 @@
          'Réponse sans détour, sans superflu',
          'Règlement par virement avant la séance'
        ],
-       price: '40 €',
+       price: tarif('flash_telephone', 40),
        modeLabel: 'Par téléphone · France entière'
   },
    'evenements-domicile': {

@@ -1,0 +1,45 @@
+# Réglages du site : tarifs affichés, promotion, horaires.
+# Se modifie depuis le tableau de bord (rubrique « Réglages »).
+# Les prix sont en euros, sans le signe €.
+#
+# ⚠ Ces prix sont ceux AFFICHÉS sur le site. Le prix encaissé en ligne
+# vient d'ailleurs : la réservation par téléphone lit le sien dans
+# l'espace pro d'Auréa, la lecture écrite dans le lien de paiement
+# Stripe. Si tu changes un prix ici, change-le aussi là-bas.
+
+tarifs:
+  flash_telephone: 40
+  generale_domicile: 80
+  generale_telephone: 70
+  approfondie_domicile: 105
+  approfondie_telephone: 95
+  complete_domicile: 145
+  complete_telephone: 135
+  libre_domicile: 105
+  libre_telephone: 95
+  cours_visio: 40
+  cours_domicile: 50
+  formation_visio: 120
+  formation_presentiel: 140
+  evenement_des: 450
+  evenement_tenue: 50
+
+lecture_ecrite:
+  prix: 10
+  prix_barre: 29
+
+promo:
+  active: true
+  titre: "Carte cadeau de Noël"
+  sous_titre: "Une heure de voyance par téléphone, à offrir"
+  prix: 50
+  prix_barre: 70
+  lien: "/carte-noel/"
+  fin: "2026-12-25"
+
+horaires:
+  jours: ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"]
+  ouverture: "09:00"
+  fermeture: "19:00"
+  texte_jours: "du lundi au samedi"
+  texte_heures: "de 9h à 19h"

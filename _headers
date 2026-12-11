@@ -1,0 +1,29 @@
+---
+layout: null
+sitemap: false
+permalink: /_headers
+---
+# En-têtes HTTP lus par Cloudflare (équivalent du netlify.toml).
+
+# Images et polices : elles ne changent jamais de nom, on les garde un an.
+/assets/images/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# CSS et JavaScript gardent le même nom quand on les modifie : un jour
+# de cache seulement, pour que les visiteurs voient vite les nouveautés.
+/assets/css/*
+  Cache-Control: public, max-age=86400
+/assets/js/*
+  Cache-Control: public, max-age=86400
+
+# Le tableau de bord et le registre ne doivent jamais être indexés.
+/admin/*
+  X-Robots-Tag: noindex
+/registre/*
+  X-Robots-Tag: noindex
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

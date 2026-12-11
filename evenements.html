@@ -2,7 +2,7 @@
 title: "Animation voyance & tarot pour vos événements | Nice, Cannes, Monaco"
 # Titre court pour Google ; le titre ci-dessus reste celui de la page.
 seo_title: "Animation voyance & tarot — Nice, Cannes, Monaco"
-description: "Cartomancienne à Nice, j'anime vos soirées d'entreprise, mariages et événements privés au Tarot de Marseille. Dès 450 € tout compris, de Cannes à Monaco."
+description: "Cartomancienne à Nice, j'anime vos soirées d'entreprise, mariages et événements privés au Tarot de Marseille. Dès [[evenement_des]] € tout compris, de Cannes à Monaco."
 permalink: /evenements/
 ---
 <!DOCTYPE html>
@@ -11,7 +11,7 @@ permalink: /evenements/
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{% if page.seo_title %}{{ page.seo_title }}{% else %}{{ page.title }}{% endif %}</title>
-<meta name="description" content="{{ page.description }}">
+<meta name="description" content="{% include prix.html texte=page.description %}">
 <link rel="canonical" href="https://natachalaurevoyance.fr/evenements/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
@@ -23,7 +23,7 @@ permalink: /evenements/
 <meta property="og:site_name" content="Natacha Laure Voyance">
 <meta property="og:url" content="https://natachalaurevoyance.fr/evenements/">
 <meta property="og:title" content="Animation voyance & tarot pour vos événements · Nice, Cannes, Monaco">
-<meta property="og:description" content="Une animation originale et élégante pour vos soirées d'entreprise, mariages et événements privés. Mini-consultations au Tarot de Marseille, dès 450 € tout compris.">
+<meta property="og:description" content="Une animation originale et élégante pour vos soirées d'entreprise, mariages et événements privés. Mini-consultations au Tarot de Marseille, dès {{ site.data.reglages.tarifs.evenement_des }} € tout compris.">
 <meta property="og:image" content="https://natachalaurevoyance.fr/assets/images/evenements/natacha-animation.jpg">
 <meta property="og:image:alt" content="Natacha Laure, cartomancienne à Nice, en animation lors d'une réception">
 <meta name="twitter:card" content="summary_large_image">
@@ -100,7 +100,7 @@ permalink: /evenements/
         <div class="ev-formule-body">
           <h3>Animation Découverte</h3>
           <p class="ev-formule-duree">2 heures</p>
-          <p class="ev-formule-prix">à partir de 450 €<small>TOUT COMPRIS · DÉPLACEMENT INCLUS</small></p>
+          <p class="ev-formule-prix">à partir de {{ site.data.reglages.tarifs.evenement_des }} €<small>TOUT COMPRIS · DÉPLACEMENT INCLUS</small></p>
           <p>Des mini-consultations individuelles de 5 à 10 minutes qui circulent parmi vos invités.
              Le format idéal pour un cocktail, une soirée d'entreprise ou un anniversaire :
              chacun repart avec son moment, sans que la soirée s'arrête.</p>
@@ -140,7 +140,7 @@ permalink: /evenements/
         <div class="ev-formule-body">
           <h3>Soirée à thème</h3>
           <p class="ev-formule-duree">Durée à définir</p>
-          <p class="ev-formule-prix">Sur devis<small>SELON LA DURÉE · TENUE ACCORDÉE : 50 €</small></p>
+          <p class="ev-formule-prix">Sur devis<small>SELON LA DURÉE · TENUE ACCORDÉE : {{ site.data.reglages.tarifs.evenement_tenue }} €</small></p>
           <p>Votre soirée a un univers — Halloween, Gatsby, vénitienne, bohème, cabaret.
              Vous installez le décor, je m'y fonds : tenue accordée à votre thème, ton et
              mise en scène de la consultation ajustés à l'ambiance que vous avez créée.</p>
@@ -153,7 +153,7 @@ permalink: /evenements/
       <b>Déplacement inclus de Cannes à Monaco</b> — Nice, Antibes, Juan-les-Pins, Cagnes-sur-Mer,
       Saint-Laurent-du-Var, Villeneuve-Loubet, Mougins, Villefranche-sur-Mer, Beaulieu-sur-Mer, Èze, Menton.
       Au-delà, et partout en France, sur devis.<br>
-      Option : <b>tenue accordée au thème de votre soirée, 50 €</b>. La décoration et la scénographie de l'espace restent à la charge de l'organisateur. TVA non applicable, article 293 B du CGI.
+      Option : <b>tenue accordée au thème de votre soirée, {{ site.data.reglages.tarifs.evenement_tenue }} €</b>. La décoration et la scénographie de l'espace restent à la charge de l'organisateur. TVA non applicable, article 293 B du CGI.
     </p>
   </div>
 </section>
@@ -276,7 +276,7 @@ permalink: /evenements/
       <details class="faq-item reveal" data-delay="240">
         <summary>Pouvez-vous adapter votre tenue au thème de la soirée ?<span class="faq-icon" aria-hidden="true"></span></summary>
         <div class="faq-answer"><p>Oui : soirée Gatsby, Halloween, bohème, cabaret, vénitienne…
-          La tenue accordée à votre thème est une option à 50 €. Dites-moi l'univers de
+          La tenue accordée à votre thème est une option à {{ site.data.reglages.tarifs.evenement_tenue }} €. Dites-moi l'univers de
           votre événement et je vous propose quelque chose.</p>
           <p>Le décor, lui, reste de votre côté : c'est vous qui habillez le lieu.
           Mon rôle est de m'y fondre, pour que l'espace de consultation ait l'air
@@ -495,7 +495,7 @@ permalink: /evenements/
         {"@type":"Question","name":"L'animation convient-elle à un public d'entreprise ?",
          "acceptedAnswer":{"@type":"Answer","text":"Oui. L'approche y est volontairement ludique et bienveillante : on parle d'intuition, de chemin et d'élan, jamais de prédiction brutale."}},
         {"@type":"Question","name":"Pouvez-vous adapter votre tenue au thème de la soirée ?",
-         "acceptedAnswer":{"@type":"Answer","text":"Oui : Gatsby, Halloween, bohème, cabaret, vénitienne. La tenue accordée au thème est une option à 50 €. Le décor du lieu est installé par l'organisateur."}},
+         "acceptedAnswer":{"@type":"Answer","text":"Oui : Gatsby, Halloween, bohème, cabaret, vénitienne. La tenue accordée au thème est une option à {{ site.data.reglages.tarifs.evenement_tenue }} €. Le décor du lieu est installé par l'organisateur."}},
         {"@type":"Question","name":"Comment se passe la réservation ?",
          "acceptedAnswer":{"@type":"Answer","text":"Une demande via le formulaire de devis, une réponse sous 24 heures avec un devis personnalisé, et la date est bloquée à la signature. TVA non applicable, article 293 B du CGI."}}
       ]

@@ -1,0 +1,8 @@
+{%- comment -%} Jours d'ouverture (réglages) traduits pour Google (schema.org). {%- endcomment -%}
+{%- assign en = "lundi:Monday,mardi:Tuesday,mercredi:Wednesday,jeudi:Thursday,vendredi:Friday,samedi:Saturday,dimanche:Sunday" | split: "," -%}
+{%- assign premier = true -%}
+{%- for j in site.data.reglages.horaires.jours -%}
+{%- for paire in en -%}{%- assign kv = paire | split: ":" -%}
+{%- if kv[0] == j -%}{%- unless premier -%}, {% endunless -%}"{{ kv[1] }}"{%- assign premier = false -%}{%- endif -%}
+{%- endfor -%}
+{%- endfor -%}
