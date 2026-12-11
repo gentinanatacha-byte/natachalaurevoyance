@@ -9,6 +9,7 @@ import {
   lireArticle, ecrireArticle, slugDuFichier, fabriquerSlug,
   liensInternes, compterMots, lireSujets, ecrireSujets,
 } from './articles.js';
+import { lireReglages, appliquerReglages, ErreurReglage } from './reglages.js';
 
 const TAILLE_MAX_IMAGE = 4 * 1024 * 1024; // 4 Mo par fichier, largement assez en WebP
 
@@ -29,7 +30,7 @@ export default {
         }
         return json({ erreur: `GitHub : ${e.message}` }, 502);
       }
-      if (e instanceof ErreurClient) return json({ erreur: e.message }, 400);
+      if (e instanceof ErreurClient || e instanceof ErreurReglage) return json({ erreur: e.message }, 400);
       return json({ erreur: 'Erreur inattendue. Réessayez dans un instant.' }, 500);
     }
   },
@@ -58,6 +59,7 @@ export async function routerApi(requete, url, env, personne, fetchImpl) {
   if (morceaux[0] === 'sites') {
     return json(Object.values(SITES).map((s) => ({
       id: s.id, nom: s.nom, url: s.url, champs: s.champs, categories: s.categories, images: s.images,
+      reglages: s.reglages || null,
     })));
   }
 
@@ -150,6 +152,36 @@ export async function routerApi(requete, url, env, personne, fetchImpl) {
         texte: ecrireSujets(bandeau, d.sujets),
         sha,
         message: `Liste des sujets mise à jour${signature}`,
+      });
+      return json({ ok: true, sha: r.content.sha });
+    }
+  }
+
+  // ── Réglages : tarifs, promotion, horaires ────────────────────────
+  if (action === 'reglages') {
+    if (!site.reglages) throw new ErreurClient("Ce site n'a pas encore de réglages.");
+    const fichier = site.reglages.fichier;
+    if (methode === 'GET') {
+      try {
+        const { texte, sha } = await gh.lire(site.depot, fichier, site.branche);
+        return json({ sha, valeurs: lireReglages(texte, site.reglages) });
+      } catch (e) {
+        // Le fichier n'existe pas encore sur le site en ligne.
+        if (e instanceof ErreurGitHub && e.statut === 404) return json({ absent: true });
+        throw e;
+      }
+    }
+    if (methode === 'PUT') {
+      const d = await corpsJson(requete);
+      if (!d.valeurs || typeof d.valeurs !== 'object') throw new ErreurClient('Réglages invalides.');
+      const { texte, sha } = await gh.lire(site.depot, fichier, site.branche);
+      if (sha !== d.sha) throw new ErreurGitHub(409, 'conflit');
+      const nouveau = appliquerReglages(texte, site.reglages, d.valeurs);
+      if (nouveau === texte) return json({ ok: true, sha, inchange: true });
+      const r = await gh.ecrire(site.depot, fichier, site.branche, {
+        texte: nouveau,
+        sha,
+        message: `Réglages mis à jour (tarifs, promotion, horaires)${signature}`,
       });
       return json({ ok: true, sha: r.content.sha });
     }

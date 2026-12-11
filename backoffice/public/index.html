@@ -2,8 +2,13 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#221a12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mon tableau">
+<link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials">
+<link rel="apple-touch-icon" href="/icone-180.png">
 <title>Tableau de bord — Natacha Laure</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,8 +28,9 @@
     <nav class="menu" aria-label="Menu">
       <a href="#/accueil" data-vue="accueil"><span aria-hidden="true">◈</span> Accueil</a>
       <a href="#/articles" data-vue="articles"><span aria-hidden="true">✎</span> Articles</a>
-      <a href="#/sujets" data-vue="sujets"><span aria-hidden="true">☰</span> Sujets à venir</a>
+      <a href="#/sujets" data-vue="sujets"><span aria-hidden="true">☰</span> <span class="lib-long">Sujets à venir</span><span class="lib-court">Sujets</span></a>
       <a href="#/images" data-vue="images"><span aria-hidden="true">▣</span> Images</a>
+      <a href="#/reglages" data-vue="reglages"><span aria-hidden="true">⚙</span> Réglages</a>
     </nav>
 
     <div class="pied-barre">

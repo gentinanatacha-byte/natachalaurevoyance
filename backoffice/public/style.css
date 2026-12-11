@@ -165,10 +165,76 @@ dialog::backdrop { background: rgba(14, 11, 8, .55); }
 .notif.visible { transform: translateX(-50%) translateY(0); opacity: 1; }
 .notif.erreur { background: var(--rouge); }
 
+/* ── Réglages ───────────────────────────────────── */
+.reglages { display: grid; gap: 18px; }
+.groupe h2 { margin-bottom: 6px; }
+.groupe .note { color: var(--orange); background: #fbf1e4; border-radius: 10px; padding: 8px 12px; font-size: .88rem; margin: 0 0 14px; }
+.champs-reglages { display: grid; gap: 14px 22px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.champ input[type=time], .champ input[inputmode=decimal] { padding: 10px 12px; border: 1px solid var(--trait); border-radius: 10px; background: #fff; }
+.prix-saisie { display: flex; align-items: center; gap: 8px; }
+.prix-saisie input { width: 9em; font-variant-numeric: tabular-nums; }
+.prix-saisie span { color: var(--doux); font-weight: 600; }
+.jours { display: flex; flex-wrap: wrap; gap: 6px; }
+.jour { position: relative; }
+.jour input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.jour span { display: inline-block; min-width: 3.2em; text-align: center; padding: 8px 10px; border-radius: 999px; border: 1px solid var(--trait); background: #fff; text-transform: capitalize; }
+.jour input:checked + span { background: var(--or); border-color: var(--or); color: var(--noir); font-weight: 600; }
+.jour input:focus-visible + span { outline: 2px solid var(--or); outline-offset: 2px; }
+.aide-legale { color: var(--doux); font-size: .82rem; margin-top: 18px; max-width: 70ch; }
+.lib-court { display: none; }
+
 @media (max-width: 960px) {
-  .appli { grid-template-columns: 1fr; }
+  .appli { grid-template-columns: minmax(0, 1fr); }
   .barre { position: static; height: auto; }
-  .editeur { grid-template-columns: 1fr; }
+  .editeur { grid-template-columns: minmax(0, 1fr); }
+  .editeur > *, .champs, .champ, main { min-width: 0; }
   .panneau { position: static; }
+}
+
+/* ── Téléphone : barre de menu en bas, comme une appli ─────────── */
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  input, select, textarea { font-size: 16px !important; } /* évite le zoom automatique sur iPhone */
+  .barre { padding: 14px 16px 12px; gap: 12px; position: static; }
+  .marque { flex-direction: row; align-items: baseline; gap: 10px; }
+  .marque-titre { font-size: 1.1rem; }
+  .marque-sous { font-size: .68rem; }
+  .sites { grid-template-columns: 1fr 1fr; gap: 6px; }
+  .sites button { text-align: center; padding: 9px 6px; font-size: .88rem; }
+  .pied-barre { display: none; }
+  .menu {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 9;
+    grid-template-columns: repeat(5, 1fr); gap: 0;
+    background: var(--brun); border-top: 1px solid #4a3a2c;
+    padding: 4px 4px calc(4px + env(safe-area-inset-bottom));
+  }
+  .menu a { flex-direction: column; align-items: center; gap: 2px; padding: 8px 2px; font-size: .72rem; border-radius: 10px; text-align: center; }
+  .menu a span[aria-hidden] { font-size: 1.15rem; line-height: 1; }
+  .lib-long { display: none; } .lib-court { display: inline; }
+  main { padding: 20px 16px calc(96px + env(safe-area-inset-bottom)); }
+  h1 { font-size: 1.45rem; }
+  .intro { font-size: .92rem; }
+  .entete-vue {
+    position: sticky; top: 0; z-index: 5; background: var(--creme);
+    margin: -20px -16px 16px; padding: 14px 16px 10px; border-bottom: 1px solid var(--trait);
+  }
+  .entete-vue .intro { display: none; }
+  .entete-vue > div:last-child, .entete-vue > .bouton { width: 100%; }
+  .entete-vue .bouton { flex: 1; justify-content: center; }
+  .recherche { min-width: 0; width: 100%; }
+  .carte { padding: 16px; }
+  .ligne { grid-template-columns: 1fr; padding: 12px 14px; }
+  .pastilles { justify-content: flex-start; }
+  .outils { overflow-x: auto; flex-wrap: nowrap; }
+  .outils button { flex: none; }
+  #corps, .apercu { min-height: 55vh; }
+  .apercu { padding: 16px; }
+  .sujet { grid-template-columns: auto 1fr; }
+  .sujet > select { grid-column: 1 / -1; width: 100%; }
+  .champs-reglages { grid-template-columns: 1fr; }
+  .galerie { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .depot { padding: 22px 14px; }
+  .notif { bottom: calc(84px + env(safe-area-inset-bottom)); }
+  dialog { padding: 16px; width: 96vw; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

@@ -154,3 +154,83 @@ test('date du jour calculée à Paris', () => {
   // 23 h 30 UTC le 11 décembre = 00 h 30 le 12 à Paris.
   assert.equal(aujourdhuiParis(new Date('2026-12-11T23:30:00Z')), '2026-12-12');
 });
+
+// ── Réglages ─────────────────────────────────────────────────────────
+import { lireReglages, appliquerReglages, texteJours, texteHeures } from '../src/reglages.js';
+import { SITES as SITES_R } from '../src/sites.js';
+
+const REGLAGES_ESSAI = `# commentaire gardé
+tarifs:
+  generale_domicile: 80
+  flash_telephone: 40
+lecture_ecrite:
+  prix: 10
+  prix_barre: 29
+promo:
+  active: true
+  titre: "Noël"
+  prix: 50
+  prix_barre: 70
+  lien: "/carte-noel/"
+  fin: "2026-12-25"
+horaires:
+  jours: ["lundi", "mardi"]
+  ouverture: "09:00"
+  fermeture: "19:00"
+`;
+const SCHEMA_ESSAI = { devise: '€', groupes: [{ titre: 'x', champs: [
+  { cle: 'tarifs.generale_domicile', libelle: 'Générale', type: 'prix' },
+  { cle: 'lecture_ecrite.prix', libelle: 'Prix', type: 'prix' },
+  { cle: 'lecture_ecrite.prix_barre', libelle: 'Prix barré', type: 'prix', facultatif: true, barre: 'lecture_ecrite.prix' },
+  { cle: 'promo.active', libelle: 'Afficher', type: 'case' },
+  { cle: 'promo.titre', libelle: 'Titre', type: 'texte', max: 20 },
+  { cle: 'promo.lien', libelle: 'Lien', type: 'lien' },
+  { cle: 'promo.fin', libelle: 'Fin', type: 'date', facultatif: true },
+  { cle: 'horaires.jours', libelle: 'Jours', type: 'jours' },
+  { cle: 'horaires.ouverture', libelle: 'De', type: 'heure' },
+  { cle: 'horaires.fermeture', libelle: 'À', type: 'heure' },
+] }] };
+
+test('réglages : lecture, écriture, commentaires gardés et phrases d\'horaires', () => {
+  const v = lireReglages(REGLAGES_ESSAI, SCHEMA_ESSAI);
+  assert.equal(v['tarifs.generale_domicile'], 80);
+  assert.deepEqual(v['horaires.jours'], ['lundi', 'mardi']);
+  const sortie = appliquerReglages(REGLAGES_ESSAI, SCHEMA_ESSAI, { ...v, 'tarifs.generale_domicile': '85,5', 'lecture_ecrite.prix_barre': '', 'horaires.jours': ['samedi', 'lundi', 'mardi', 'mercredi'] });
+  assert.match(sortie, /^# commentaire gardé/);
+  assert.match(sortie, /generale_domicile: 85.5/);
+  assert.match(sortie, /flash_telephone: 40/, 'les tarifs non modifiés restent');
+  assert.match(sortie, /prix_barre: null/);
+  assert.match(sortie, /jours: \["lundi","mardi","mercredi","samedi"\]|jours: \["lundi", "mardi", "mercredi", "samedi"\]/);
+  assert.match(sortie, /texte_jours: "le lundi, le mardi, le mercredi et le samedi"/);
+  assert.match(sortie, /ouverture: "09:00"/, 'les heures restent entre guillemets pour Jekyll');
+});
+
+test('réglages : refus des valeurs dangereuses ou incohérentes', () => {
+  const v = lireReglages(REGLAGES_ESSAI, SCHEMA_ESSAI);
+  assert.throws(() => appliquerReglages(REGLAGES_ESSAI, SCHEMA_ESSAI, { ...v, 'lecture_ecrite.prix_barre': '5' }), /plus élevé/);
+  assert.throws(() => appliquerReglages(REGLAGES_ESSAI, SCHEMA_ESSAI, { ...v, 'tarifs.generale_domicile': 'abc' }), /prix invalide/);
+  assert.throws(() => appliquerReglages(REGLAGES_ESSAI, SCHEMA_ESSAI, { ...v, 'promo.titre': '{{ site }}' }), /ne sont pas acceptés/);
+  assert.throws(() => appliquerReglages(REGLAGES_ESSAI, SCHEMA_ESSAI, { ...v, 'promo.lien': 'javascript:alert(1)' }), /adresse/);
+  assert.throws(() => appliquerReglages(REGLAGES_ESSAI, SCHEMA_ESSAI, { ...v, 'horaires.jours': [] }), /au moins un jour/);
+  assert.throws(() => appliquerReglages(REGLAGES_ESSAI, SCHEMA_ESSAI, { ...v, 'horaires.ouverture': '25:00' }), /heure invalide/);
+  assert.throws(() => appliquerReglages(REGLAGES_ESSAI, SCHEMA_ESSAI, { ...v, 'promo.titre': 'x'.repeat(21) }), /20 caractères/);
+});
+
+test('réglages : phrases en français', () => {
+  assert.equal(texteJours(['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi']), 'du lundi au samedi');
+  assert.equal(texteJours(['mercredi']), 'le mercredi');
+  assert.equal(texteHeures('09:00', '18:30'), 'de 9h à 18h30');
+});
+
+test('réglages : les vrais fichiers des deux sites se relisent sans rien changer', async () => {
+  const { execSync } = await import('node:child_process');
+  let verifies = 0;
+  for (const [dossier, id] of [['..', 'voyance'], ['../../../tarot-events', 'events']]) {
+    let texte;
+    try { texte = execSync('git show cloudflare:_data/reglages.yml', { cwd: new URL(dossier, import.meta.url + '/../').pathname, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch { continue; }
+    const schema = SITES_R[id].reglages;
+    assert.equal(appliquerReglages(texte, schema, lireReglages(texte, schema)), texte, id);
+    verifies += 1;
+  }
+  assert.equal(verifies, 2, 'les deux fichiers de réglages ont été relus');
+});

@@ -18,6 +18,77 @@ export const SITES = {
       ratio: 3 / 2,
       declaration: null,
     },
+    reglages: {
+      fichier: '_data/reglages.yml',
+      devise: '€',
+      groupes: [
+        {
+          titre: 'Consultations à domicile (Nice)',
+          champs: [
+            { cle: 'tarifs.generale_domicile', libelle: 'Voyance Générale · 1 h', type: 'prix' },
+            { cle: 'tarifs.approfondie_domicile', libelle: 'Voyance Approfondie · 1 h 30', type: 'prix' },
+            { cle: 'tarifs.complete_domicile', libelle: 'Guidance Complète · 2 h', type: 'prix' },
+            { cle: 'tarifs.libre_domicile', libelle: 'Voyance Libre · 1 h 30', type: 'prix' },
+          ],
+        },
+        {
+          titre: 'Consultations par téléphone',
+          note: 'La réservation en ligne encaisse le prix réglé dans ton espace pro Auréa : pense à le changer aussi là-bas.',
+          champs: [
+            { cle: 'tarifs.flash_telephone', libelle: 'Tirage Flash · 30 min', type: 'prix' },
+            { cle: 'tarifs.generale_telephone', libelle: 'Voyance Générale · 1 h', type: 'prix' },
+            { cle: 'tarifs.approfondie_telephone', libelle: 'Voyance Approfondie · 1 h 30', type: 'prix' },
+            { cle: 'tarifs.complete_telephone', libelle: 'Guidance Complète · 2 h', type: 'prix' },
+            { cle: 'tarifs.libre_telephone', libelle: 'Voyance Libre · 1 h 30', type: 'prix' },
+          ],
+        },
+        {
+          titre: 'Cours et formation',
+          champs: [
+            { cle: 'tarifs.cours_visio', libelle: 'Cours particulier en visio · 1 h', type: 'prix' },
+            { cle: 'tarifs.cours_domicile', libelle: 'Cours particulier à domicile · 1 h', type: 'prix' },
+            { cle: 'tarifs.formation_visio', libelle: 'Journée de formation en visio (par personne)', type: 'prix', aide: 'Le minimum affiché pour la journée est calculé tout seul : ce prix × 4 personnes.' },
+            { cle: 'tarifs.formation_presentiel', libelle: 'Journée de formation en présentiel (par personne)', type: 'prix' },
+          ],
+        },
+        {
+          titre: 'Événements',
+          champs: [
+            { cle: 'tarifs.evenement_des', libelle: 'Animation, à partir de', type: 'prix' },
+            { cle: 'tarifs.evenement_tenue', libelle: 'Option tenue accordée au thème', type: 'prix' },
+          ],
+        },
+        {
+          titre: 'Lecture écrite de tirage',
+          note: 'Le prix encaissé est celui de ton lien de paiement Stripe : change-le aussi dans Stripe.',
+          champs: [
+            { cle: 'lecture_ecrite.prix', libelle: 'Prix', type: 'prix' },
+            { cle: 'lecture_ecrite.prix_barre', libelle: 'Prix barré (laisser vide pour ne pas en afficher)', type: 'prix', facultatif: true, barre: 'lecture_ecrite.prix' },
+          ],
+        },
+        {
+          titre: 'Bandeau promotion (accueil)',
+          note: 'Le bandeau disparaît tout seul le lendemain de la date de fin.',
+          champs: [
+            { cle: 'promo.active', libelle: 'Afficher le bandeau', type: 'case' },
+            { cle: 'promo.titre', libelle: 'Titre', type: 'texte', max: 60 },
+            { cle: 'promo.sous_titre', libelle: 'Sous-titre', type: 'texte', max: 90, facultatif: true },
+            { cle: 'promo.prix', libelle: 'Prix', type: 'prix', facultatif: true },
+            { cle: 'promo.prix_barre', libelle: 'Prix barré', type: 'prix', facultatif: true, barre: 'promo.prix' },
+            { cle: 'promo.lien', libelle: 'Page vers laquelle mène le bandeau', type: 'lien', aide: 'Par exemple /carte-noel/ ou /reserver/.' },
+            { cle: 'promo.fin', libelle: 'Dernier jour de la promotion', type: 'date', facultatif: true },
+          ],
+        },
+        {
+          titre: 'Horaires',
+          champs: [
+            { cle: 'horaires.jours', libelle: 'Jours de consultation', type: 'jours' },
+            { cle: 'horaires.ouverture', libelle: 'De', type: 'heure' },
+            { cle: 'horaires.fermeture', libelle: 'À', type: 'heure' },
+          ],
+        },
+      ],
+    },
     lienArticle: (slug) => `/blog/${slug}/`,
     categories: [
       'Histoire & Symbolisme', 'Voyance pratique', 'Pratique', 'Réflexion',
@@ -53,6 +124,38 @@ export const SITES = {
       // Ce site lit les dimensions de chaque visuel dans ce fichier.
       declaration: '_data/images.yml',
     },
+    reglages: {
+      fichier: '_data/reglages.yml',
+      devise: 'CHF',
+      groupes: [
+        {
+          titre: 'Événements',
+          note: 'Ces prix s\'affichent en français, en anglais et en allemand en même temps.',
+          champs: [
+            { cle: 'tarifs.evenement_des', libelle: 'Animation 2 heures, à partir de', type: 'prix' },
+            { cle: 'tarifs.evenement_tenue', libelle: 'Option tenue accordée au thème', type: 'prix' },
+          ],
+        },
+        {
+          titre: 'Consultations à distance',
+          champs: [
+            { cle: 'tarifs.consultation_courte', libelle: 'Consultation courte · 30 min', type: 'prix' },
+            { cle: 'tarifs.consultation', libelle: 'Consultation · 60 min', type: 'prix' },
+            { cle: 'tarifs.bilan', libelle: 'Bilan approfondi · 90 min', type: 'prix' },
+            { cle: 'tarifs.duo', libelle: 'Consultation en duo · 60 min', type: 'prix' },
+            { cle: 'tarifs.lecture_ecrite', libelle: 'Lecture écrite', type: 'prix', aide: 'Le prix encaissé est celui du lien de paiement Stripe : change-le aussi dans Stripe.' },
+          ],
+        },
+        {
+          titre: 'Cours de tarot',
+          champs: [
+            { cle: 'tarifs.cours_seance', libelle: 'Séance individuelle en visio · 90 min', type: 'prix' },
+            { cle: 'tarifs.cours_cycle', libelle: 'Cycle de quatre séances', type: 'prix', aide: 'Le prix par séance affiché est calculé tout seul (cycle ÷ 4).' },
+            { cle: 'tarifs.formation_groupe', libelle: 'Journée de formation en groupe (par personne)', type: 'prix' },
+          ],
+        },
+      ],
+    },
     lienArticle: (slug) => `/blog/${slug}/`,
     categories: [],
     champs: [
@@ -72,6 +175,7 @@ export const SITES = {
 export function cheminAutorise(site, chemin, ecriture = false) {
   if (typeof chemin !== 'string' || chemin.includes('..') || chemin.startsWith('/')) return false;
   if (chemin === site.sujets) return true;
+  if (site.reglages && chemin === site.reglages.fichier) return true;
   if (site.images.declaration && chemin === site.images.declaration) return true;
   if (new RegExp(`^${site.articles}/\\d{4}-\\d{2}-\\d{2}-[a-z0-9-]+\\.md$`).test(chemin)) return true;
   if (!ecriture && chemin.startsWith(site.images.dossier + '/')) return true;

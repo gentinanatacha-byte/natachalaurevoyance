@@ -16,6 +16,12 @@ const DEPOTS = {
 const memoire = {}; // "depot:chemin" -> contenu (texte ou base64 pour les images)
 const ecritures = [];
 
+// Réglages d'essai : REGLAGES_VOYANCE=/chemin/reglages.yml (idem REGLAGES_EVENTS),
+// pour tester l'écran Réglages avant que le fichier n'existe sur le site.
+for (const [variable, site] of [['REGLAGES_VOYANCE', SITES.voyance], ['REGLAGES_EVENTS', SITES.events]]) {
+  if (process.env[variable]) memoire[`${site.depot}:${site.reglages.fichier}`] = readFileSync(process.env[variable], 'utf8');
+}
+
 function lireLocal(depot, chemin) {
   const cle = `${depot}:${chemin}`;
   if (cle in memoire) return memoire[cle];
@@ -57,11 +63,13 @@ const fauxFetch = async (url, opts = {}) => {
   }
   const contenu = lireLocal(depot, chemin);
   if (contenu !== undefined) return new Response(JSON.stringify({ content: versBase64(contenu), sha: empreinte(contenu) }));
+  const dossier = join(DEPOTS[depot], chemin);
+  if (!existsSync(dossier)) return new Response('{"message":"Not Found"}', { status: 404 });
   return new Response(JSON.stringify(listerLocal(depot, chemin)));
 };
 function empreinte(t) { let h = 0; for (const c of t) h = (h * 31 + c.codePointAt(0)) | 0; return `s${h}`; }
 
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
 const env = { GITHUB_JETON: 'faux' };
 
 createServer(async (req, res) => {

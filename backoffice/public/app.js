@@ -94,7 +94,7 @@ function afficher() {
   const [vue, ...reste] = (location.hash.replace(/^#\/?/, '') || 'accueil').split('/');
   document.querySelectorAll('.menu a').forEach((a) => a.classList.toggle('actif', a.dataset.vue === vue));
   contenu.replaceChildren(el('p', { class: 'chargement' }, 'Chargement…'));
-  const vues = { accueil: vueAccueil, articles: vueArticles, article: vueEditeur, nouvel: vueEditeur, sujets: vueSujets, images: vueImages };
+  const vues = { accueil: vueAccueil, articles: vueArticles, article: vueEditeur, nouvel: vueEditeur, sujets: vueSujets, images: vueImages, reglages: vueReglages };
   (vues[vue] || vueAccueil)(reste.join('/'), vue).catch((e) => {
     contenu.replaceChildren(el('div', { class: 'carte' }, el('h2', {}, 'Oups'), el('p', {}, e.message)));
   });
@@ -518,6 +518,97 @@ async function vueSujets() {
       el('div', { style: 'display:flex;gap:10px' }, el('button', { class: 'bouton discret', type: 'button', onclick: ajouter }, '+ Nouveau sujet'), boutonEnregistrer),
     ),
     liste,
+  );
+}
+
+// ── Réglages : tarifs, promotion, horaires ──────────────────────────
+const JOURS = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
+
+async function vueReglages() {
+  const site = etat.site;
+  const schema = site.reglages;
+  if (!schema) {
+    contenu.replaceChildren(el('h1', {}, 'Réglages'), el('p', { class: 'intro' }, "Ce site n'a pas encore de réglages."));
+    return;
+  }
+  const r = await api(`${site.id}/reglages`);
+  if (r.absent) {
+    contenu.replaceChildren(
+      el('h1', {}, 'Réglages'),
+      el('div', { class: 'carte' },
+        el('h2', {}, 'Bientôt disponible'),
+        el('p', {}, 'Les réglages (tarifs, promotion, horaires) seront modifiables ici dès que le site aura déménagé sur Cloudflare. Tout est déjà prêt de mon côté.')),
+    );
+    return;
+  }
+  let sha = r.sha;
+  const valeurs = { ...r.valeurs };
+  const initiales = JSON.stringify(valeurs);
+  const boutonEnregistrer = el('button', { class: 'bouton', type: 'button', disabled: true }, 'Enregistrer');
+  const marquer = () => { boutonEnregistrer.disabled = JSON.stringify(valeurs) === initiales && !boutonEnregistrer.dataset.force; };
+
+  function champ(c) {
+    const id = `r-${c.cle.replace(/\W/g, '-')}`;
+    const v = valeurs[c.cle];
+    let saisie;
+    if (c.type === 'prix') {
+      saisie = el('div', { class: 'prix-saisie' },
+        el('input', { id, type: 'text', inputmode: 'decimal', value: v ?? '', placeholder: c.facultatif ? 'aucun' : '',
+          oninput: (e) => { const t = e.target.value.trim(); valeurs[c.cle] = t === '' ? null : t; marquer(); } }),
+        el('span', {}, schema.devise));
+    } else if (c.type === 'case') {
+      saisie = el('label', { class: 'case' },
+        el('input', { id, type: 'checkbox', checked: v === true, onchange: (e) => { valeurs[c.cle] = e.target.checked; marquer(); } }),
+        c.libelle);
+      return el('div', { class: 'champ' }, saisie);
+    } else if (c.type === 'jours') {
+      const choisis = new Set(v || []);
+      saisie = el('div', { class: 'jours', role: 'group', 'aria-label': c.libelle },
+        ...JOURS.map((j) => el('label', { class: 'jour' },
+          el('input', { type: 'checkbox', checked: choisis.has(j), onchange: (e) => {
+            if (e.target.checked) choisis.add(j); else choisis.delete(j);
+            valeurs[c.cle] = JOURS.filter((x) => choisis.has(x)); marquer();
+          } }),
+          el('span', {}, j.slice(0, 3)))));
+    } else {
+      const type = { date: 'date', heure: 'time' }[c.type] || 'text';
+      saisie = el('input', { id, type, value: v ?? '', maxlength: c.max || null,
+        oninput: (e) => { valeurs[c.cle] = e.target.value === '' ? null : e.target.value; marquer(); } });
+    }
+    return el('div', { class: 'champ' },
+      el('label', { for: id }, c.libelle),
+      saisie,
+      c.aide && el('div', { class: 'aide' }, c.aide));
+  }
+
+  boutonEnregistrer.onclick = async () => {
+    boutonEnregistrer.disabled = true;
+    try {
+      const res = await api(`${site.id}/reglages`, { method: 'PUT', body: { sha, valeurs } });
+      sha = res.sha;
+      notifier(res.inchange ? 'Rien n\'a changé.' : 'Réglages enregistrés. Le site se met à jour en une à deux minutes.');
+      afficher();
+    } catch (e) {
+      notifier(e.message, true);
+      boutonEnregistrer.disabled = false;
+    }
+  };
+
+  window.onbeforeunload = () => (JSON.stringify(valeurs) !== initiales ? true : undefined);
+  window.addEventListener('hashchange', () => { window.onbeforeunload = null; }, { once: true });
+
+  contenu.replaceChildren(
+    el('div', { class: 'entete-vue' },
+      el('div', {}, el('h1', {}, 'Réglages'),
+        el('p', { class: 'intro', style: 'margin:0' }, `Tarifs, promotion et horaires affichés sur ${site.nom}. Un changement ici se reporte sur toutes les pages qui affichent ce prix.`)),
+      boutonEnregistrer),
+    el('div', { class: 'reglages' },
+      ...schema.groupes.map((g) => el('section', { class: 'carte groupe' },
+        el('h2', {}, g.titre),
+        g.note && el('p', { class: 'note' }, g.note),
+        el('div', { class: 'champs-reglages' }, ...g.champs.map(champ))))),
+    el('p', { class: 'aide-legale' },
+      'Prix barré : la loi demande qu\'il corresponde au prix le plus bas que tu as pratiqué dans les 30 jours avant la promotion (article L112-1-1 du code de la consommation).'),
   );
 }
 
