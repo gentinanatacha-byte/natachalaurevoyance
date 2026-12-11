@@ -1,0 +1,48 @@
+---
+layout: null
+permalink: /404.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page introuvable | Natacha Laure Voyance</title>
+<!-- Page servie par Cloudflare quand une adresse n'existe pas. -->
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/styles.css">
+<style>
+  .introuvable { padding-block: clamp(4rem, 12vw, 8rem); text-align: center; }
+  .introuvable-inner { max-width: 40rem; margin-inline: auto; }
+  .introuvable-inner p { color: var(--beige-cl); }
+  .introuvable-liens { margin-top: 2.5rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+</style>
+{% include analytics.html %}
+</head>
+<body>
+{% include header.html %}
+
+<main class="introuvable">
+  <div class="container introuvable-inner">
+    <p class="eyebrow">Page introuvable</p>
+    <h1 class="section-title">Les cartes n'ont pas <em>trouvé cette page</em></h1>
+    <div class="gold-divider center"></div>
+    <p>L'adresse a peut-être changé, ou la page n'existe plus. Tout le reste est toujours là.</p>
+    <p class="introuvable-liens">
+      <a class="btn btn-gold" href="/"><span>Revenir à l'accueil</span></a>
+      <a class="btn btn-ghost" href="/blog/"><span>Lire le blog</span></a>
+      <a class="btn btn-ghost" href="/reserver/"><span>Prendre rendez-vous</span></a>
+    </p>
+  </div>
+</main>
+
+{% include footer.html %}
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
