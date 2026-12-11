@@ -180,6 +180,13 @@ dialog::backdrop { background: rgba(14, 11, 8, .55); }
 .jour span { display: inline-block; min-width: 3.2em; text-align: center; padding: 8px 10px; border-radius: 999px; border: 1px solid var(--trait); background: #fff; text-transform: capitalize; }
 .jour input:checked + span { background: var(--or); border-color: var(--or); color: var(--noir); font-weight: 600; }
 .jour input:focus-visible + span { outline: 2px solid var(--or); outline-offset: 2px; }
+.plages { display: grid; gap: 12px; }
+.plage { display: grid; gap: 10px; padding: 12px; border: 1px solid var(--trait); border-radius: 12px; background: #fff; }
+.heures { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.heures input { padding: 8px 10px; border: 1px solid var(--trait); border-radius: 10px; background: #fff; }
+.jour.pris span { opacity: .35; text-decoration: line-through; }
+.bouton.petit { padding: 6px 12px; font-size: .85rem; margin-left: auto; }
+.champ-large { grid-column: 1 / -1; }
 .aide-legale { color: var(--doux); font-size: .82rem; margin-top: 18px; max-width: 70ch; }
 .lib-court { display: none; }
 

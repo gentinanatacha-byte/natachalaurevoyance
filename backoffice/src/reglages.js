@@ -69,6 +69,22 @@ export function verifierValeur(c, v) {
       if (v.some((j) => !JOURS.includes(j))) throw new ErreurReglage('Jour inconnu.');
       return JOURS.filter((j) => v.includes(j));
     }
+    case 'plages': {
+      if (!Array.isArray(v) || v.length === 0) throw new ErreurReglage('Ajoutez au moins une plage d\'horaires.');
+      if (v.length > 7) throw new ErreurReglage('Sept plages au plus.');
+      const vus = new Set();
+      return v.map((p, i) => {
+        const jours = verifierValeur({ type: 'jours', libelle: 'Jours' }, p && p.jours);
+        for (const j of jours) {
+          if (vus.has(j)) throw new ErreurReglage(`Le ${j} est dans deux plages d'horaires.`);
+          vus.add(j);
+        }
+        const ouverture = verifierValeur({ type: 'heure', libelle: `Plage ${i + 1}, début` }, p.ouverture);
+        const fermeture = verifierValeur({ type: 'heure', libelle: `Plage ${i + 1}, fin` }, p.fermeture);
+        if (fermeture <= ouverture) throw new ErreurReglage(`Plage ${i + 1} : l'heure de fin doit être après l'heure de début.`);
+        return { jours, ouverture, fermeture };
+      }).sort((a, b) => JOURS.indexOf(a.jours[0]) - JOURS.indexOf(b.jours[0]));
+    }
     default:
       throw new ErreurReglage(`Type de réglage inconnu : ${c.type}`);
   }
@@ -95,6 +111,13 @@ export function texteHeures(ouverture, fermeture) {
   return `de ${heureFr(ouverture)} à ${heureFr(fermeture)}`;
 }
 
+// « du lundi au vendredi de 9h à 19h, et le samedi de 10h à 15h »
+export function textePlages(plages) {
+  const morceaux = plages.map((p) => `${texteJours(p.jours)} ${texteHeures(p.ouverture, p.fermeture)}`);
+  if (morceaux.length === 1) return morceaux[0];
+  return `${morceaux.slice(0, -1).join(', ')}, et ${morceaux[morceaux.length - 1]}`;
+}
+
 // Applique les valeurs au fichier et renvoie le nouveau texte.
 export function appliquerReglages(texte, schema, valeurs) {
   const doc = parseDocument(texte);
@@ -114,11 +137,19 @@ export function appliquerReglages(texte, schema, valeurs) {
   }
   for (const [cle, v] of Object.entries(propres)) {
     const noeud = doc.createNode(v);
-    if (Array.isArray(v)) noeud.flow = true;
+    if (Array.isArray(v) && v.every((x) => typeof x === 'string')) noeud.flow = true;
+    // Plages : les listes de jours restent sur une ligne, lisibles.
+    if (Array.isArray(v) && v.some((x) => x && typeof x === 'object')) {
+      for (const item of noeud.items) item.get('jours', true).flow = true;
+    }
     doc.setIn(chemin(cle), noeud);
   }
   // Phrases d'horaires prêtes à afficher sur le site.
-  if (doc.hasIn(['horaires', 'jours'])) {
+  if (doc.hasIn(['horaires', 'plages'])) {
+    const plages = doc.getIn(['horaires', 'plages']).toJSON();
+    doc.setIn(['horaires', 'texte_jours'], texteJours(plages.flatMap((p) => p.jours)));
+    doc.setIn(['horaires', 'texte'], textePlages(plages));
+  } else if (doc.hasIn(['horaires', 'jours'])) {
     const jours = doc.getIn(['horaires', 'jours']).toJSON();
     doc.setIn(['horaires', 'texte_jours'], texteJours(jours));
     doc.setIn(['horaires', 'texte_heures'], texteHeures(

@@ -234,3 +234,19 @@ test('réglages : les vrais fichiers des deux sites se relisent sans rien change
   }
   assert.equal(verifies, 2, 'les deux fichiers de réglages ont été relus');
 });
+
+test('réglages : horaires par plages (semaine et samedi)', async () => {
+  const { textePlages } = await import('../src/reglages.js');
+  const schema = { groupes: [{ champs: [{ cle: 'horaires.plages', libelle: 'Horaires', type: 'plages' }] }] };
+  const texte = 'horaires:\n  plages:\n    - jours: ["lundi"]\n      ouverture: "09:00"\n      fermeture: "19:00"\n';
+  const sortie = appliquerReglages(texte, schema, { 'horaires.plages': [
+    { jours: ['samedi'], ouverture: '10:00', fermeture: '15:00' },
+    { jours: ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi'], ouverture: '09:00', fermeture: '19:00' },
+  ] });
+  assert.match(sortie, /texte: "du lundi au vendredi de 9h à 19h, et le samedi de 10h à 15h"/);
+  assert.match(sortie, /texte_jours: "du lundi au samedi"/);
+  assert.throws(() => appliquerReglages(texte, schema, { 'horaires.plages': [
+    { jours: ['samedi'], ouverture: '10:00', fermeture: '15:00' }, { jours: ['samedi'], ouverture: '16:00', fermeture: '17:00' }] }), /deux plages/);
+  assert.throws(() => appliquerReglages(texte, schema, { 'horaires.plages': [{ jours: ['lundi'], ouverture: '18:00', fermeture: '09:00' }] }), /après/);
+  assert.equal(textePlages([{ jours: ['mercredi'], ouverture: '14:00', fermeture: '18:30' }]), 'le mercredi de 14h à 18h30');
+});

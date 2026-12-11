@@ -561,6 +561,36 @@ async function vueReglages() {
         el('input', { id, type: 'checkbox', checked: v === true, onchange: (e) => { valeurs[c.cle] = e.target.checked; marquer(); } }),
         c.libelle);
       return el('div', { class: 'champ' }, saisie);
+    } else if (c.type === 'plages') {
+      const plages = (v || []).map((p) => ({ ...p, jours: [...(p.jours || [])] }));
+      valeurs[c.cle] = plages;
+      const boite = el('div', { class: 'plages' });
+      const dessiner = () => {
+        const prises = (moi) => new Set(plages.filter((p) => p !== moi).flatMap((p) => p.jours));
+        boite.replaceChildren(
+          ...plages.map((p, i) => el('div', { class: 'plage' },
+            el('div', { class: 'jours', role: 'group', 'aria-label': `Jours de la plage ${i + 1}` },
+              ...JOURS.map((j) => {
+                const ailleurs = prises(p).has(j);
+                return el('label', { class: `jour${ailleurs ? ' pris' : ''}`, title: ailleurs ? 'Déjà dans une autre ligne' : null },
+                  el('input', { type: 'checkbox', checked: p.jours.includes(j), disabled: ailleurs, onchange: (e) => {
+                    p.jours = JOURS.filter((x) => (x === j ? e.target.checked : p.jours.includes(x)));
+                    marquer(); dessiner();
+                  } }),
+                  el('span', {}, j.slice(0, 3)));
+              })),
+            el('div', { class: 'heures' },
+              el('label', {}, 'de ', el('input', { type: 'time', value: p.ouverture || '', oninput: (e) => { p.ouverture = e.target.value; marquer(); } })),
+              el('label', {}, ' à ', el('input', { type: 'time', value: p.fermeture || '', oninput: (e) => { p.fermeture = e.target.value; marquer(); } })),
+              plages.length > 1 && el('button', { class: 'bouton discret petit', type: 'button', onclick: () => { plages.splice(i, 1); marquer(); dessiner(); } }, 'Retirer'))),
+          ),
+          prises(null).size < 7 && el('button', { class: 'bouton discret', type: 'button', onclick: () => {
+            plages.push({ jours: [], ouverture: '10:00', fermeture: '15:00' }); marquer(); dessiner();
+          } }, '+ Ajouter des horaires différents pour d\'autres jours'),
+        );
+      };
+      dessiner();
+      return el('div', { class: 'champ champ-large' }, el('label', {}, c.libelle), boite);
     } else if (c.type === 'jours') {
       const choisis = new Set(v || []);
       saisie = el('div', { class: 'jours', role: 'group', 'aria-label': c.libelle },

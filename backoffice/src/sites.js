@@ -81,10 +81,9 @@ export const SITES = {
         },
         {
           titre: 'Horaires',
+          note: 'Ajoute une ligne si certains jours ont des horaires différents (par exemple le samedi).',
           champs: [
-            { cle: 'horaires.jours', libelle: 'Jours de consultation', type: 'jours' },
-            { cle: 'horaires.ouverture', libelle: 'De', type: 'heure' },
-            { cle: 'horaires.fermeture', libelle: 'À', type: 'heure' },
+            { cle: 'horaires.plages', libelle: 'Horaires de consultation', type: 'plages' },
           ],
         },
       ],
