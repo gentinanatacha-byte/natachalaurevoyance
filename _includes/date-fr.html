@@ -1,0 +1,6 @@
+{%- comment -%} Date en français : {% include date-fr.html date=page.date %} → « 7 décembre 2026 » {%- endcomment -%}
+{%- assign mois = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," -%}
+{%- assign m = include.date | date: "%-m" | minus: 1 -%}
+{%- assign j = include.date | date: "%-d" -%}
+{{- j -}}{% if j == "1" %}er{% endif %} {{ mois[m] }} {{ include.date | date: "%Y" }}
+{%- comment -%}fin{%- endcomment -%}

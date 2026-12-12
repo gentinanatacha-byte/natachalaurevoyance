@@ -73,7 +73,7 @@ Beaucoup me demandent pourquoi je n'utilise pas plutôt un Tarot plus moderne, p
 
 Sa rigueur. Sa profondeur. Le fait que les arcanes mineurs ne soient pas illustrés oblige à entrer dans une lecture vraiment symbolique, à mobiliser les correspondances numériques et élémentaires, à **développer une compréhension structurelle** plutôt que de se contenter de lire ce qui est dessiné.
 
-Et puis il y a la continuité. Quand je manie ces images, je sais que je manipule des symboles qui ont traversé six siècles, qui ont été tenus par des dizaines de générations avant moi. **Cette continuité donne de la densité à chaque tirage.**
+Et puis il y a la continuité. Quand je manie ces images, je sais que je manipule des symboles qui ont traversé six siècles, qui ont été tenus par des dizaines de générations avant moi. **Cette continuité donne de la densité à chaque tirage.** C'est aussi ce qui explique [pourquoi le Tarot nous fascine depuis des siècles](/blog/tarot-fascine-siecles/).
 
 ---
 

@@ -99,6 +99,8 @@
       <span>Lecture {{ page.read_time }}</span>
       <span class="article-meta-sep">·</span>
       <span>Natacha Laure</span>
+      <span class="article-meta-sep">·</span>
+      <span><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% include date-fr.html date=page.date %}</time>{% if page.last_modified_at %}, mis à jour le <time datetime="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{% include date-fr.html date=page.last_modified_at %}</time>{% endif %}</span>
     </div>
   </div>
 </section>

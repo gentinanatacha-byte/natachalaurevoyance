@@ -103,7 +103,7 @@ Raccrochez, ou partez, si l'on vous annonce un malheur certain. Raccrochez si l'
 
 On me demande souvent si « c'est pareil » par téléphone. Ma réponse honnête : oui, à une condition — que vous soyez au calme et que vous puissiez parler sans être entendue.
 
-Le déplacement a ses vertus : il y a un rituel, on se prépare, on s'extrait de son quotidien. Mais il a aussi ses contraintes, et j'ai vu beaucoup de personnes repousser une séance pendant des mois faute de trouver un créneau pour traverser la ville. À distance, on consulte depuis Nice, Cagnes-sur-Mer, Antibes, Menton ou n'importe où ailleurs, un dimanche soir si c'est le seul moment possible.
+Le déplacement a ses vertus : il y a un rituel, on se prépare, on s'extrait de son quotidien. Mais il a aussi ses contraintes, et j'ai vu beaucoup de personnes repousser une séance pendant des mois faute de trouver un créneau pour traverser la ville. À distance, on consulte depuis Nice, Cagnes-sur-Mer, Antibes, Menton ou n'importe où ailleurs, un dimanche soir si c'est le seul moment possible. Et si vous préférez me recevoir chez vous, j'explique ici [jusqu'où je me déplace sur la Côte d'Azur](/blog/voyance-cote-azur-antibes-monaco/).
 
 Un point de vigilance, en revanche : vérifiez **avec qui** vous allez parler. Entre une consultation téléphonique avec une personne, une visio, et un service automatisé qui envoie un texte généré, il y a un monde. Ce ne sont pas les mêmes prestations, même quand les pages se ressemblent.
 

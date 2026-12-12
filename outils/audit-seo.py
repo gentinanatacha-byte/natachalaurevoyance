@@ -38,7 +38,14 @@ def front_matter(txt):
 def champ(fm, nom):
     m = re.search(rf'^{nom}:\s*(.+?)\s*$', fm, re.M)
     if not m: return None
-    v = m.group(1).strip().strip('"').strip("'")
+    v = m.group(1).strip()
+    # Valeur écrite sur plusieurs lignes (texte replié) : on recolle les
+    # lignes suivantes jusqu'au prochain champ « clé: ».
+    if v[:1] not in "[{|>":
+        for ligne in fm[m.end():].split("\n")[1:]:
+            if not ligne.strip() or re.match(r'^[A-Za-z_][\w-]*:', ligne): break
+            v += " " + ligne.strip()
+    v = v.strip('"').strip("'")
     return v or None
 
 # ─── Quel site ? ──────────────────────────────────────────────────────

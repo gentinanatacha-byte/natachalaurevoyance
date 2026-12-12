@@ -102,7 +102,7 @@ Je préfère être franche sur ce point : **cela ne remplace pas une consultatio
 Voici comment je le formulerais :
 
 - **Un tirage gratuit** si vous découvrez le tarot, si vous voulez apprendre le sens des cartes, ou simplement poser une intention. Trois tirages sont gratuits et sans limite dans [Auréa](/aurea/) : Situation générale, Amour et Croix classique.
-- **Une lecture personnalisée** quand vous avez une vraie question et que vous voulez une vraie réponse.
+- **Une lecture personnalisée** quand vous avez une vraie question et que vous voulez une vraie réponse. Vous pouvez aussi tirer vos cartes vous-même dans Auréa et [me confier leur interprétation](/blog/voyance-nice-question-tarot-10-euros-aurea/).
 - **Une consultation** quand la question est lourde, quand vous tournez en rond, ou quand vous avez besoin de quelqu'un en face. Je reçois [à Nice, à domicile, par téléphone ou en visio](/#contact).
 
 Ces trois usages ne s'opposent pas. Ils correspondent à trois moments différents.

@@ -40,7 +40,7 @@ C'est pour cette raison que les tirages en ligne où l'on ne saisit aucune quest
 
 Une question à laquelle on ne peut répondre que par oui ou non force les cartes dans un rôle de dé à jouer. Vous obtiendrez une tendance, mais vous perdrez tout ce que le tirage avait à dire sur *comment*, *à quelle condition*, et *ce qui bloque*.
 
-**Reformulez :** « Où en est ma situation professionnelle, et qu'est-ce qui favoriserait cette évolution ? »
+**Reformulez :** « Où en est ma situation professionnelle, et qu'est-ce qui favoriserait cette évolution ? » J'ai détaillé ce que les cartes peuvent apporter sur ce terrain dans mon article sur [la voyance professionnelle et les questions de carrière](/blog/voyance-professionnelle-nice-tarot-carriere/).
 
 ### 2. La question qui porte sur quelqu'un d'autre
 
@@ -58,7 +58,7 @@ Nuance importante : dans un tirage relationnel, on peut légitimement interroger
 
 Trois questions en une. Les cartes vont répondre à une seule — impossible de savoir laquelle. Le résultat sera confus, et vous conclurez que « le tarot ne marche pas ».
 
-**Reformulez :** un tirage par question. C'est plus long et infiniment plus clair.
+**Reformulez :** un tirage par question. C'est plus long et infiniment plus clair. Et quand tout bouge en même temps, je vous renvoie à mon article sur [le Tarot face à un changement de vie](/blog/voyance-nice-changement-de-vie-nouveau-depart/).
 
 ### 4. La question déjà répondue
 
