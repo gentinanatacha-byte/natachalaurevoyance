@@ -1,7 +1,6 @@
 ---
 layout: null
 permalink: /blog/entretiens/
-sitemap: false  # à retirer à la publication du premier entretien
 ---
 {% assign entretiens = site.posts | where_exp: "post", "post.draft != true" | where: "category", "Entretien avec Natacha Laure" %}
 <!DOCTYPE html>

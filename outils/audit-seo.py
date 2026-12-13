@@ -152,7 +152,7 @@ for p in articles:
         if l.startswith("/#") or base == "":
             continue
         cible = base.split("/")[-1]
-        if base == "/blog":          # la liste du blog, pas un article
+        if base in ("/blog", "/blog/entretiens"):  # listes du blog, pas des articles
             continue
         if "/blog/" in l:
             if cible in slugs:

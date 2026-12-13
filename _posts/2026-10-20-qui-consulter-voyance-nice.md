@@ -121,7 +121,7 @@ Puisque vous êtes arrivé·e jusqu'ici, voici ce que je propose, dit simplement
 
 J'accompagne surtout des questions sentimentales, des périodes de transition, des interrogations professionnelles et des choix personnels qui traînent depuis trop longtemps. Je travaille au Tarot de Marseille, avec le pendule et l'Oracle de Belline en appui. Je ne promets pas de réponse magique et je ne prédis pas un avenir fixé : ce que je fais, c'est mettre à plat ce qui vous occupe et vous aider à regarder autrement les options qui s'offrent à vous.
 
-Si vous voulez vous faire une idée de ma manière avant de réserver, [le déroulement d'une consultation](/blog/deroulement-consultation/) décrit une séance de bout en bout, et [l'ensemble de mes formules et tarifs](/) est affiché sur ma page d'accueil, sans surprise ni supplément.
+Si vous voulez vous faire une idée de ma manière avant de réserver, [le déroulement d'une consultation](/blog/deroulement-consultation/) décrit une séance de bout en bout, et [l'ensemble de mes formules et tarifs](/) est affiché sur ma page d'accueil, sans surprise ni supplément. Et si vous préférez m'entendre raconter d'où je viens, avec mes propres mots, lisez [mon premier entretien](/blog/entretien-natacha-laure-debuts-et-consultation/).
 
 <figure class="article-illustration">
   <img src="/assets/images/blog/consultation-bienveillante-nice-1400.webp"
