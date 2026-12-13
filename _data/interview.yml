@@ -1,0 +1,36 @@
+# ───────────────────────────────────────────────────────────────
+# ENTRETIENS AVEC NATACHA LAURE — de vraies questions, ses vraies réponses
+#
+# Chaque lundi, trois questions sont posées à Natacha dans le chat
+# Claude du projet. Ses réponses sont recopiées ici MOT POUR MOT
+# (seules l'orthographe et la ponctuation peuvent être corrigées).
+#
+# Un entretien = un thème = un article en questions-réponses, publié
+# dans la catégorie « Entretien avec Natacha Laure » :
+#   natachalaurevoyance.fr/blog/entretiens/  ou  tarot-events.ch/blog/entretiens/
+# Dès qu'un entretien a au moins 3 réponses, il passe en « pret » ;
+# l'article automatique du site visé le publie en priorité, puis le
+# passe en « publie ». Ses réponses servent aussi, en courtes
+# citations, dans les autres articles du même site.
+#
+# pour   : voyance · events   (le site où l'entretien sera publié)
+# statut : en_cours · pret · publie
+# Une question sans réponse ou « passee: true » n'est jamais utilisée.
+# ATTENTION : ce dépôt est public. Rien de privé dans les réponses,
+# et aucun détail qui permette de reconnaître un·e client·e.
+# ───────────────────────────────────────────────────────────────
+
+- entretien: "Mes débuts et ma façon de consulter"
+  slug: entretien-natacha-laure-debuts-et-consultation
+  pour: voyance
+  statut: en_cours
+  questions:
+    - id: 2026-12-13-a
+      posee_le: "2026-12-13"
+      question: "Comment le don, ou l'envie de tirer les cartes, s'est-il révélé chez vous ?"
+    - id: 2026-12-13-b
+      posee_le: "2026-12-13"
+      question: "Quelle consultation vous a le plus marquée, sans rien qui permette de reconnaître la personne ?"
+    - id: 2026-12-13-c
+      posee_le: "2026-12-13"
+      question: "Qu'aimeriez-vous que les gens sachent avant de consulter une voyante ?"

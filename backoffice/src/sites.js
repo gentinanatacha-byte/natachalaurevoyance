@@ -91,7 +91,7 @@ export const SITES = {
     lienArticle: (slug) => `/blog/${slug}/`,
     categories: [
       'Histoire & Symbolisme', 'Voyance pratique', 'Pratique', 'Réflexion',
-      'Comprendre', 'Outils & Pratiques', 'Histoire',
+      'Comprendre', 'Outils & Pratiques', 'Histoire', 'Entretien avec Natacha Laure',
     ],
     champs: [
       { nom: 'title', libelle: "Titre de l'article", type: 'texte', requis: true },

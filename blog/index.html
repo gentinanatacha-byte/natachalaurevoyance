@@ -45,6 +45,10 @@ permalink: /blog/
       Réflexions, conseils et histoires autour du Tarot de Marseille, de la voyance et de la divination.
       Un espace pour mieux comprendre ces arts ancestraux et l'accompagnement que je vous propose.
     </p>
+    {% assign nb_entretiens = site.posts | where: "category", "Entretien avec Natacha Laure" | size %}
+    {% if nb_entretiens > 0 %}
+    <p class="reveal" data-delay="250"><a href="/blog/entretiens/" class="btn btn-ghost"><span>Lire mes entretiens</span></a></p>
+    {% endif %}
   </div>
 </section>
 
