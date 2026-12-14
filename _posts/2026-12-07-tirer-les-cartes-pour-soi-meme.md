@@ -62,7 +62,7 @@ Aucun n'est grave en soi. Ils sont simplement utiles à reconnaître.
 
 **Vous reformulez la question en cours de route.** Elle devient, sans que vous l'ayez décidé, une question dont le tirage sous vos yeux se trouve être une bonne réponse.
 
-**Vous remélangez immédiatement.**
+**Vous remélangez immédiatement.** C'est le signe le plus net, et il mérite à lui seul [un article sur le fait de refaire un tirage sur la même question](/blog/refaire-un-tirage-meme-question/).
 
 **Le tirage dit exactement ce que vous pensiez avant de commencer.** C'est le signe le plus contre-intuitif. Une lecture qui confirme tout, point par point, sans une seule surprise, mérite un deuxième regard. Les tirages utiles contiennent presque toujours quelque chose qu'on n'avait pas prévu.
 

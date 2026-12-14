@@ -65,7 +65,25 @@
     classé sur Nice et Saint-Laurent-du-Var. Objection commerciale directe,
     répondre honnêtement, y compris sur ce que le présentiel apporte en plus.
     Ne pas survendre le téléphone. Aucun tarif affiché. Lien vers /reserver/.
-  statut: a_ecrire
+  statut: pause
+  note: >
+    14.12.2026 — mis en pause par l'automatisation : doublon, et sur plusieurs
+    pages à la fois. /blog/voyance-cote-azur-antibes-monaco/ (publié le
+    03.12.2026, seo_title « Voyante à domicile sur la Côte d'Azur, d'Antibes à
+    Monaco ») tient déjà les requêtes « voyance à domicile » et « voyante qui
+    se déplace », et sa section « Ce que le déplacement change vraiment » fait
+    déjà la comparaison domicile / téléphone exactement sous l'angle prévu ici
+    — honnête, sans survendre le téléphone, en disant ce que le présentiel
+    apporte en plus. Par ailleurs /blog/voyance-nice-changement-de-vie-nouveau-depart/
+    porte un H2 quasi identique au titre prévu (« Consultation de voyance à
+    Nice ou par téléphone : quelle formule choisir ? »),
+    /blog/prix-consultation-voyance-nice/ traite « Pourquoi le téléphone coûte
+    moins cher que le domicile », et /blog/qui-consulter-voyance-nice/ traite
+    « En cabinet ou à distance ». Écrire cet article mettrait le site en
+    concurrence avec quatre de ses propres pages, dont une vieille de onze jours.
+    À relancer seulement sous un angle qui ne recoupe aucune d'elles — par
+    exemple la seule consultation par téléphone pour les personnes HORS zone de
+    déplacement (France entière), qu'aucune page ne cible aujourd'hui.
 
 - slug: refaire-un-tirage-meme-question
   titre: "Peut-on refaire un tirage sur la même question ?"
@@ -77,7 +95,7 @@
     La vraie réponse n'est pas « non » mais « qu'est-ce qui a changé depuis ».
     Distinguer trois cas : la situation a bougé, la question était mal posée,
     ou la réponse ne plaisait pas. Le troisième cas est le sujet réel.
-  statut: a_ecrire
+  statut: ecrit
 
 - slug: voyance-cote-azur-au-dela-de-nice
   titre: "Voyance sur la Côte d'Azur : jusqu'où je me déplace"
