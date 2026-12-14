@@ -20,6 +20,21 @@
 # et aucun détail qui permette de reconnaître un·e client·e.
 # ───────────────────────────────────────────────────────────────
 
+- entretien: "Le tarot en entreprise, vu de l'intérieur"
+  slug: entretien-natacha-laure-tarot-en-entreprise
+  pour: events
+  statut: en_cours
+  questions:
+    - id: 2026-12-14-a
+      posee_le: "2026-12-14"
+      question: "Pendant une animation en entreprise ou en séminaire, que voyez-vous se passer chez les participant·es juste après leur tirage ? Racontez une scène vécue."
+    - id: 2026-12-14-b
+      posee_le: "2026-12-14"
+      question: "Comment réagissent les personnes sceptiques qui s'assoient quand même à votre table ? Une anecdote vous revient-elle ?"
+    - id: 2026-12-14-c
+      posee_le: "2026-12-14"
+      question: "D'après votre expérience, qu'est-ce qui fait qu'une animation de tarot prend vraiment dans un événement, et qu'est-ce qui peut la faire tomber à plat (le lieu, le moment, l'ambiance) ?"
+
 - entretien: "Mes débuts et ma façon de consulter"
   slug: entretien-natacha-laure-debuts-et-consultation
   pour: voyance
