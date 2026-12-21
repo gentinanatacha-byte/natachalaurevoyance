@@ -20,10 +20,25 @@
 # et aucun détail qui permette de reconnaître un·e client·e.
 # ───────────────────────────────────────────────────────────────
 
+- entretien: "Ma façon de lire les cartes"
+  slug: entretien-natacha-laure-ma-facon-de-lire-les-cartes
+  pour: voyance
+  statut: en_cours
+  questions:
+    - id: 2026-12-21-a
+      posee_le: "2026-12-21"
+      question: "Quelle carte du Tarot de Marseille vous parle le plus personnellement, et pourquoi ? Vous souvenez-vous d'un tirage où elle est sortie au bon moment ?"
+    - id: 2026-12-21-b
+      posee_le: "2026-12-21"
+      question: "Quand une carte qui inquiète, comme la Lune ou le Pendu, sort dans un tirage, que remarquez-vous chez la personne en face de vous, et que lui dites-vous en premier ?"
+    - id: 2026-12-21-c
+      posee_le: "2026-12-21"
+      question: "Comment vous préparez-vous avant une consultation : un rituel, un geste, un moment de silence ?"
+
 - entretien: "Le tarot en entreprise, vu de l'intérieur"
   slug: entretien-natacha-laure-tarot-en-entreprise
   pour: events
-  statut: pret
+  statut: publie
   questions:
     - id: 2026-12-14-a
       posee_le: "2026-12-14"
