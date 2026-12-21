@@ -78,7 +78,7 @@ Si vous avez tiré L'Étoile sur une question dont la réponse vous a paru floue
 
 ## Les cartes qui l'accompagnent
 
-Avec **La Lune**, l'orientation reste trouble : on croit voir le cap, on voit surtout ce qu'on veut voir. C'est un voisinage qui demande de la prudence.
+Avec [**La Lune**](/blog/la-lune-tarot-signification/), l'orientation reste trouble : on croit voir le cap, on voit surtout ce qu'on veut voir. C'est un voisinage qui demande de la prudence.
 
 Avec **Le Soleil** ou **Le Monde**, la séquence se referme bien : ce qui était pressenti se concrétise.
 
