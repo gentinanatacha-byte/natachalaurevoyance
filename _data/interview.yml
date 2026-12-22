@@ -23,17 +23,26 @@
 - entretien: "Ma façon de lire les cartes"
   slug: entretien-natacha-laure-ma-facon-de-lire-les-cartes
   pour: voyance
-  statut: en_cours
+  statut: pret
   questions:
     - id: 2026-12-21-a
       posee_le: "2026-12-21"
       question: "Quelle carte du Tarot de Marseille vous parle le plus personnellement, et pourquoi ? Vous souvenez-vous d'un tirage où elle est sortie au bon moment ?"
+      reponse: >-
+        Je ne suis pas sûre d'avoir une carte qui me parle le plus. J'aime énormément le Diable pour toute sa complexité et ses variantes, ses façons d'inspirer la crainte tout en incarnant souvent nos propres chaînes psychologiques… Et j'ai une affinité toute particulière avec l'Impératrice, que je trouve à la fois douce, sensuelle et intrigante… Au-delà de ça, les cartes ne font en réalité qu'un, aucune n'a de sens sans ses sœurs en quelque sorte ! Ce que j'aime dans le tarot, c'est justement l'histoire des cartes dans leur chronologie, et la façon dont elles se suivent et se complètent toutes intrinsèquement.
+      repondu_le: "2026-12-22"
     - id: 2026-12-21-b
       posee_le: "2026-12-21"
       question: "Quand une carte qui inquiète, comme la Lune ou le Pendu, sort dans un tirage, que remarquez-vous chez la personne en face de vous, et que lui dites-vous en premier ?"
+      reponse: >-
+        La Lune et le Pendu ne sont pas les cartes qui inquiètent le plus… La réaction unanime se fait souvent devant l'arcane sans nom (la Mort, ou la Faucheuse). Elle est impressionnante et laisse souvent imaginer le pire lorsqu'on n'est pas familiarisé avec ses finesses. Les gens laissent souvent échapper un « houlaaa… » craintif. Il faut s'empresser de leur assurer que la plupart du temps, notre Faucheuse est en fait une invitation à un recommencement, un nouveau cycle, et par conséquent la fin d'un autre.
+      repondu_le: "2026-12-22"
     - id: 2026-12-21-c
       posee_le: "2026-12-21"
       question: "Comment vous préparez-vous avant une consultation : un rituel, un geste, un moment de silence ?"
+      reponse: >-
+        Un moment de calme suffit d'une manière générale, même si j'aime remercier mes anges de m'accompagner, de me guider et d'assister avec moi à cette consultation pour apporter un peu de lumière à la consultante ou au consultant.
+      repondu_le: "2026-12-22"
 
 - entretien: "Le tarot en entreprise, vu de l'intérieur"
   slug: entretien-natacha-laure-tarot-en-entreprise
