@@ -2598,9 +2598,11 @@ section li a:not([class]):visited {
 }
 
 @media (max-width: 600px) {
-  .nlv-cookies { padding: 1rem; gap: 0.8rem; }
+  /* Le plus bas possible : il cachait les deux boutons du haut de l'accueil. */
+  .nlv-cookies { left: 0.5rem; right: 0.5rem; bottom: 0.5rem; padding: 0.6rem 0.75rem; gap: 0.5rem; }
+  .nlv-cookies p { flex-basis: 100%; font-size: 0.78rem; line-height: 1.4; }
   .nlv-cookies-actions { width: 100%; }
-  .nlv-cookies button { flex: 1 1 0; }
+  .nlv-cookies button { flex: 1 1 0; padding: 0.3rem 0.8rem; min-height: 40px; }
 }
 
 /* Tant que le bandeau de mesure d'audience est affiché, les boutons
