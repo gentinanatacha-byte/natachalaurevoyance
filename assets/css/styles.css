@@ -2620,3 +2620,66 @@ section li a:not([class]):visited {
    Il recouvrait sinon le bas du menu — « Infos » et le bouton « Réserver »
    passaient dessous. */
 body:has(.main-nav.open) .nlv-cookies { display: none; }
+
+/* ─── HAUT DE PAGE : portrait et accroche ───────────────────
+   Deux colonnes sur ordinateur ; sur téléphone, le portrait passe
+   en haut et se fond dans le noir, l'accroche juste dessous. */
+.hero-duo {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+  text-align: left;
+}
+.hero .hero-inner { max-width: 1160px; }
+.hero-mots { order: 1; }
+.hero-portrait { order: 2; margin: 0; }
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 72vh;
+  object-fit: cover;
+  object-position: center 20%;
+  border: 1px solid rgba(204, 158, 88, 0.45);
+  border-radius: 280px 280px 14px 14px;
+  box-shadow: var(--shadow-gold), 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+.hero-accroche {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.6vw, 3.1rem);
+  line-height: 1.2;
+  color: var(--blanc);
+  margin: 0.9rem 0 1.4rem;
+  text-wrap: balance;
+}
+.hero-duo .eyebrow { text-align: left; margin: 0; letter-spacing: 0.16em; line-height: 1.6; text-wrap: balance; }
+.hero-duo .hero-lead { margin: 0 0 1.8rem; opacity: 1; }
+.hero-duo .hero-ctas { justify-content: flex-start; }
+.hero-duo .btn { padding: 1rem 1.5rem; letter-spacing: 0.12em; }
+.hero-promesses { margin: 1.1rem 0 0; font-size: 0.9rem; color: var(--or-pale); }
+.hero .noel-promo { margin: 2.6rem auto 0; }
+
+@media (max-width: 700px) {
+  .hero { padding-top: 5.6rem; }
+  .hero-duo { display: block; text-align: center; }
+  .hero-portrait { margin: 0 calc(var(--gutter) * -1); }
+  .hero-portrait img {
+    height: 36vh;
+    max-height: none;
+    object-position: center 12%;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    -webkit-mask-image: linear-gradient(#000 68%, transparent);
+    mask-image: linear-gradient(#000 68%, transparent);
+  }
+  .hero-duo .eyebrow { text-align: center; font-size: 0.68rem; letter-spacing: 0.14em; }
+  .hero-accroche { font-size: 1.6rem; margin: 0.6rem 0 0.8rem; }
+  .hero-duo .hero-lead { font-size: 0.95rem; line-height: 1.55; margin-bottom: 1.2rem; }
+  .hero-duo .hero-ctas { gap: 0.7rem; }
+  /* Tant que les deux boutons du haut sont à l'écran, les pastilles
+     flottantes et l'annonce de la roue attendent : elles les recouvraient. */
+  body.hero-visible .floating-actions,
+  body.hero-visible .rd-teaser { visibility: hidden; }
+}

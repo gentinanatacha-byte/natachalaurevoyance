@@ -23,7 +23,11 @@ sitemap: true
 <meta property="og:url" content="https://natachalaurevoyance.fr/">
 <meta property="og:title" content="Voyante &amp; Cartomancienne à Nice — Natacha Laure">
 <meta property="og:description" content="Voyante et cartomancienne à Nice. Consultation à domicile ou par téléphone, au Tarot de Marseille, depuis plus de 10 ans.">
-<meta property="og:image" content="https://natachalaurevoyance.fr/assets/images/natacha-portrait.webp">
+<meta property="og:image" content="https://natachalaurevoyance.fr/assets/images/partage-natacha-laure.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Natacha Laure, voyante et cartomancienne à Nice, à sa table avec ses cartes">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Natacha Laure Voyance — Nice">
 
@@ -39,7 +43,7 @@ sitemap: true
   "@type": "ProfessionalService",
   "@id": "https://natachalaurevoyance.fr/#cabinet",
   "name": "Natacha Laure - Voyante & Cartomancienne à Nice",
-  "image": "https://natachalaurevoyance.fr/assets/images/natacha-portrait.webp",
+  "image": "https://natachalaurevoyance.fr/assets/images/partage-natacha-laure.jpg",
   "url": "https://natachalaurevoyance.fr/",
   "telephone": "+33627815276",
   "email": "natachalaure.voyance@gmail.com",
@@ -124,7 +128,7 @@ sitemap: true
   "description": "Voyante et cartomancienne installée à Saint-Laurent-du-Var, initiée dès l'enfance au Tarot de Marseille par sa grand-mère taromancienne. Depuis plus de dix ans, elle accompagne ses consultant·es à domicile sur Nice et Saint-Laurent-du-Var, et par téléphone partout en France. Elle est l'autrice d'Auréa, une application de tirage dont elle a dessiné le jeu et écrit chaque interprétation.",
   "url": "https://natachalaurevoyance.fr/",
   "mainEntityOfPage": "https://natachalaurevoyance.fr/",
-  "image": "https://natachalaurevoyance.fr/assets/images/natacha-portrait.webp",
+  "image": "https://natachalaurevoyance.fr/assets/images/partage-natacha-laure.jpg",
   "telephone": "+33627815276",
   "email": "natachalaure.voyance@gmail.com",
   "sameAs": [
@@ -377,6 +381,47 @@ sitemap: true
   <div class="hero-aura" aria-hidden="true"></div>
   <div class="container hero-inner">
 
+    <div class="hero-duo">
+      <figure class="hero-portrait">
+        <picture>
+          <source media="(max-width: 700px)" srcset="/assets/images/hero-natacha-mobile.webp">
+          <img src="/assets/images/hero-natacha.webp" alt="Natacha Laure, voyante à Nice, souriante à sa table avec ses cartes de Tarot de Marseille" width="720" height="900" fetchpriority="high">
+        </picture>
+      </figure>
+      <div class="hero-mots">
+        <!-- Le h1 garde les mots que l'on cherche dans Google ; l'accroche,
+             plus grande à l'écran, parle à la personne. -->
+        <h1 class="eyebrow">Voyante &amp; Cartomancienne à Nice · Tarot de Marseille</h1>
+        <p class="hero-accroche">Et si on prenait un moment pour parler de vous&nbsp;?</p>
+        <p class="hero-lead">
+          Une histoire d'amour qui vous préoccupe, une décision difficile, une situation que vous n'arrivez plus à comprendre&nbsp;? Je suis Natacha Laure. Depuis plus de 10 ans, je tire le Tarot de Marseille pour vous aider à y voir plus clair, à domicile autour de Nice ou par téléphone partout en France.
+        </p>
+        <div class="hero-ctas">
+          <a href="https://wa.me/33627815276?text=Bonjour%20Natacha%2C%20je%20viens%20de%20d%C3%A9couvrir%20votre%20site%20et%20j%27aimerais%20quelques%20renseignements%20avant%20de%20prendre%20rendez-vous." class="btn btn-gold" target="_blank" rel="noopener">
+            <span>M'écrire sur WhatsApp</span>
+          </a>
+          <a href="/reserver/" class="btn btn-ghost">
+            <span>Prendre rendez-vous</span>
+          </a>
+        </div>
+        <p class="hero-promesses">Confidentiel · Sans jugement · Sans engagement</p>
+    <!-- L'offre à 10 €, dès le premier écran. Elle était tout en bas : il
+         fallait dérouler cinq sections pour la trouver, autant dire jamais.
+         Volontairement présentée en lien clair plutôt qu'en troisième bouton :
+         trois boutons de même poids, on n'en clique aucun. -->
+    <p class="hero-lecture">
+      <a href="/lecture-de-tirage/">
+        <span class="hero-lecture-puce" aria-hidden="true">✦</span>
+        <span class="hero-lecture-texte">
+          <strong>Faites lire votre tirage par moi, en ligne</strong>
+          Vous tirez vos cartes, je vous écris sous 48 h
+        </span>
+        <span class="hero-lecture-prix">{% if R.lecture_ecrite.prix_barre and R.lecture_ecrite.prix_barre > R.lecture_ecrite.prix %}<s>{{ R.lecture_ecrite.prix_barre }}&nbsp;€</s> {% endif %}{{ R.lecture_ecrite.prix }}&nbsp;€</span>
+      </a>
+    </p>
+      </div>
+    </div>
+
     <!-- ═══ BANDEAU DE NOËL ═══════════════════════════════════════════
          Annonce l'offre dès le premier écran, sans faire défiler.
 
@@ -412,42 +457,6 @@ sitemap: true
     <script>(function(){var b=document.querySelector('.noel-promo[data-fin]');var f=b&&b.getAttribute('data-fin');if(f&&new Date().toISOString().slice(0,10)>f)b.remove();})();</script>
     {%- endif %}
 
-    <img src="/assets/images/logo-natacha-laure-400.webp" alt="Natacha Laure Voyance - Voyante Cartomancienne Nice" class="hero-logo reveal" data-delay="50" width="400" height="400" fetchpriority="high">
-    <h1 class="eyebrow reveal" data-delay="200">Voyante &amp; Cartomancienne à Nice · Tarot de Marseille</h1>
-    <p class="hero-tagline reveal" data-delay="300">
-      <em>Clarté · Sincérité · Bienveillance</em>
-    </p>
-    <p class="hero-lead reveal" data-delay="350">
-      Spécialiste du Tarot de Marseille depuis plus de 10 ans. Je vous accompagne avec sincérité et bienveillance, à domicile sur Nice ou par téléphone partout en France.
-    </p>
-    <div class="hero-badges reveal" data-delay="500">
-      <span class="badge">Tarot de Marseille</span>
-      <span class="badge">Voyance sentimentale</span>
-      <span class="badge">10 ans d'expérience</span>
-      <span class="badge">Nice &amp; téléphone</span>
-    </div>
-    <div class="hero-ctas reveal" data-delay="650">
-      <a href="/reserver/" class="btn btn-gold">
-        <span>Prendre rendez-vous</span>
-      </a>
-      <a href="#services" class="btn btn-ghost">
-        <span>Découvrir mes services</span>
-      </a>
-    </div>
-    <!-- L'offre à 10 €, dès le premier écran. Elle était tout en bas : il
-         fallait dérouler cinq sections pour la trouver, autant dire jamais.
-         Volontairement présentée en lien clair plutôt qu'en troisième bouton :
-         trois boutons de même poids, on n'en clique aucun. -->
-    <p class="hero-lecture reveal" data-delay="800">
-      <a href="/lecture-de-tirage/">
-        <span class="hero-lecture-puce" aria-hidden="true">✦</span>
-        <span class="hero-lecture-texte">
-          <strong>Faites lire votre tirage par moi, en ligne</strong>
-          Vous tirez vos cartes, je vous écris sous 48 h
-        </span>
-        <span class="hero-lecture-prix">{% if R.lecture_ecrite.prix_barre and R.lecture_ecrite.prix_barre > R.lecture_ecrite.prix %}<s>{{ R.lecture_ecrite.prix_barre }}&nbsp;€</s> {% endif %}{{ R.lecture_ecrite.prix }}&nbsp;€</span>
-      </a>
-    </p>
   </div>
   <div class="hero-scroll" aria-hidden="true">
     <span>Découvrir</span>
@@ -1599,6 +1608,18 @@ sitemap: true
   </a>
 </div>
 
+<script>
+/* Sur téléphone, les pastilles flottantes n'apparaissent qu'une fois les
+   boutons du haut de page dépassés (voir body.hero-visible dans styles.css). */
+(function () {
+  var boutons = document.querySelector('.hero-ctas');
+  if (!boutons || !('IntersectionObserver' in window)) return;
+  document.body.classList.add('hero-visible');
+  new IntersectionObserver(function (e) {
+    document.body.classList.toggle('hero-visible', e[e.length - 1].isIntersecting);
+  }, { rootMargin: '0px 0px 3000px 0px' }).observe(boutons);
+})();
+</script>
 <script src="/assets/js/main.js" defer></script>
 <script src="/assets/js/roue.js" defer></script>
 <script src="/assets/js/tirage-croix.js" defer></script>
