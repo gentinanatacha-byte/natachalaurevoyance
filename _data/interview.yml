@@ -23,7 +23,7 @@
 - entretien: "Ma façon de lire les cartes"
   slug: entretien-natacha-laure-ma-facon-de-lire-les-cartes
   pour: voyance
-  statut: en_cours  # 226 mots : on le complète lundi prochain avant publication
+  statut: en_cours  # complété le 22/12 à la demande de Natacha, publication dès ses réponses
   questions:
     - id: 2026-12-21-a
       posee_le: "2026-12-21"
@@ -43,6 +43,15 @@
       reponse: >-
         Un moment de calme suffit d'une manière générale, même si j'aime remercier mes anges de m'accompagner, de me guider et d'assister avec moi à cette consultation pour apporter un peu de lumière à la consultante ou au consultant.
       repondu_le: "2026-12-22"
+    - id: 2026-12-22-d
+      posee_le: "2026-12-22"
+      question: "Vous souvenez-vous d'un tirage où le Diable ou l'Impératrice est sorti pile au bon moment ? Racontez la scène."
+    - id: 2026-12-22-e
+      posee_le: "2026-12-22"
+      question: "Vous dites que les cartes n'ont pas de sens sans leurs sœurs. Concrètement, comment lisez-vous un tirage : que regardez-vous en premier, et comment reliez-vous les cartes entre elles ?"
+    - id: 2026-12-22-f
+      posee_le: "2026-12-22"
+      question: "Qu'aimeriez-vous qu'une personne emporte avec elle en sortant d'une consultation ?"
 
 - entretien: "Le tarot en entreprise, vu de l'intérieur"
   slug: entretien-natacha-laure-tarot-en-entreprise
