@@ -23,7 +23,7 @@
 - entretien: "Ma façon de lire les cartes"
   slug: entretien-natacha-laure-ma-facon-de-lire-les-cartes
   pour: voyance
-  statut: pret
+  statut: en_cours  # 226 mots : on le complète lundi prochain avant publication
   questions:
     - id: 2026-12-21-a
       posee_le: "2026-12-21"
