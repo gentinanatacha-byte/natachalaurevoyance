@@ -23,7 +23,7 @@
 - entretien: "Ma façon de lire les cartes"
   slug: entretien-natacha-laure-ma-facon-de-lire-les-cartes
   pour: voyance
-  statut: en_cours  # complété le 22/12 à la demande de Natacha, publication dès ses réponses
+  statut: publie
   questions:
     - id: 2026-12-21-a
       posee_le: "2026-12-21"
@@ -46,12 +46,21 @@
     - id: 2026-12-22-d
       posee_le: "2026-12-22"
       question: "Vous souvenez-vous d'un tirage où le Diable ou l'Impératrice est sorti pile au bon moment ? Racontez la scène."
+      reponse: >-
+        J'ai fait une consultation il y a peu, et j'ai eu le Diable sur l'Empereur, qui sont sortis sur le caractère de ma consultante. Ça, et la Roue de la Fortune. Ça m'a fait sourire, directement j'ai dit : « Ah ben je vous connais pas, mais je dirais que vous êtes une bête à cornes dans l'astrologie. Vous seriez pas Bélier, non ? » Ma consultante a souri, j'ai tapé dans le mille ! C'était assez drôle, cette évidence apparente. L'Impératrice sort plus timidement, mais je me rappelle l'avoir sortie pour une femme enceinte, pile au bon endroit. Cela m'a permis de découvrir sa condition avant que le sujet ne soit abordé. Ce sont des petits moments de complicité qui se créent lorsque les évidences percent avant qu'on ne les mentionne !
+      repondu_le: "2026-12-22"
     - id: 2026-12-22-e
       posee_le: "2026-12-22"
       question: "Vous dites que les cartes n'ont pas de sens sans leurs sœurs. Concrètement, comment lisez-vous un tirage : que regardez-vous en premier, et comment reliez-vous les cartes entre elles ?"
+      reponse: >-
+        Les cartes parlent ensemble. Je vais regarder la tendance entre elles, leur sens, qui regarde qui, qui tourne vers où, etc. Et il y a le ressenti, ce qu'elles veulent bien me chuchoter, que je ne verrais pas forcément de la même manière pour une autre personne, même dans la même composition. Elles se relient, se complètent et insistent là où elles veulent pointer le sujet. Elles sont complices entre elles, en fait, haha.
+      repondu_le: "2026-12-22"
     - id: 2026-12-22-f
       posee_le: "2026-12-22"
       question: "Qu'aimeriez-vous qu'une personne emporte avec elle en sortant d'une consultation ?"
+      reponse: >-
+        Pour moi, voir une personne partir avec le cœur léger, le sourire aux lèvres et la conviction que le plus difficile est derrière, c'est mon plus beau salut. Alors oui, parfois c'est impossible, parfois le consultant est dans une période sombre et il est compliqué de trouver une lueur réelle dans le tirage… mais lorsqu'on cherche, on trouve, et souvent, il ne suffit que d'une étincelle pour amorcer la lumière. Alors si la personne emporte avec elle la paix, la sensation d'être sur la bonne voie, ou en tout cas de savoir laquelle prendre avec un peu moins de brouillard dans la tête, c'est une réussite pour moi !
+      repondu_le: "2026-12-22"
 
 - entretien: "Le tarot en entreprise, vu de l'intérieur"
   slug: entretien-natacha-laure-tarot-en-entreprise

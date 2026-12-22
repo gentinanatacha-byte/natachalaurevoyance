@@ -52,4 +52,4 @@ La voyance est avant tout portée par le désir profond d'éclairer, conseiller 
 
 ## Et maintenant ?
 
-Si ces réponses vous parlent, vous pouvez [préparer votre première consultation](/blog/preparer-consultation-voyance-nice-saint-laurent-du-var/), relire [comment choisir à qui vous adresser](/blog/qui-consulter-voyance-nice/), ou directement [réserver un moment avec Natacha](/reserver/), à domicile autour de Nice ou par téléphone. D'autres entretiens suivront : retrouvez-les tous sur la page [Entretiens avec Natacha Laure](/blog/entretiens/).
+Si ces réponses vous parlent, vous pouvez [préparer votre première consultation](/blog/preparer-consultation-voyance-nice-saint-laurent-du-var/), relire [comment choisir à qui vous adresser](/blog/qui-consulter-voyance-nice/), ou directement [réserver un moment avec Natacha](/reserver/), à domicile autour de Nice ou par téléphone. Le deuxième entretien raconte [sa façon de lire les cartes](/blog/entretien-natacha-laure-ma-facon-de-lire-les-cartes/). D'autres suivront : retrouvez-les tous sur la page [Entretiens avec Natacha Laure](/blog/entretiens/).
