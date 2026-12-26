@@ -7,6 +7,11 @@ permalink: /_redirects
 # Le passage en https et de www vers sans-www est réglé dans Cloudflare
 # (Règles de redirection), pas ici : ce fichier ne voit que les chemins.
 
+# Carte de Noël mise de côté (offre finie le 25 décembre 2026) : les anciens
+# liens mènent à la carte cadeau. 302 = provisoire, à retirer à Noël prochain.
+/carte-noel/ /carte-cadeau/ 302
+/carte-noel /carte-cadeau/ 302
+
 # Les fichiers bruts des articles (/_posts/…) ont été indexés par Google
 # par le passé : chacun renvoie définitivement vers son vrai article.
 {% for post in site.posts -%}

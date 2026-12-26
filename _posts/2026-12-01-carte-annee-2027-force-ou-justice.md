@@ -99,7 +99,7 @@ Cette histoire de numérotation n'est pas une curiosité isolée. Elle raconte c
 
 Si vous voulez apprendre à lire ces arcanes plutôt qu'à chercher leur signification, je propose des **séances d'initiation d'une heure**, en visio ou à domicile entre Nice et Saint-Laurent-du-Var, et une **journée de formation en petit groupe**. Tout est détaillé sur la [page formation](/formation-tarot/).
 
-Et si vous préférez qu'on regarde ensemble ce que cette année ouvre pour vous, c'est l'objet d'une [consultation](/#services). Pour offrir cette lecture à quelqu'un, la [carte cadeau](/carte-noel/) existe aussi.
+Et si vous préférez qu'on regarde ensemble ce que cette année ouvre pour vous, c'est l'objet d'une [consultation](/#services). Pour offrir cette lecture à quelqu'un, la [carte cadeau](/carte-cadeau/) existe aussi.
 
 ---
 
