@@ -104,7 +104,7 @@ Les leçons se réservent directement en ligne : vous choisissez la visio ou le 
 
 Deux lectures utiles avant de commencer : [combien de temps il faut réellement pour apprendre à lire le Tarot](/blog/combien-de-temps-apprendre-tarot-marseille/), et [comment formuler une question qui rend un tirage lisible](/blog/comment-poser-une-bonne-question-au-tarot/) — c'est la compétence qui manque le plus souvent aux autodidactes.
 
-Et si vous souhaitez **offrir** une leçon plutôt qu'en prendre une, la [carte cadeau](/carte-noel/) s'envoie en quelques minutes.
+Et si vous souhaitez **offrir** une leçon plutôt qu'en prendre une, la [carte cadeau](/carte-cadeau/) s'envoie en quelques minutes.
 
 Une dernière chose. Ces trente dernières années, j'ai vu le Tarot de Marseille passer de mode et y revenir plusieurs fois. Ce qui ne change pas, c'est ce moment très précis où quelqu'un pose sa troisième carte et voit soudain les trois se répondre.
 

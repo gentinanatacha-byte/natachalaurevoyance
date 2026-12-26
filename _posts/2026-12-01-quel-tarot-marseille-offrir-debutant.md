@@ -78,7 +78,7 @@ C'est le cas le plus fréquent, et offrir un deuxième jeu est rarement une bonn
 
 Ce qui manque, à ce stade, n'est jamais un jeu de plus. C'est **quelqu'un en face**. La difficulté des autodidactes n'est pas de mémoriser les vingt-deux arcanes — cela prend quelques semaines — mais de faire parler les cartes entre elles, et ça, seul·e, on l'apprend très lentement.
 
-Une [séance d'initiation d'une heure](/blog/cours-initiation-tarologie-nice/) en visio ou à domicile, ou une [journée de formation en petit groupe](/formation-tarot/), font un cadeau autrement plus utile qu'une seconde boîte. Et si vous voulez laisser la personne choisir sa date et son format, la [carte cadeau](/carte-noel/) s'en charge.
+Une [séance d'initiation d'une heure](/blog/cours-initiation-tarologie-nice/) en visio ou à domicile, ou une [journée de formation en petit groupe](/formation-tarot/), font un cadeau autrement plus utile qu'une seconde boîte. Et si vous voulez laisser la personne choisir sa date et son format, la [carte cadeau](/carte-cadeau/) s'en charge.
 
 ## Ce qui n'a aucune importance
 

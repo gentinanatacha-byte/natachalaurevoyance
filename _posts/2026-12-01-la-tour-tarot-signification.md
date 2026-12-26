@@ -104,4 +104,4 @@ Si cet article vous a donné envie d'aller plus loin, c'est bon signe : La Tour 
 
 Je propose des **séances d'initiation d'une heure**, en leçon particulière, en visio ou à domicile entre Nice et Saint-Laurent-du-Var, et une **journée de formation en petit groupe** à partir de quatre personnes. Tout est détaillé sur la [page formation](/formation-tarot/).
 
-Et si vous préférez ne pas rester seul·e avec cette carte, c'est précisément à ça que sert une [consultation](/#services) : mettre des mots sur ce que vous aviez déjà compris. Pour offrir cette lecture, la [carte cadeau](/carte-noel/) existe aussi.
+Et si vous préférez ne pas rester seul·e avec cette carte, c'est précisément à ça que sert une [consultation](/#services) : mettre des mots sur ce que vous aviez déjà compris. Pour offrir cette lecture, la [carte cadeau](/carte-cadeau/) existe aussi.

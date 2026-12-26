@@ -29,12 +29,12 @@ lecture_ecrite:
   prix_barre: 29
 
 promo:
-  active: true
+  active: false
   titre: "Carte cadeau de Noël"
   sous_titre: "Une heure de voyance par téléphone, à offrir"
   prix: 50
   prix_barre: 70
-  lien: "/carte-noel/"
+  lien: "/carte-cadeau/"
   fin: "2026-12-25"
 
 horaires:
