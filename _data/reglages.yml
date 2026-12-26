@@ -31,7 +31,7 @@ lecture_ecrite:
 promo:
   active: true
   titre: "Votre première consultation"
-  sous_titre: "Pour bien commencer 2027 : une heure avec moi, par téléphone, partout en France"
+  sous_titre: "Pour bien commencer 2027 : une heure avec moi, par téléphone"
   prix: 50
   prix_barre: 70
   lien: "/premiere-consultation/"

@@ -31,7 +31,7 @@
 
 @media (max-width: 700px) {
   .offre-fil {
-    width: auto; margin: 0 calc(var(--gutter) * -1);
+    width: auto; max-width: none; margin: 0 calc(var(--gutter) * -1);
     padding: .6rem 1rem; border-width: 0 0 1px; border-radius: 0;
     background: #2e1828; font-size: .88rem;
   }
@@ -49,8 +49,8 @@
   /* Les cartes et la bougie restent à droite ; le dégradé prune garde le
      texte lisible quel que soit le recadrage. */
   background:
-    linear-gradient(90deg, #2e1828 0%, rgba(46, 24, 40, .96) 45%, rgba(30, 16, 24, .72) 100%),
-    url("/assets/images/hero-cartes-noir-or-mobile.webp") right 62% / 60% auto no-repeat #2e1828;
+    linear-gradient(90deg, #2e1828 0%, rgba(46, 24, 40, .94) 42%, rgba(30, 16, 24, .35) 100%),
+    url("/assets/images/hero-cartes-noir-or.webp") right 72% / 58% auto no-repeat #2e1828;
   box-shadow: 0 20px 50px rgba(0, 0, 0, .45);
   color: #f6f1e8; text-align: left; text-decoration: none;
   transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
@@ -96,7 +96,7 @@
     grid-template-columns: minmax(0, 1fr); gap: 1.1rem;
     padding: 1.5rem 1.25rem 1.3rem; text-align: center;
     background:
-      linear-gradient(180deg, #2e1828 0%, rgba(46, 24, 40, .93) 55%, rgba(30, 16, 24, .72) 100%),
+      linear-gradient(180deg, #2e1828 0%, rgba(46, 24, 40, .9) 50%, rgba(30, 16, 24, .4) 100%),
       url("/assets/images/hero-cartes-noir-or-mobile.webp") center bottom / 100% auto no-repeat #2e1828;
   }
   .offre-bandeau-prix { justify-content: center; }

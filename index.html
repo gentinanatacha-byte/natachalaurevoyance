@@ -341,7 +341,7 @@ sitemap: true
 }
 </script>
 
-<link rel="stylesheet" href="/assets/css/styles.css?v=20261222b">
+<link rel="stylesheet" href="/assets/css/styles.css?v=20261226">
 <!-- L'offre du moment (rubrique « promo » de _data/reglages.yml). -->
 {% include offre-en-cours.html %}
 {%- if offre_ok %}
@@ -385,7 +385,7 @@ sitemap: true
     {%- if offre_ok %}
     <!-- L'offre en une ligne, visible dès l'arrivée. -->
     <a href="{{ offre.lien | default: '#contact' }}" class="offre-fil" data-offre-fin="{{ offre_fin }}">
-      <span>{{ offre.titre }}{% if offre.prix %} : <strong>{{ offre.prix }}&nbsp;€</strong>{% if offre.prix_barre and offre.prix_barre > offre.prix %} <s>{{ offre.prix_barre }}&nbsp;€</s>{% endif %}{% endif %}</span>
+      <span>{{ offre.titre }}{% if offre.prix %} : <strong>{{ offre.prix }}&nbsp;€</strong>{% if offre.prix_barre and offre.prix_barre > offre.prix %} au lieu de <s>{{ offre.prix_barre }}&nbsp;€</s>{% endif %}{% endif %}</span>
       {%- if offre.fin %}
       <span class="offre-fil-fin">Jusqu'au {% include date-fr.html date=offre.fin %}</span>
       {%- endif %}
