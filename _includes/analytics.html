@@ -16,6 +16,123 @@
      {% raw %}{% include analytics.html %}{% endraw %} des pages, et remettre la section 7
      de /confidentialite/ dans son état d'origine.
      ═══════════════════════════════════════════════════════════════════ -->
+<style>
+/* ═══════════════════════════════════════════════════════════════════
+   BANDEAU DE MESURE D'AUDIENCE (19.11.2026)
+
+   Volontairement discret et posé en bas : il ne recouvre ni le titre ni
+   le premier appel à l'action. Deux boutons de poids équivalent — un
+   « Refuser » grisé et minuscule à côté d'un « Accepter » doré serait un
+   choix de façade, et la CNIL le relève expressément.
+
+   Les styles sont ici, avec le script, et non dans styles.css : les pages
+   de réservation, de cours et d'Auréa ne chargent pas cette feuille, et le
+   bandeau s'y affichait sans mise en forme, tout en bas.
+   ═══════════════════════════════════════════════════════════════════ */
+.nlv-cookies {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 300;
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 1.1rem 1.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem 1.2rem;
+  background: rgba(14, 11, 8, 0.97);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(184, 132, 58, 0.4);
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: 'Raleway', system-ui, sans-serif;
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1), transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+/* La fin de la page reste atteignable derrière le bandeau. */
+body.nlv-cookies-ouvert { padding-bottom: calc(1rem + var(--nlv-cookies-h, 0px)); }
+.nlv-cookies.visible { opacity: 1; transform: translateY(0); }
+
+.nlv-cookies p {
+  flex: 1 1 16rem;
+  min-width: 0;
+  margin: 0;
+  color: #a09080;
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+.nlv-cookies a { color: #e0c088; text-decoration: underline; }
+
+.nlv-cookies-actions {
+  flex: 0 0 auto;
+  display: flex;
+  gap: 0.6rem;
+}
+.nlv-cookies button {
+  font: inherit;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.65rem 1.1rem;
+  min-height: 44px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.4s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.nlv-cookies-non {
+  background: transparent;
+  border: 1px solid rgba(184, 132, 58, 0.45);
+  color: #a09080;
+}
+.nlv-cookies-non:hover { border-color: #b8843a; color: #e0c088; }
+.nlv-cookies-oui {
+  background: linear-gradient(135deg, #221a12, #3d3028);
+  border: 1px solid #b8843a;
+  color: #e0c088;
+}
+.nlv-cookies-oui:hover {
+  background: linear-gradient(135deg, #b8843a, #cc9e58);
+  color: #0e0b08;
+}
+
+@media (max-width: 600px) {
+  /* Le plus bas possible : il cachait les deux boutons du haut de l'accueil. */
+  .nlv-cookies { left: 0.5rem; right: 0.5rem; bottom: 0.5rem; padding: 0.6rem 0.75rem; gap: 0.5rem; }
+  .nlv-cookies p { flex-basis: 100%; font-size: 0.78rem; line-height: 1.4; }
+  .nlv-cookies-actions { width: 100%; }
+  .nlv-cookies button { flex: 1 1 0; padding: 0.3rem 0.8rem; min-height: 40px; }
+}
+
+/* Tant que le bandeau de mesure d'audience est affiché, les boutons
+   flottants remontent au-dessus de lui. En dessous de 700 px, le bandeau
+   occupe toute la largeur et les recouvrait — mesuré : 41 × 158 px de
+   chevauchement sur un iPhone, pile sur le bouton « Accepter ».
+   On déplace `bottom` et non `transform` : .floating-actions s'anime déjà
+   en translateX à l'arrivée, et l'écraser supprimerait cette animation. */
+@media (max-width: 700px) {
+  body.nlv-cookies-ouvert .floating-actions {
+    bottom: calc(1rem + var(--nlv-cookies-h, 170px));
+    transition: bottom 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+/* La pastille et l'annonce de la roue des cadeaux occupent le même coin :
+   la première remonte, la seconde attend la réponse. */
+@media (max-width: 700px) {
+  body.nlv-cookies-ouvert .rd-float-solo { bottom: calc(1rem + var(--nlv-cookies-h, 170px)); }
+  body.nlv-cookies-ouvert .rd-teaser { visibility: hidden; }
+}
+
+/* Tiroir mobile ouvert : le bandeau se retire le temps de la navigation.
+   Il recouvrait sinon le bas du menu — « Infos » et le bouton « Réserver »
+   passaient dessous. */
+body:has(.main-nav.open) .nlv-cookies { display: none; }
+</style>
 <script>
 (function () {
   var CLE = 'nlv_mesure_audience';
