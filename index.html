@@ -342,9 +342,11 @@ sitemap: true
 </script>
 
 <link rel="stylesheet" href="/assets/css/styles.css?v=20261222b">
-<!-- Offre de Noël — à retirer après le 25 décembre, avec le bloc
-     <a class="noel-promo"> dans le hero. -->
-<link rel="stylesheet" href="/assets/css/noel-bandeau.css">
+<!-- L'offre du moment (rubrique « promo » de _data/reglages.yml). -->
+{% include offre-en-cours.html %}
+{%- if offre_ok %}
+<link rel="stylesheet" href="/assets/css/bandeau-offre.css?v=20261227">
+{%- endif %}
 <link rel="stylesheet" href="/assets/css/tirage-croix.css">
 {% include analytics.html %}
 </head>
@@ -380,6 +382,15 @@ sitemap: true
   <div class="hero-overlay" aria-hidden="true"></div>
   <div class="hero-aura" aria-hidden="true"></div>
   <div class="container hero-inner">
+    {%- if offre_ok %}
+    <!-- L'offre en une ligne, visible dès l'arrivée. -->
+    <a href="{{ offre.lien | default: '#contact' }}" class="offre-fil" data-offre-fin="{{ offre_fin }}">
+      <span>{{ offre.titre }}{% if offre.prix %} : <strong>{{ offre.prix }}&nbsp;€</strong>{% if offre.prix_barre and offre.prix_barre > offre.prix %} <s>{{ offre.prix_barre }}&nbsp;€</s>{% endif %}{% endif %}</span>
+      {%- if offre.fin %}
+      <span class="offre-fil-fin">Jusqu'au {% include date-fr.html date=offre.fin %}</span>
+      {%- endif %}
+    </a>
+    {%- endif %}
 
     <div class="hero-duo">
       <figure class="hero-portrait">
@@ -422,39 +433,32 @@ sitemap: true
       </div>
     </div>
 
-    <!-- ═══ BANDEAU DE NOËL ═══════════════════════════════════════════
-         Annonce l'offre dès le premier écran, sans faire défiler.
-
-         ⚠ IL EST DANS .hero-inner, PAS AU-DESSUS DU HERO.
-         L'en-tête du site est en position:fixed et occupe 91 px sur
-         téléphone, 99 px sur ordinateur. Tout ce qu'on place avant le
-         hero passe dessous et devient invisible. .hero-inner, lui,
-         commence à 112 px : il est déjà dégagé.
-
-         À retirer après le 25 décembre : ce bloc + ses styles dans
-         assets/css/noel-bandeau.css. ══════════════════════════════ -->
-    {%- assign aujourdhui = site.time | date: "%Y-%m-%d" -%}
-    {%- assign promo_finie = false -%}
-    {%- if R.promo.fin -%}{%- assign promo_fin = R.promo.fin | date: "%Y-%m-%d" -%}{%- if promo_fin < aujourdhui -%}{%- assign promo_finie = true -%}{%- endif -%}{%- endif -%}
-    {%- if R.promo.active and R.promo.titre and promo_finie == false %}
-    <a href="{{ R.promo.lien | default: '#contact' }}" class="noel-promo" data-fin="{{ R.promo.fin }}">
-      <span class="noel-promo-texte">
-        <span class="noel-promo-titre">{{ R.promo.titre }}</span>
-        {%- if R.promo.sous_titre != "" %}
-        <span class="noel-promo-sous">{{ R.promo.sous_titre }}</span>
+    <!-- ═══ BANDEAU DE L'OFFRE DU MOMENT ═════════════════════════════════
+         Textes, prix et date : _data/reglages.yml, rubrique « promo »
+         (tableau de bord → Réglages). Il disparaît tout seul le lendemain
+         de la date de fin. Il reste DANS .hero-inner : l'en-tête fixe
+         recouvrirait tout ce qui serait placé avant le hero. ═══════ -->
+    {%- if offre_ok %}
+    <a href="{{ offre.lien | default: '#contact' }}" class="offre-bandeau" data-offre-fin="{{ offre_fin }}">
+      <span class="offre-bandeau-texte">
+        {%- if offre.fin %}
+        <span class="offre-bandeau-fin">Jusqu'au {% include date-fr.html date=offre.fin %}</span>
+        {%- endif %}
+        <span class="offre-bandeau-titre">{{ offre.titre }}</span>
+        {%- if offre.sous_titre and offre.sous_titre != "" %}
+        <span class="offre-bandeau-sous">{{ offre.sous_titre }}</span>
         {%- endif %}
       </span>
-      {%- if R.promo.prix %}
-      <span class="noel-promo-prix">
-        {%- if R.promo.prix_barre and R.promo.prix_barre > R.promo.prix %}
-        <s>{{ R.promo.prix_barre }}&nbsp;€</s>
+      {%- if offre.prix %}
+      <span class="offre-bandeau-prix">
+        {%- if offre.prix_barre and offre.prix_barre > offre.prix %}
+        <s>{{ offre.prix_barre }}&nbsp;€</s>
         {%- endif %}
-        <strong>{{ R.promo.prix }}&nbsp;€</strong>
+        <strong>{{ offre.prix }}&nbsp;€</strong>
       </span>
       {%- endif %}
-      <span class="noel-promo-cta">Cliquez ici&nbsp;→</span>
+      <span class="offre-bandeau-cta">{% if offre_premiere %}Choisir mon créneau{% else %}Découvrir l'offre{% endif %}</span>
     </a>
-    <script>(function(){var b=document.querySelector('.noel-promo[data-fin]');var f=b&&b.getAttribute('data-fin');if(f&&new Date().toISOString().slice(0,10)>f)b.remove();})();</script>
     {%- endif %}
 
   </div>
@@ -924,6 +928,11 @@ sitemap: true
           <span class="prestation-price">{{ T.generale_telephone }}&nbsp;€</span>
         </div>
         <p>30 min d'analyse de votre chemin de vie et de votre situation actuelle + 30 min de questions libres. Accessible depuis toute la France.</p>
+        {%- if offre_premiere %}
+        <a class="offre-carte" href="{{ offre.lien }}" data-offre-fin="{{ offre_fin }}">
+          C'est votre première consultation avec moi&nbsp;? <strong>Elle est à {{ offre.prix }}&nbsp;€</strong> jusqu'au {% include date-fr.html date=offre.fin %}.
+        </a>
+        {%- endif %}
         <div class="prestation-actions">
           <button class="btn btn-ghost btn-details" data-prestation="generale-telephone"><span>Détails</span></button>
           <a href="/reserver/?formule=generale-tel" class="btn btn-gold"><span>Réserver</span></a>
@@ -1643,5 +1652,6 @@ sitemap: true
 })();
 </script>
 <script>window.NL_TARIFS = {{ T | jsonify }};</script>
+{% if offre_ok %}{% include offre-retrait.html %}{% endif %}
 </body>
 </html>

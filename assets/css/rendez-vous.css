@@ -688,3 +688,16 @@
 }
 .rv-code-ok { color: var(--rv-vert); }
 .rv-code-ko { color: var(--rv-rouge); }
+
+/* ─── L'offre « première consultation » ────────────────────────────────
+   .rv-offre       le rappel sur la page de réservation ordinaire
+   .rv-conditions  les conditions, sur la page de l'offre */
+.rv-offre {
+  margin: 24px auto 0; padding: 14px 18px; max-width: 32em;
+  background: rgba(46,24,40,.75);
+  border: 1px solid rgba(184,132,58,.5); border-radius: 13px;
+  font-size: 16px; color: #eadfd0;
+}
+.rv-offre strong { color: var(--rv-or-pale); }
+.rv-offre a { display: inline-block; padding: 4px 0; color: var(--rv-or-pale); font-weight: 600; }
+.rv-conditions { margin: 18px auto 0; max-width: 32em; font-size: 15px; color: var(--rv-gris); }

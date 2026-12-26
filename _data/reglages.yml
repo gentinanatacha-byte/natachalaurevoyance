@@ -29,13 +29,13 @@ lecture_ecrite:
   prix_barre: 29
 
 promo:
-  active: false
-  titre: "Carte cadeau de Noël"
-  sous_titre: "Une heure de voyance par téléphone, à offrir"
+  active: true
+  titre: "Votre première consultation"
+  sous_titre: "Pour bien commencer 2027 : une heure avec moi, par téléphone, partout en France"
   prix: 50
   prix_barre: 70
-  lien: "/carte-cadeau/"
-  fin: "2026-12-25"
+  lien: "/premiere-consultation/"
+  fin: "2027-01-31"
 
 horaires:
   # Une ligne par plage d'horaires (par exemple la semaine, puis le samedi).
