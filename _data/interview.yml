@@ -20,6 +20,21 @@
 # et aucun détail qui permette de reconnaître un·e client·e.
 # ───────────────────────────────────────────────────────────────
 
+- entretien: "Les coulisses d'une animation"
+  slug: entretien-natacha-laure-coulisses-animation
+  pour: events
+  statut: en_cours
+  questions:
+    - id: 2026-12-28-a
+      posee_le: "2026-12-28"
+      question: "Racontez une animation dans un mariage ou un enterrement de vie de célibataire qui vous a marquée : l'ambiance, une réaction, un moment drôle."
+    - id: 2026-12-28-b
+      posee_le: "2026-12-28"
+      question: "Il vous arrive d'animer en anglais pour un public international. Qu'est-ce qui change, dans votre façon de tirer ou dans les réactions des invité·es ?"
+    - id: 2026-12-28-c
+      posee_le: "2026-12-28"
+      question: "Avant de dire oui à une animation, que demandez-vous à l'organisateur·ice, et quelle installation rêvez-vous de trouver en arrivant (le lieu, la lumière, la table, en intérieur ou en extérieur) ?"
+
 - entretien: "Ma façon de lire les cartes"
   slug: entretien-natacha-laure-ma-facon-de-lire-les-cartes
   pour: voyance
