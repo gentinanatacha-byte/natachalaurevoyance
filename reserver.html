@@ -26,7 +26,7 @@ permalink: /reserver/
      dizaines de millisecondes plus tôt. Sur un téléphone en 4G, cela se voit. -->
 <link rel="preconnect" href="https://aurea.natachalaurevoyance.fr">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/rendez-vous.css">
+<link rel="stylesheet" href="/assets/css/rendez-vous.css?v=20261227">
 {% include analytics.html %}
 </head>
 <body class="rv-body">
@@ -71,6 +71,17 @@ permalink: /reserver/
       </p>
 
       <a class="rv-cta-haut" href="#rv-bloc-formules">Choisir ma formule</a>
+
+      {%- include offre-en-cours.html -%}
+      {%- if offre_premiere %}
+      <p class="rv-offre" data-offre-fin="{{ offre_fin }}">
+        C'est votre première consultation avec moi&nbsp;? L'heure par téléphone
+        est à <strong>{{ offre.prix }}&nbsp;€</strong> au lieu de {{ offre.prix_barre }}&nbsp;€,
+        jusqu'au {% include date-fr.html date=offre.fin %}.
+        <a href="{{ offre.lien }}">Profiter de l'offre</a>
+      </p>
+      {% include offre-retrait.html %}
+      {%- endif %}
     </div>
   </header>
 

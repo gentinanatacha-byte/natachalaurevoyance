@@ -1,0 +1,5 @@
+{%- comment -%}
+  Le site n'est pas reconstruit chaque nuit : ce script retire de la page
+  tout élément data-offre-fin dès le lendemain de la date (heure de Paris).
+{%- endcomment -%}
+<script>(function(){var j=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());document.querySelectorAll('[data-offre-fin]').forEach(function(e){var f=e.getAttribute('data-offre-fin');if(f&&j>f)e.remove();});})();</script>

@@ -1,0 +1,18 @@
+{%- comment -%}
+  L'offre du moment est-elle en cours ? Tout part de _data/reglages.yml
+  (rubrique « promo », modifiable depuis le tableau de bord).
+  Après l'include, on dispose de :
+    offre_ok        → le bandeau peut s'afficher
+    offre_premiere  → c'est l'offre « première consultation » qui est en cours
+    offre_fin       → la date de fin, « 2027-01-31 »
+{%- endcomment -%}
+{%- assign offre = site.data.reglages.promo -%}
+{%- assign offre_ok = false -%}
+{%- assign offre_premiere = false -%}
+{%- assign offre_fin = offre.fin | date: "%Y-%m-%d" -%}
+{%- assign offre_aujourdhui = site.time | date: "%Y-%m-%d" -%}
+{%- if offre.active and offre.titre -%}
+  {%- assign offre_ok = true -%}
+  {%- if offre.fin and offre_fin < offre_aujourdhui -%}{%- assign offre_ok = false -%}{%- endif -%}
+{%- endif -%}
+{%- if offre_ok and offre.lien == "/premiere-consultation/" -%}{%- assign offre_premiere = true -%}{%- endif -%}

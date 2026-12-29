@@ -1,0 +1,119 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   bandeau-offre.css — l'offre du moment sur l'accueil
+
+   Textes, prix et date viennent de _data/reglages.yml (rubrique « promo »).
+     .offre-fil      la ligne fine tout en haut, visible sans défiler
+     .offre-bandeau  le grand bandeau, sous le portrait
+     .offre-carte    la mention dans la formule « Voyance Générale »
+   Ne jamais les placer avant le hero : l'en-tête fixe les recouvrirait.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* ─── La ligne fine ─────────────────────────────────────────────────── */
+.offre-fil {
+  position: relative; z-index: 3;
+  display: flex; align-items: center; justify-content: center;
+  gap: .3rem .7rem; flex-wrap: wrap;
+  width: fit-content; max-width: 100%;
+  margin: 0 auto 1.4rem; padding: .6rem 1.3rem;
+  border: 1px solid rgba(204, 158, 88, .5);
+  border-radius: 999px;
+  background: rgba(46, 24, 40, .82);
+  color: #f6f1e8; text-decoration: none;
+  font-size: .92rem; line-height: 1.4;
+}
+.offre-fil s { color: #c3b19b; }
+.offre-fil strong { color: #f0d79f; font-weight: 600; }
+.offre-fil-fin { color: #dccbb5; }
+.offre-fil:hover, .offre-fil:focus-visible { border-color: #e8cf96; }
+
+/* Sur un grand écran, le grand bandeau est déjà visible d'emblée. */
+@media (min-width: 901px) and (min-height: 860px) { .offre-fil { display: none; } }
+
+@media (max-width: 700px) {
+  .offre-fil {
+    width: auto; max-width: none; margin: 0 calc(var(--gutter) * -1);
+    padding: .6rem 1rem; border-width: 0 0 1px; border-radius: 0;
+    background: #2e1828; font-size: .88rem;
+  }
+}
+
+/* ─── Le grand bandeau ──────────────────────────────────────────────── */
+.offre-bandeau {
+  position: relative; z-index: 3; overflow: hidden;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center; gap: 1.2rem 2.2rem;
+  box-sizing: border-box; width: 100%;
+  margin: 2.6rem auto 0; padding: 1.5rem 2rem;
+  border: 1px solid rgba(204, 158, 88, .55);
+  border-radius: 16px;
+  /* Les cartes et la bougie restent à droite ; le dégradé prune garde le
+     texte lisible quel que soit le recadrage. */
+  background:
+    linear-gradient(90deg, #2e1828 0%, rgba(46, 24, 40, .94) 42%, rgba(30, 16, 24, .35) 100%),
+    url("/assets/images/hero-cartes-noir-or.webp") right 72% / 58% auto no-repeat #2e1828;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .45);
+  color: #f6f1e8; text-align: left; text-decoration: none;
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.offre-bandeau:hover, .offre-bandeau:focus-visible {
+  transform: translateY(-2px); border-color: #e8cf96;
+  box-shadow: 0 24px 56px rgba(0, 0, 0, .5), 0 0 34px rgba(204, 158, 88, .22);
+}
+/* Un reflet doré traverse le bandeau une seule fois, à l'arrivée. */
+.offre-bandeau::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(105deg, transparent 42%, rgba(240, 215, 159, .2) 50%, transparent 58%);
+  transform: translateX(-100%);
+  animation: offre-reflet 1.8s ease-out 1.2s 1 both;
+}
+@keyframes offre-reflet { to { transform: translateX(100%); } }
+
+.offre-bandeau-texte { display: flex; flex-direction: column; gap: .35rem; min-width: 0; }
+.offre-bandeau-fin { font-size: .86rem; font-weight: 600; color: #f0d79f; }
+.offre-bandeau-titre {
+  font-family: 'Cinzel', 'Times New Roman', serif;
+  font-size: clamp(1.3rem, 2.2vw, 1.75rem); line-height: 1.2; text-wrap: balance;
+}
+.offre-bandeau-sous { font-size: .98rem; line-height: 1.5; color: #e4d8c8; }
+
+.offre-bandeau-prix { display: flex; align-items: baseline; gap: .7rem; white-space: nowrap; }
+.offre-bandeau-prix s { font-size: 1.25rem; color: #d2c1ab; text-decoration-thickness: 2px; }
+.offre-bandeau-prix strong {
+  font-family: 'Cinzel', serif; font-size: 2.9rem; font-weight: 600; line-height: 1; color: #f0d79f;
+}
+.offre-bandeau-cta {
+  padding: .95rem 1.5rem; border-radius: 999px; white-space: nowrap;
+  background: linear-gradient(135deg, #e0bd72, #c2933f);
+  color: #1a1208; font-weight: 600; font-size: .98rem;
+}
+
+@media (max-width: 900px) {
+  .offre-bandeau { grid-template-columns: minmax(0, 1fr) auto; }
+  .offre-bandeau-cta { grid-column: 1 / -1; text-align: center; }
+}
+@media (max-width: 560px) {
+  .offre-bandeau {
+    grid-template-columns: minmax(0, 1fr); gap: 1.1rem;
+    padding: 1.5rem 1.25rem 1.3rem; text-align: center;
+    background:
+      linear-gradient(180deg, #2e1828 0%, rgba(46, 24, 40, .9) 50%, rgba(30, 16, 24, .4) 100%),
+      url("/assets/images/hero-cartes-noir-or-mobile.webp") center bottom / 100% auto no-repeat #2e1828;
+  }
+  .offre-bandeau-prix { justify-content: center; }
+}
+
+/* ─── La mention dans la carte de la formule ────────────────────────── */
+.offre-carte {
+  display: block; margin: 0 0 1.2rem; padding: .75rem .95rem;
+  border: 1px solid rgba(204, 158, 88, .5); border-radius: 10px;
+  background: rgba(46, 24, 40, .75);
+  color: #f0e6d8; font-size: .92rem; line-height: 1.5; text-decoration: none;
+}
+.offre-carte strong { color: #f0d79f; font-weight: 600; }
+.offre-carte:hover, .offre-carte:focus-visible { border-color: #e8cf96; }
+
+@media (prefers-reduced-motion: reduce) {
+  .offre-bandeau { transition: none; }
+  .offre-bandeau::after { animation: none; display: none; }
+}
+@media print { .offre-fil, .offre-bandeau, .offre-carte { display: none !important; } }
