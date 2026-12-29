@@ -23,7 +23,7 @@
 - entretien: "Les coulisses d'une animation"
   slug: entretien-natacha-laure-coulisses-animation
   pour: events
-  statut: en_cours
+  statut: publie
   questions:
     - id: 2026-12-28-a
       posee_le: "2026-12-28"
@@ -58,6 +58,9 @@
     - id: 2026-12-29-f
       posee_le: "2026-12-29"
       question: "Qu'aimeriez-vous qu'un·e organisateur·ice sache avant de réserver une animation de tarot pour son événement ?"
+      reponse: >-
+        Pour moi, il n'y a pas grand-chose à savoir… à part que je ne suis pas une sorcière qui sort des lapins des chapeaux, et que je ne viendrai pas avec un corbeau noir sur l'épaule ou un chat noir en laisse, haha ! Ce qui est à savoir, c'est que je propose une animation douce, qui réunit, qui délie les langues et qui participe le plus souvent à une forme de convivialité naturelle.
+      repondu_le: "2026-12-29"
 
 - entretien: "Ma façon de lire les cartes"
   slug: entretien-natacha-laure-ma-facon-de-lire-les-cartes
