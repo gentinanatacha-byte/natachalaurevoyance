@@ -61,7 +61,7 @@ permalink: /blog/
       <article class="article-card reveal">
         <a href="{{ post.url }}" class="article-link">
           <div class="article-image">
-            <img src="{{ post.hero_image }}" alt="{{ post.hero_alt }}" loading="lazy" width="600" height="400">
+            <img src="/assets/images/blog/vignettes/{{ post.slug }}.webp" srcset="/assets/images/blog/vignettes/{{ post.slug }}-420.webp 420w, /assets/images/blog/vignettes/{{ post.slug }}.webp 760w" sizes="(max-width: 700px) 100vw, 380px" alt="{{ post.hero_alt }}" loading="lazy" width="760" height="507">
           </div>
           <div class="article-content">
             <span class="article-category">{{ post.category }}</span>

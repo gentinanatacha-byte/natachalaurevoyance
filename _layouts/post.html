@@ -132,7 +132,7 @@
         <article class="article-card">
           <a href="{{ related_post.url }}" class="article-link">
             <div class="article-image">
-              <img src="{{ related_post.hero_image }}" alt="{{ related_post.hero_alt }}" loading="lazy" width="600" height="400">
+              <img src="/assets/images/blog/vignettes/{{ related_post.slug }}.webp" srcset="/assets/images/blog/vignettes/{{ related_post.slug }}-420.webp 420w, /assets/images/blog/vignettes/{{ related_post.slug }}.webp 760w" sizes="(max-width: 700px) 100vw, 380px" alt="{{ related_post.hero_alt }}" loading="lazy" width="760" height="507">
             </div>
             <div class="article-content">
               <span class="article-category">{{ related_post.category }}</span>
