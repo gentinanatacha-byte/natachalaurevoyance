@@ -701,3 +701,5 @@
 .rv-offre strong { color: var(--rv-or-pale); }
 .rv-offre a { display: inline-block; padding: 4px 0; color: var(--rv-or-pale); font-weight: 600; }
 .rv-conditions { margin: 18px auto 0; max-width: 32em; font-size: 15px; color: var(--rv-gris); }
+/* Sur grand écran, le texte du haut est aligné à gauche : ces deux blocs aussi. */
+@media (min-width: 720px) { .rv-hero-texte .rv-offre, .rv-hero-texte .rv-conditions { margin-left: 0; margin-right: 0; } }
