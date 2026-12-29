@@ -20,6 +20,39 @@
 # et aucun détail qui permette de reconnaître un·e client·e.
 # ───────────────────────────────────────────────────────────────
 
+- entretien: "Les coulisses d'une animation"
+  slug: entretien-natacha-laure-coulisses-animation
+  pour: events
+  statut: en_cours
+  questions:
+    - id: 2026-12-28-a
+      posee_le: "2026-12-28"
+      question: "Racontez une animation dans un mariage ou un enterrement de vie de célibataire qui vous a marquée : l'ambiance, une réaction, un moment drôle."
+      reponse: >-
+        Alors, c'était pas forcément « drôle », haha, mais j'ai eu pas mal de stress le jour où un couple est venu me voir à deux. Madame était fâchée contre Monsieur et voulait que je leur fasse un jeu sur leur couple pour lui montrer que ça n'allait pas… Comment dire que le malaise était présent ! Mais avec un peu de douceur et de diplomatie, je crois même qu'ils sont repartis heureux ! Comme quoi, la magie des cartes va au-delà de leur valeur divinatoire, haha !
+      repondu_le: "2026-12-29"
+    - id: 2026-12-28-b
+      posee_le: "2026-12-28"
+      question: "Il vous arrive d'animer en anglais pour un public international. Qu'est-ce qui change, dans votre façon de tirer ou dans les réactions des invité·es ?"
+      reponse: >-
+        Le changement de langue n'impacte pas particulièrement les lectures, même s'il est vrai que l'anglais ne propose pas les mêmes souplesses de langage que le français, qui demeure une langue très politique. L'anglais est plus franc dans sa tournure et permet moins de symbolisme, à mon sens. Mais je n'ai jamais vraiment remarqué de différence nette sur les réactions produites.
+      repondu_le: "2026-12-29"
+    - id: 2026-12-28-c
+      posee_le: "2026-12-28"
+      question: "Avant de dire oui à une animation, que demandez-vous à l'organisateur·ice, et quelle installation rêvez-vous de trouver en arrivant (le lieu, la lumière, la table, en intérieur ou en extérieur) ?"
+      reponse: >-
+        Ce qui doit être discuté en général, c'est le décor. Je fournis les cartes, quelques tarots de décoration, des petites pierres, etc., des bougies et autres… Moyennant supplément, je peux aussi proposer un costume en lien avec le thème de l'événement. Mais pour ce qui est du mobilier, cela n'est pas de mon ressort, et le plus gros de la déco est à la responsabilité de l'organisateur. Après, clairement, ce qui fait rêver, c'est une petite zone bien décorée : tissus, boule de cristal, gros fauteuil, etc. Ça en jette, pour moi mais aussi pour les participants, et ça fait vraiment toute la différence !
+      repondu_le: "2026-12-29"
+    - id: 2026-12-29-d
+      posee_le: "2026-12-29"
+      question: "Comment se déroule une animation, de votre arrivée à votre départ ? Comment les invité·es viennent-ils jusqu'à votre table ?"
+    - id: 2026-12-29-e
+      posee_le: "2026-12-29"
+      question: "Quelle question les invité·es vous posent-ils le plus souvent pendant une soirée ?"
+    - id: 2026-12-29-f
+      posee_le: "2026-12-29"
+      question: "Qu'aimeriez-vous qu'un·e organisateur·ice sache avant de réserver une animation de tarot pour son événement ?"
+
 - entretien: "Ma façon de lire les cartes"
   slug: entretien-natacha-laure-ma-facon-de-lire-les-cartes
   pour: voyance

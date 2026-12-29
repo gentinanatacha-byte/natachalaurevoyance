@@ -96,7 +96,7 @@ Avec **L'Étoile**, l'orientation existe mais reste à confirmer : vous avez un 
 
 Avec **Le Soleil**, la séquence est franchement bonne : ce qui était flou se nomme, souvent rapidement.
 
-Avec **Le Pendu**, le message est de ne rien forcer : l'information viendra, elle n'est pas prête.
+Avec [**Le Pendu**](/blog/le-pendu-tarot-signification/), le message est de ne rien forcer : l'information viendra, elle n'est pas prête.
 
 Avec [la treizième lame](/blog/arcane-13-tarot-marseille-signification/), La Lune perd beaucoup de son ambiguïté : quelque chose se termine, et c'est précisément ce qui va éclaircir le reste.
 
