@@ -117,3 +117,16 @@
   .offre-bandeau::after { animation: none; display: none; }
 }
 @media print { .offre-fil, .offre-bandeau, .offre-carte { display: none !important; } }
+
+/* ─── Le fil en haut d'un article ───────────────────────────────────── */
+/* Sur un article il n'y a pas de grand bandeau : le fil doit donc rester
+   visible à toutes les tailles d'écran, contrairement à l'accueil. */
+.offre-fil-article {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem var(--gutter) 0;
+}
+.offre-fil-article .offre-fil { margin-bottom: 0; }
+@media (min-width: 901px) and (min-height: 860px) {
+  .offre-fil-article .offre-fil { display: flex; }
+}

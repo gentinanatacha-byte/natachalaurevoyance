@@ -6,6 +6,11 @@
 <title>{% if page.seo_title %}{{ page.seo_title }}{% else %}{{ page.title | strip_html }} — Natacha Laure Voyance{% endif %}</title>
 <meta name="description" content="{{ page.meta_desc }}">
 <link rel="canonical" href="https://natachalaurevoyance.fr{{ page.url }}">
+<!-- L'offre du moment (rubrique « promo » de _data/reglages.yml). -->
+{% include offre-en-cours.html %}
+{%- if offre_ok %}
+<link rel="stylesheet" href="/assets/css/bandeau-offre.css?v=20261227">
+{%- endif %}
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 
@@ -105,6 +110,18 @@
   </div>
 </section>
 
+{%- if offre_ok %}
+<!-- L'offre du moment, entre l'en-tête de l'article et le texte. -->
+<div class="offre-fil-article">
+  <a href="{{ offre.lien | default: '/reserver/' }}" class="offre-fil" data-offre-fin="{{ offre_fin }}">
+    <span>{{ offre.titre }}{% if offre.prix %} : <strong>{{ offre.prix }}&nbsp;€</strong>{% if offre.prix_barre and offre.prix_barre > offre.prix %} au lieu de <s>{{ offre.prix_barre }}&nbsp;€</s>{% endif %}{% endif %}</span>
+    {%- if offre.fin %}
+    <span class="offre-fil-fin">Jusqu'au {% include date-fr.html date=offre.fin %}</span>
+    {%- endif %}
+  </a>
+</div>
+{%- endif %}
+
 <!-- CORPS DE L'ARTICLE -->
 <section class="article-body">
   <div class="article-content-wrap">
@@ -151,6 +168,7 @@
 
 {% include footer.html %}
 {% include floating-actions.html %}
+{% if offre_ok %}{% include offre-retrait.html %}{% endif %}
 
 <script src="/assets/js/main.js" defer></script>
 <script src="/assets/js/roue.js" defer></script>
