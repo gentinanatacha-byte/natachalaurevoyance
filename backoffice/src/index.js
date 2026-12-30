@@ -10,6 +10,7 @@ import {
   liensInternes, compterMots, lireSujets, ecrireSujets,
 } from './articles.js';
 import { lireReglages, appliquerReglages, ErreurReglage } from './reglages.js';
+import { visiterFormation } from './veille.js';
 
 const TAILLE_MAX_IMAGE = 4 * 1024 * 1024; // 4 Mo par fichier, largement assez en WebP
 
@@ -33,6 +34,11 @@ export default {
       if (e instanceof ErreurClient || e instanceof ErreurReglage) return json({ erreur: e.message }, 400);
       return json({ erreur: 'Erreur inattendue. Réessayez dans un instant.' }, 500);
     }
+  },
+
+  // Tâche planifiée : une erreur ici apparaît comme échec dans les Cron Events de Cloudflare.
+  async scheduled() {
+    await visiterFormation();
   },
 };
 

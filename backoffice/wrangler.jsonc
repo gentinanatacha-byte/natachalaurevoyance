@@ -1,0 +1,27 @@
+// Tableau de bord de Natacha — Worker Cloudflare
+// ⚠ Ce fichier doit rester en .jsonc : avec un wrangler.toml ici, Wrangler préfère le
+// wrangler.jsonc du site (dossier parent) et le déploiement du tableau de bord échoue.
+{
+  "name": "tableau-de-bord-natacha",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  // Visite de la base « Formation » toutes les 4 heures, pour qu'elle ne se mette pas en pause
+  "triggers": { "crons": ["17 */4 * * *"] },
+  // Journal des visites automatiques, pour repérer un échec
+  "observability": { "enabled": true },
+  "vars": {
+    // Domaine d'équipe Cloudflare Access
+    "ACCESS_EQUIPE": "natacha-laure.cloudflareaccess.com",
+    // Identifiant « Application Audience (AUD) Tag » de l'application Access
+    "ACCESS_AUD": "f30a56203cdef33b45f932f4735b7d13860be8e2ead353d66f665e481e2c805b",
+    // Adresses e-mail autorisées, séparées par des virgules
+    "EMAILS_AUTORISES": "natachalaure.voyance@gmail.com"
+  }
+  // Le jeton GitHub n'est JAMAIS écrit ici. Il se dépose avec :
+  //   npx wrangler secret put GITHUB_JETON
+}
