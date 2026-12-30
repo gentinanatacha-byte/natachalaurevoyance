@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 layout: null
 sitemap: true
 ---
@@ -10,8 +10,8 @@ sitemap: true
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Natacha Laure — Voyante à Nice, Tarot de Marseille</title><meta name="google-site-verification" content="tJ_WAxUG2VpdXijZOZQYEaRDxHE7bXtIsuW6YxcCC1c" />
-<meta name="description" content="Voyante et cartomancienne à Nice, spécialiste du Tarot de Marseille. À domicile sur Nice et Saint-Laurent-du-Var, ou par téléphone partout en France.">
+<title>Voyante à Nice, Tarot de Marseille — Natacha Laure</title><meta name="google-site-verification" content="tJ_WAxUG2VpdXijZOZQYEaRDxHE7bXtIsuW6YxcCC1c" />
+<meta name="description" content="Natacha Laure, voyante à Nice. Consultation au Tarot de Marseille, chez vous à Nice et Saint-Laurent-du-Var ou par téléphone partout en France. Dès {{ T.flash_telephone }} €.">
 <meta name="keywords" content="voyante Nice, voyance Nice, tarot de Marseille Nice, médium Nice, voyance téléphone, voyante Cannes, voyante Antibes, consultation voyance, cartomancienne Nice">
 
 <link rel="canonical" href="https://natachalaurevoyance.fr/">
@@ -236,7 +236,7 @@ sitemap: true
 </script>
 
 <!-- Structured data : les questions fréquentes (19.11.2026).
-     Les onze blocs <details> plus bas sont du HTML que seuls les humains
+     Les treize blocs <details> plus bas sont du HTML que seuls les humains
      lisent bien. Déclarés en FAQPage, chaque question devient une paire
      question/réponse que les moteurs et les IA conversationnelles peuvent
      citer directement, sans avoir à deviner où finit la réponse.
@@ -249,6 +249,22 @@ sitemap: true
   "@type": "FAQPage",
   "inLanguage": "fr",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Où consulter une voyante à Nice ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Je viens directement chez vous, à Nice, à Saint-Laurent-du-Var et dans les communes voisines, ou dans un lieu calme de votre choix. Tout se fait sur rendez-vous, {{ R.horaires.texte_jours }}. Vous pouvez aussi me consulter par téléphone, où que vous soyez en France."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien coûte une consultation de voyance à Nice ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une consultation d'une heure coûte {{ T.generale_domicile }} € à votre domicile et {{ T.generale_telephone }} € par téléphone. Pour une ou deux questions précises, le Tirage Flash de 30 minutes par téléphone est à {{ T.flash_telephone }} €. Les formules plus longues, d'1h30 ou 2 heures, vont de {{ T.approfondie_telephone }} à {{ T.complete_domicile }} €."
+      }
+    },
     {
       "@type": "Question",
       "name": "Qu'est-ce qu'Auréa, votre application de tarot ?",
@@ -402,7 +418,7 @@ sitemap: true
       <div class="hero-mots">
         <!-- Le h1 garde les mots que l'on cherche dans Google ; l'accroche,
              plus grande à l'écran, parle à la personne. -->
-        <h1 class="eyebrow">Voyante &amp; Cartomancienne à Nice · Tarot de Marseille</h1>
+        <h1 class="eyebrow">Voyante à Nice · Cartomancienne, Tarot de Marseille</h1>
         <p class="hero-accroche">Et si on prenait un moment pour parler de vous&nbsp;?</p>
         <p class="hero-lead">
           Une histoire d'amour qui vous préoccupe, une décision difficile, une situation que vous n'arrivez plus à comprendre&nbsp;? Je suis Natacha Laure. Depuis plus de 10 ans, je tire le Tarot de Marseille pour vous aider à y voir plus clair, à domicile autour de Nice ou par téléphone partout en France.
@@ -506,8 +522,8 @@ sitemap: true
       </div>
     </div>
     <div class="intro-text reveal from-right">
-      <p class="eyebrow">Cartomancienne &amp; Voyante à Nice</p>
-      <h2 class="section-title">Une guidance <em>sincère et bienveillante</em></h2>
+      <p class="eyebrow">Qui suis-je ?</p>
+      <h2 class="section-title">Votre voyante à Nice, <em>sincère et bienveillante</em></h2>
       <div class="gold-divider"></div>
       <p>J'ai grandi dans un univers où la perception subtile était naturelle et transmise. Ma grand-mère, taromancienne reconnue à Genève, m'a initiée dès l'enfance aux richesses du Tarot de Marseille et à l'écoute des énergies.</p>
       <p>Depuis plus de 10 ans, j'accompagne mes consultants à Nice et partout en France, dans un cadre <strong>confidentiel, respectueux et sans jugement</strong>. Chaque séance est un espace de vérité, d'écoute et de lumière.</p>
@@ -1126,8 +1142,11 @@ sitemap: true
 <section class="consult-modes">
   <div class="container">
     <p class="eyebrow text-center reveal">Deux façons de me consulter</p>
-    <h2 class="section-title text-center reveal" data-delay="100">À Nice ou <em>partout en France</em></h2>
+    <h2 class="section-title text-center reveal" data-delay="100">Une voyante à Nice, <em>chez vous ou par téléphone</em></h2>
     <div class="gold-divider center reveal" data-delay="150"></div>
+    <p class="prestations-intro text-center reveal" data-delay="200">
+      Pas besoin de traverser la ville : je viens chez vous, à Nice et dans les communes voisines. Et si vous préférez rester dans votre bulle, ou si vous habitez plus loin, on se parle au téléphone.
+    </p>
 
     <div class="modes-grid">
       <article class="mode-card reveal from-left" id="nice">
@@ -1270,6 +1289,26 @@ sitemap: true
     </p>
 
     <div class="faq-list">
+      <details class="faq-item reveal">
+        <summary>
+          <span>Où consulter une voyante à Nice ?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </summary>
+        <div class="faq-answer">
+          <p>Je viens directement chez vous, à Nice, à Saint-Laurent-du-Var et dans les communes voisines, ou dans un lieu calme de votre choix. Tout se fait sur rendez-vous, {{ R.horaires.texte_jours }}. Vous pouvez aussi me consulter par téléphone, où que vous soyez en France.</p>
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          <span>Combien coûte une consultation de voyance à Nice ?</span>
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </summary>
+        <div class="faq-answer">
+          <p>Une consultation d'une heure coûte {{ T.generale_domicile }}&nbsp;€ à votre domicile et {{ T.generale_telephone }}&nbsp;€ par téléphone. Pour une ou deux questions précises, le Tirage Flash de 30 minutes par téléphone est à {{ T.flash_telephone }}&nbsp;€. Les formules plus longues, d'1h30 ou 2 heures, vont de {{ T.approfondie_telephone }} à {{ T.complete_domicile }}&nbsp;€.</p>
+        </div>
+      </details>
+
       <details class="faq-item reveal">
         <summary>
           <span>Qu'est-ce qu'Auréa, votre application de tarot ?</span>
