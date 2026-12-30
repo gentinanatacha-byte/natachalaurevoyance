@@ -497,8 +497,10 @@ sitemap: true
         <span class="trust-label">Consultations</span>
       </div>
       <div class="trust-item reveal" data-delay="200">
-        <span class="trust-num" data-count="98" data-suffix="%">98%</span>
-        <span class="trust-label">de satisfaction</span>
+        <!-- Note et nombre d'avis : _data/avis-google.yml, relevé sur la fiche
+             Google par l'automatisation. Ne rien écrire en dur ici. -->
+        <span class="trust-num">{{ site.data['avis-google'].note | replace: ".", "," }}</span>
+        <span class="trust-label">sur 5 · {{ site.data['avis-google'].nombre }} avis Google</span>
       </div>
       <div class="trust-item reveal" data-delay="300">
         <span class="trust-num">2</span>
@@ -1188,6 +1190,9 @@ sitemap: true
     </div>
   </div>
 </section>
+
+<!-- ═══ AVIS GOOGLE ═══ -->
+{% include avis-google.html %}
 
 <!-- ═══ CITATION ═══ -->
   <!-- ═══ BANDEAU CITATION ══════════════════════════════════════════
