@@ -44,11 +44,11 @@ Je propose de distinguer les questions émotionnelles et les questions pratiques
 Une séparation peut remettre en question bien davantage que la relation amoureuse. On perd des habitudes, des projets communs et parfois une certaine image de soi. Il est naturel de vouloir comprendre ce qui s'est joué ou de se demander si l'on pourra aimer à nouveau. Lors d'un tirage, je privilégie ce qui vous appartient : votre besoin de sécurité, votre rapport aux limites, votre envie de changement et la façon dont vous pouvez reconstruire votre quotidien. Je me garde d'affirmer connaître les pensées cachées de votre ancien partenaire, ou de garantir son retour. La confidentialité et le respect de toutes les personnes concernées sont essentiels.
 
 <figure class="article-illustration">
-  <img src="/assets/images/blog/voyance-changement-de-vie-nice-03-926.webp"
-       srcset="/assets/images/blog/voyance-changement-de-vie-nice-03-760.webp 760w, /assets/images/blog/voyance-changement-de-vie-nice-03-926.webp 926w"
+  <img src="/assets/images/blog/voyance-changement-de-vie-nice-03-1400.webp"
+       srcset="/assets/images/blog/voyance-changement-de-vie-nice-03-760.webp 760w, /assets/images/blog/voyance-changement-de-vie-nice-03-1400.webp 1400w"
        sizes="(max-width: 800px) 100vw, 760px"
        alt="Tirage de tarot de Marseille étalé devant une boule de cristal"
-       width="926" height="456" loading="lazy" decoding="async">
+       width="1400" height="933" loading="lazy" decoding="async">
 </figure>
 
 Une question comme « Est-ce qu'il ou elle va revenir vendredi ? » enferme souvent la séance dans une attente. À l'inverse, « Qu'est-ce qui m'aiderait à avancer dans les prochaines semaines ? » ouvre davantage de possibilités. Si vous recherchez un éclairage spécifiquement relationnel, j'ai consacré un article à [la voyance sentimentale et au Tarot](/blog/voyance-sentimentale-tarot/). Vous pouvez aussi lire [ce que le Tarot peut et ne peut pas prédire](/blog/tarot-predit-avenir/). Quand la détresse est intense, un soutien psychologique ou médical peut être nécessaire : une consultation de cartomancie ne doit pas vous en détourner.
@@ -72,11 +72,11 @@ Dans ces situations, j'aime proposer des questions qui évitent d'opposer les pe
 Quand tout se mélange, la première question ressemble parfois à « Que va-t-il se passer dans ma vie ? ». Elle n'est pas mauvaise, mais elle peut être trop vaste. Nous pouvons partir d'un sentiment précis, d'une échéance ou d'une hésitation. Par exemple : « Qu'est-ce que je cherche à retrouver ? », « De quel soutien ai-je besoin ? », « Qu'est-ce qui mérite d'être exploré avant ma décision ? ». Une **cartomancienne à Nice** peut vous accompagner dans cette reformulation afin que le tirage ne se réduise pas à une succession d'affirmations vagues. Je vous encourage toujours à garder le droit de questionner ce qui est dit.
 
 <figure class="article-illustration">
-  <img src="/assets/images/blog/voyance-changement-de-vie-nice-05-926.webp"
-       srcset="/assets/images/blog/voyance-changement-de-vie-nice-05-760.webp 760w, /assets/images/blog/voyance-changement-de-vie-nice-05-926.webp 926w"
+  <img src="/assets/images/blog/voyance-changement-de-vie-nice-05-1400.webp"
+       srcset="/assets/images/blog/voyance-changement-de-vie-nice-05-760.webp 760w, /assets/images/blog/voyance-changement-de-vie-nice-05-1400.webp 1400w"
        sizes="(max-width: 800px) 100vw, 760px"
        alt="Boule de cristal et bougies dans une lumière chaude"
-       width="926" height="458" loading="lazy" decoding="async">
+       width="1400" height="933" loading="lazy" decoding="async">
 </figure>
 
 Vous pouvez préparer quelques notes, sans avoir à raconter toute votre histoire par écrit. Le point le plus utile est souvent de distinguer ce que vous pouvez décider de ce qui dépend d'autrui. Il est possible d'explorer vos réactions face à une proposition ; il est beaucoup moins honnête de prétendre prédire le choix certain d'une autre personne. C'est pourquoi je privilégie une lecture construite autour de votre situation et de votre liberté. Mon article [« Comment poser une bonne question au Tarot ? »](/blog/comment-poser-une-bonne-question-au-tarot/) propose des exemples que vous pouvez adapter.
